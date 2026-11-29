@@ -1,6 +1,112 @@
 {
  "changes": [
   {
+   "date": "2026-11-29",
+   "id": "it-eni-khazna-ferrera-erbognone",
+   "name": "Eni–Khazna AI Data Center Campus (Ferrera Erbognone)",
+   "country": "Italy",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "no-atnorth-nor01-haugaland",
+   "name": "atNorth NOR01 Haugaland",
+   "country": "Norway",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "se-atnorth-swe04-solleftea",
+   "name": "atNorth SWE04 Sollefteå",
+   "country": "Sweden",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "fi-compute-nordic-mikkeli",
+   "name": "Compute Nordic Mikkeli AI Campus",
+   "country": "Finland",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "de-microsoft-rheinisches-revier",
+   "name": "Microsoft Rhenish Mining Area Data Centre Cluster (Bergheim, Bedburg, Elsdorf)",
+   "country": "Germany",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "de-schwarz-dummerstorf",
+   "name": "Schwarz Group Dummerstorf Data Centre",
+   "country": "Germany",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "es-edgemode-malpica-mora",
+   "name": "DC MALPICA AI Campus",
+   "country": "Spain",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "es-ogreen-cdc-san-mateo",
+   "name": "CDC San Mateo Data Centre Campus",
+   "country": "Spain",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "es-azora-tillion-villamayor",
+   "name": "Tillion Data Centers Villamayor de Gállego Campus",
+   "country": "Spain",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "epoch-colossus-2",
+   "name": "Colossus 2",
+   "country": "United States",
+   "type": "timeline",
+   "from": "2027-02 — full capacity expected (Epoch estimate)",
+   "to": "2027-03 — full capacity expected (Epoch estimate)"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "epoch-colossus-2",
+   "name": "Colossus 2",
+   "country": "United States",
+   "type": "capacity",
+   "from": 2065,
+   "to": 2395
+  },
+  {
+   "date": "2026-11-29",
+   "id": "epoch-anthropic-river-bend",
+   "name": "Anthropic River Bend",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-11-29",
+   "id": "epoch-anthropic-abernathy",
+   "name": "Anthropic Abernathy",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
    "date": "2026-11-26",
    "id": "jp-bitgrit-s2-akita",
    "name": "S2 / Bitgrit Akita AI Data Center",
@@ -601,5 +707,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-11-26"
+ "updatedAt": "2026-11-29"
 }

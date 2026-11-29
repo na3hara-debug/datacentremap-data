@@ -48,6 +48,11 @@
   "lat": 37.361745240614,
   "lng": -77.325259396826
  },
+ "1414 Farm to Market Rd 54, Abernathy, TX 79311, United States": {
+  "by": "US Census Geocoder",
+  "lat": 33.876229285703,
+  "lng": -101.851846241653
+ },
  "14250 W Broadway Rd, Goodyear, AZ 85338, United States": {
   "by": "OpenStreetMap Nominatim",
   "lat": 33.4089905,
@@ -281,6 +286,7 @@
  "Huawei, Horinger, China": null,
  "Land at Maxwell's Farm West, Great Cambridge Road, Cheshunt, EN8 8XH, United Kingdom": null,
  "Nexus L&T Project Office, Al Bihouth, Al Dhafrah, Abu Dhabi, United Arab Emirates, UAE": null,
+ "PM7P+P3, St. Francisville, LA 70775, United States": null,
  "Start Campus - Sustainable Data Center Services, Sines, Portugal": null,
  "Wuhu, China": {
   "by": "OpenStreetMap Nominatim",
