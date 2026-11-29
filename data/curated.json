@@ -4143,5 +4143,358 @@
    }
   ],
   "lastVerified": "2026-11-26"
+ },
+ {
+  "itLoad": {
+   "mw": 500,
+   "quality": "confirmed",
+   "note": "Total IT capacity, modular build-out; part of a plan for up to 1GW IT in Italy"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "New high-efficiency natural gas power plant with CO2 capture (Eni \"Blue Power\")"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "it-eni-khazna-ferrera-erbognone",
+  "name": "Eni–Khazna AI Data Center Campus (Ferrera Erbognone)",
+  "operator": "Eni / Khazna Data Centers (JV)",
+  "country": "Italy",
+  "location": "Ferrera Erbognone, Lombardy",
+  "latitude": 45.115,
+  "longitude": 8.864,
+  "status": "announced",
+  "statusNote": "Heads of terms for an Eni–Khazna JV signed 2025-07-11. European Commission cleared the JV (reported 2026-08-10); campus described as being designed, no construction start reported.",
+  "facilityType": "AI",
+  "powerCategories": [
+   "gas"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Eni — Khazna Data Centers and Eni partner to develop 500 MW AI Data Center Campus near Milan",
+    "url": "https://www.eni.com/en-IT/media/press-release/2025/07/pr-khazna-data-centers-eni-partner-develop-i-data-center-campus.html"
+   },
+   {
+    "title": "Il Sole 24 Ore — EU gives the green light to the Eni-Khazna joint venture",
+    "url": "https://en.ilsole24ore.com/art/data-centre-eu-gives-green-light-to-eni-khazna-joint-venture-lombardy-hub-to-be-accelerated-AJl2Zcj"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 350,
+   "quality": "confirmed",
+   "note": "Initial phases 120MW, ramp to 350MW; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid (new Statnett and Fagne substations)"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "no-atnorth-nor01-haugaland",
+  "name": "atNorth NOR01 Haugaland",
+  "operator": "atNorth",
+  "country": "Norway",
+  "location": "Haugaland Business Park, Tysvær",
+  "latitude": 59.33,
+  "longitude": 5.42,
+  "status": "announced",
+  "statusNote": "Land (36ha) acquired, announced 2026-06-03. Power availability projected for 2028 via new Statnett and Fagne substations.",
+  "facilityType": "Colocation",
+  "originalTargetDate": "2028 (power availability)",
+  "currentTargetDate": "2028 (power availability)",
+  "sources": [
+   {
+    "title": "atNorth — atNorth expands to Norway with new mega site in Haugaland",
+    "url": "https://www.atnorth.com/news/atnorth-expands-to-norway-with-new-mega-site-in-haugaland/"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 300,
+   "quality": "confirmed",
+   "note": "IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid (renewable resources cited)"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "se-atnorth-swe04-solleftea",
+  "name": "atNorth SWE04 Sollefteå",
+  "operator": "atNorth",
+  "country": "Sweden",
+  "location": "Hamre Industrial Park, Långsele, Sollefteå",
+  "latitude": 63.18,
+  "longitude": 17.07,
+  "status": "announced",
+  "statusNote": "Plans confirmed 2026-02-23 on a 50ha fully zoned plot (Hamre 1); no construction start reported.",
+  "facilityType": "Colocation",
+  "originalTargetDate": "H1 2028",
+  "currentTargetDate": "H1 2028",
+  "originalTargetYM": "2028-06",
+  "currentTargetYM": "2028-06",
+  "sources": [
+   {
+    "title": "atNorth — New 300MW mega site in Sollefteå, Sweden",
+    "url": "https://www.atnorth.com/news/new-300mw-mega-site-in-solleftea-sweden/"
+   }
+  ],
+  "powerCategories": [
+   "grid"
+  ]
+ },
+ {
+  "itLoad": {
+   "mw": 212,
+   "quality": "reported",
+   "note": "First phase IT capacity"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "fi-compute-nordic-mikkeli",
+  "name": "Compute Nordic Mikkeli AI Campus",
+  "operator": "Compute Nordic",
+  "country": "Finland",
+  "location": "Mikkeli",
+  "latitude": 61.69,
+  "longitude": 27.27,
+  "status": "approved",
+  "statusNote": "Construction permits approved and power agreements executed (reported 2026-01-05); moving into execution phase.",
+  "facilityType": "AI",
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — Compute Nordic gets permission to build 212 MW data center in Finland",
+    "url": "https://w.media/compute-nordic-gets-permission-to-build-212-mw-data-center-in-finland/"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": {
+   "mw": 520,
+   "quality": "reported",
+   "note": "Westnetz substation conversion and new 110kV lines with total capacity of 520MW (520MVA) for the cluster"
+  },
+  "operationalNow": null,
+  "investment": {
+   "text": "Part of EUR 3.2bn Microsoft investment in Germany (site share not disclosed)",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "Grid",
+   "Renewable PPAs (incl. Energiepark Witznitz solar)"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "de-microsoft-rheinisches-revier",
+  "name": "Microsoft Rhenish Mining Area Data Centre Cluster (Bergheim, Bedburg, Elsdorf)",
+  "operator": "Microsoft",
+  "country": "Germany",
+  "location": "Bergheim / Bedburg / Elsdorf, North Rhine-Westphalia",
+  "latitude": 50.955,
+  "longitude": 6.64,
+  "status": "construction",
+  "statusNote": "Groundbreaking at Bergheim on 2026-03-12; building permits granted for Bergheim and Bedburg; Elsdorf planned. Three hyperscale data centres in total.",
+  "facilityType": "Hyperscale cloud",
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Microsoft — Spatenstich für Rechenzentrums-Cluster in Nordrhein-Westfalen",
+    "url": "https://news.microsoft.com/source/emea/2026/03/spatenstich-fuer-rechenzentrums-cluster-in-nordrhein-westfalen-microsoft-staerkt-die-digitale-infrastruktur-fuer-deutschlands-ki-zukunft/"
+   },
+   {
+    "title": "Land NRW — Spatenstich für die Microsoft Rechenzentren im Rheinischen Revier",
+    "url": "https://www.land.nrw/pressemitteilung/spatenstich-fuer-die-microsoft-rechenzentren-im-rheinischen-revier-nordrhein"
+   },
+   {
+    "title": "heise — German giant data center from Microsoft Azure can process 520 megawatts",
+    "url": "https://heise.de/-11216864"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 240,
+   "quality": "reported",
+   "note": "Expected eventual capacity; long-term vision of 1GW connection capacity by 2045"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Up to EUR 5.6bn by 2033",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Renewable electricity (target)",
+   "380kV grid connection option"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "de-schwarz-dummerstorf",
+  "name": "Schwarz Group Dummerstorf Data Centre",
+  "operator": "Schwarz Group / Schwarz Digits",
+  "country": "Germany",
+  "location": "Dummerstorf (near Rostock), Mecklenburg-Western Pomerania",
+  "latitude": 54.02,
+  "longitude": 12.22,
+  "status": "announced",
+  "statusNote": "Announced 2026-08; final permits not yet granted and technical specifications not finalised (reported 2026-08-27).",
+  "facilityType": "AI",
+  "powerCategories": [
+   "grid",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Techzine — Lidl's parent company invests 5.6 billion in new AI data center",
+    "url": "https://www.techzine.eu/news/infrastructure/143890/lidls-parent-company-invests-5-6-billion-in-new-ai-data-center/"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 300,
+   "quality": "reported",
+   "note": "Two facilities; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "EUR 3bn (USD 3.4bn)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "On-site generation (technology not disclosed)"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "es-edgemode-malpica-mora",
+  "name": "DC MALPICA AI Campus",
+  "operator": "EdgeMode / BlackBerry AIF",
+  "country": "Spain",
+  "location": "Mora, Toledo, Castilla-La Mancha",
+  "latitude": 39.685,
+  "longitude": -3.77,
+  "status": "announced",
+  "statusNote": "Presented 2026-07; partners preparing an application for regional Priority Project designation (reported 2026-07-21).",
+  "facilityType": "AI",
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Data Center Knowledge — Spain's $3.4B AI campus skips the queue with on-site generation",
+    "url": "https://datacenterknowledge.com/data-center-construction/spain-s-3-4b-ai-campus-bets-on-on-site-power"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 570,
+   "quality": "reported",
+   "note": "Target capacity over four phases; IT vs total not stated"
+  },
+  "gridConnection": {
+   "mw": 90,
+   "quality": "reported",
+   "note": "Distribution access granted: 80MW Peñaflor + 10MW Villanueva de Gállego substations (phase 1)"
+  },
+  "operationalNow": null,
+  "investment": {
+   "text": "EUR 7.4bn (projected)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "es-ogreen-cdc-san-mateo",
+  "name": "CDC San Mateo Data Centre Campus",
+  "operator": "Copiapo",
+  "country": "Spain",
+  "location": "San Mateo de Gállego, Zaragoza, Aragon",
+  "latitude": 41.83,
+  "longitude": -0.77,
+  "status": "permitting",
+  "statusNote": "Preliminary strategic environmental assessment consultations; awaiting Aragon regional-interest declaration. Replaces the dissolved Vantage plan at Villanueva de Gállego.",
+  "facilityType": "Hyperscale cloud",
+  "investors": [
+   "O-Green"
+  ],
+  "originalTargetDate": "2029 (phase 1)",
+  "currentTargetDate": "2029 (phase 1)",
+  "sources": [
+   {
+    "title": "DCD — O-Green plans data center campus in Zaragoza, Spain",
+    "url": "https://datacenterdynamics.com/en/news/o-green-plans-data-center-campus-in-zaragoza-spain"
+   }
+  ]
+ },
+ {
+  "itLoad": null,
+  "campusPower": {
+   "mw": 300,
+   "quality": "reported",
+   "note": "Initial 150MW, expandable to 300MW; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "USD 2bn (campus)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid (Red Eléctrica)",
+   "On-site generation or PPAs"
+  ],
+  "locationApproximate": true,
+  "lastVerified": "2026-11-29",
+  "id": "es-azora-tillion-villamayor",
+  "name": "Tillion Data Centers Villamayor de Gállego Campus",
+  "operator": "Tillion Data Centers (Azora)",
+  "country": "Spain",
+  "location": "Villamayor de Gállego, Zaragoza, Aragon",
+  "latitude": 41.68,
+  "longitude": -0.77,
+  "status": "announced",
+  "statusNote": "Announced 2025-03; initial 150MW approved by Red Eléctrica in 2024; construction was set to start in 2026 (not yet confirmed started).",
+  "facilityType": "Hyperscale cloud",
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "DCD — Azora launches Tillion platform, plans 300MW data center campus in Zaragoza, Spain",
+    "url": "https://datacenterdynamics.com/en/news/azora-launches-tillion-platform-plans-300mw-data-center-campus-in-zaragoza-spain"
+   }
+  ]
  }
 ]

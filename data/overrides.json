@@ -90,5 +90,14 @@
  },
  "in-adaniconnex-coreweave-taloja": {
   "summary": "CoreWeave has agreed to lease 240MW across three 80MW buildings at AdaniConneX's Taloja campus in Navi Mumbai, its first India deployment. An option covers a further 240MW, and the first phase is expected in mid-2028."
+ },
+ "es-ogreen-cdc-san-mateo": {
+  "summary": "Copiapo, backed by the Oman-linked fund O-Green, is planning a 570MW campus of seven buildings on about 122 hectares at San Mateo de Gállego in Aragon. Only 90MW of grid access has been granted so far, enough for a first phase that could go live in 2029; the plan is still in early environmental assessment."
+ },
+ "it-eni-khazna-ferrera-erbognone": {
+  "summary": "Eni and UAE operator Khazna are developing a modular AI campus with 500MW of IT capacity at Ferrera Erbognone in Lombardy. Power is planned to come from a new gas-fired plant with carbon capture, and the European Commission has cleared the joint venture."
+ },
+ "de-microsoft-rheinisches-revier": {
+  "summary": "Microsoft broke ground in March 2026 on the first of three hyperscale data centres in Germany's former lignite region west of Cologne, at Bergheim, with Bedburg and Elsdorf to follow. Grid operator Westnetz is building new 110kV connections totalling 520MW for the cluster."
  }
 }
