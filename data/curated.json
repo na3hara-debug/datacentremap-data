@@ -2463,7 +2463,7 @@
   "originalTargetDate": "2028 (phase 1)",
   "currentTargetDate": "2028 (phase 1)",
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-01",
   "id": "sa-datavolt-oxagon",
   "name": "DataVolt Oxagon AI Campus (NEOM)",
   "operator": "DataVolt",
@@ -2472,7 +2472,7 @@
   "latitude": 27.85,
   "longitude": 35.3,
   "status": "construction",
-  "statusNote": "Groundbreaking with HUMAIN reported around LEAP 2026; DataVolt said in Aug 2026 the first phase had reached the last mile with customers in final talks",
+  "statusNote": "Groundbreaking with HUMAIN reported around LEAP 2026; DataVolt said in Aug 2026 the first phase had reached the last mile with customers in final talks; in Oct 2026 Nebius signed a preliminary framework to take up to 50MW of the initial phase",
   "facilityType": "AI",
   "powerCategories": [
    "renewable"
@@ -2485,6 +2485,10 @@
    {
     "title": "AGBI — Neom to start constructing Oxagon AI data centre in months",
     "url": "https://www.agbi.com/ai/2026/08/neom-to-start-constructing-oxagon-ai-data-centre-in-months/"
+   },
+   {
+    "title": "EnterpriseAM — Oman becomes the Gulf's newest AI compute destination with two data center deals in a week",
+    "url": "https://enterpriseam.com/menaplus/2026/10/26/oman-becomes-the-gulfs-newest-ai-compute-destination-with-two-data-center-deals-in-a-week/"
    }
   ]
  },
@@ -4496,5 +4500,218 @@
     "url": "https://datacenterdynamics.com/en/news/azora-launches-tillion-platform-plans-300mw-data-center-campus-in-zaragoza-spain"
    }
   ]
+ },
+ {
+  "id": "om-mubbadrah-salalah",
+  "name": "Mubbadrah Salalah AI Data Centre Campus",
+  "operator": "Mubbadrah Investment consortium (with Sustopia Capital, Vela Tech, O2 Global Energy)",
+  "country": "Oman",
+  "location": "Salalah, Dhofar",
+  "latitude": 17.02,
+  "longitude": 54.09,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced 2026-10-24 in London during the Omani state visit to the UK; no construction timeline given. Crusoe has signalled interest as an offtaker but no agreement was signed as of 2026-11.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 400,
+   "quality": "reported",
+   "note": "Up to 400MW planned, with future expansion; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "US$3bn initial investment (buildings, power, cooling, connectivity; excludes tenant servers)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "National grid",
+   "400MW co-located solar with battery storage (O2 Global Energy)"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable",
+   "battery"
+  ],
+  "investors": [
+   "Sustopia Capital"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "DCD — Consortium to develop 400MW hyperscale AI data center in Oman",
+    "url": "https://datacenterdynamics.com/en/news/consortium-to-develop-400mw-hyperscale-ai-data-center-in-oman"
+   },
+   {
+    "title": "Baxtel — Mubbadrah consortium plans $3B, 400MW AI campus in Oman; Crusoe eyes offtake",
+    "url": "https://baxtel.com/news/mubbadrah-consortium-plans-3b-400mw-ai-campus-in-oman-crusoe-eyes-offtake"
+   },
+   {
+    "title": "EnterpriseAM — Oman becomes the Gulf's newest AI compute destination with two data center deals in a week",
+    "url": "https://enterpriseam.com/menaplus/2026/10/26/oman-becomes-the-gulfs-newest-ai-compute-destination-with-two-data-center-deals-in-a-week/"
+   }
+  ],
+  "lastVerified": "2026-12-01"
+ },
+ {
+  "id": "sa-khazna-dammam",
+  "name": "Khazna Dammam AI Data Centre",
+  "operator": "Khazna Data Centers",
+  "country": "Saudi Arabia",
+  "location": "Dammam, Eastern Province",
+  "latitude": 26.43,
+  "longitude": 50.1,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Khazna acquired a 225,000 sqm plot in Dammam (announced 2025-12-10); financial details and construction timeline not disclosed.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 200,
+   "quality": "reported",
+   "note": "Up to 200MW of AI-ready capacity; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "MEED — UAE's Khazna acquires land for 200MW Dammam data centre",
+    "url": "https://guest.meed.com/khazna-acquires-land-for-200mw-data-centre-in-dammam/"
+   }
+  ],
+  "lastVerified": "2026-12-01"
+ },
+ {
+  "id": "tr-khazna-ankara",
+  "name": "Khazna Ankara AI Data Centre",
+  "operator": "Khazna Data Centers",
+  "country": "Turkey",
+  "location": "Başkent Organised Industrial Zone, Ankara",
+  "latitude": 39.8,
+  "longitude": 32.5,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Plans announced 2025-04-30; Khazna said it had begun appointing contractors. First phase for cloud workloads, later phases for AI. No construction start or completion date published.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 100,
+   "quality": "reported",
+   "note": "Potential capacity of 100MW; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid",
+   "On-site solar PV",
+   "HVO-fuelled backup generators"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Middle East AI News — G42's Khazna to build 100MW AI data centre in Türkiye",
+    "url": "https://www.middleeastainews.com/p/khazna-100mw-ankara-data-centre"
+   }
+  ],
+  "lastVerified": "2026-12-01"
+ },
+ {
+  "id": "jo-ailo-albs-ai-factory",
+  "name": "AI Factory Jordan (NUJŪM16)",
+  "operator": "AILO AI / ALBS Holding joint venture",
+  "country": "Jordan",
+  "location": "Near Queen Alia International Airport, Amman Governorate",
+  "latitude": 31.75,
+  "longitude": 35.99,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Joint venture MOU signed 2026-02-04 at Web Summit Qatar; on land owned by ALBS Holding. Ramp of 5MW (2026), 50MW (2027) and 100MW (2028) is conditional on infrastructure readiness and demand. AILO clients pledged to anchor up to 35MW of offtake.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 100,
+   "quality": "confirmed",
+   "note": "100MW target by 2028 (5MW initial, 50MW 2027); IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Phase 2 (expansion to 100MW) valued at US$1.5bn",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "Grid (concessionary tariff under discussion)",
+   "Possible renewable integration"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "2028 (100MW)",
+  "currentTargetDate": "2028 (100MW)",
+  "sources": [
+   {
+    "title": "Web Summit Qatar — AILO AI and ALBS press release: Jordan's first 100MW AI Factory",
+    "url": "https://qatar.websummit.com/wp-media/2026/02/PR-Jordan-ALBS-AILO-Websummit-2026-Final.pdf"
+   }
+  ],
+  "lastVerified": "2026-12-01"
+ },
+ {
+  "id": "eg-atlas-borg-el-arab",
+  "name": "Project Atlas Green AI Data Centre",
+  "operator": "Income for Infrastructure & Investment / Sustainable Infra Capital",
+  "country": "Egypt",
+  "location": "New Borg El Arab, Alexandria",
+  "latitude": 30.86,
+  "longitude": 29.62,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "In planning since a 2024-01 MoU with the Communications Ministry; as of 2026-11 a 220MW grid PPA was under negotiation, no technical partner or debt committed. Financial close targeted by end-2027.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 180,
+   "quality": "reported",
+   "note": "180MW first phase; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$2.15bn for phase 1 (campus incl. solar park, excludes IT equipment)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid PPA (220MW, under negotiation)",
+   "On-site solar",
+   "Battery storage"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable",
+   "battery"
+  ],
+  "originalTargetDate": "Q4 2028 (phase 1)",
+  "currentTargetDate": "Q4 2028 (phase 1)",
+  "originalTargetYM": "2028-12",
+  "currentTargetYM": "2028-12",
+  "sources": [
+   {
+    "title": "EnterpriseAM — How a USD 2.15 bn data center could put Egypt in the AI export business",
+    "url": "https://enterpriseam.com/egypt/2026/11/15/how-a-usd-2-15-bn-data-center-could-put-egypt-in-the-ai-export-business/"
+   }
+  ],
+  "lastVerified": "2026-12-01"
  }
 ]

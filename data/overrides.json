@@ -99,5 +99,11 @@
  },
  "de-microsoft-rheinisches-revier": {
   "summary": "Microsoft broke ground in March 2026 on the first of three hyperscale data centres in Germany's former lignite region west of Cologne, at Bergheim, with Bedburg and Elsdorf to follow. Grid operator Westnetz is building new 110kV connections totalling 520MW for the cluster."
+ },
+ "om-mubbadrah-salalah": {
+  "summary": "A proposed AI data centre campus of up to 400MW in Salalah, Oman, led by Omani group Mubbadrah Investment with an initial US$3bn budget for buildings, power, cooling and connectivity. Power is planned from the national grid plus 400MW of co-located solar and battery storage; Crusoe has shown interest as a customer but no deal is signed."
+ },
+ "eg-atlas-borg-el-arab": {
+  "summary": "A planned green AI data centre in New Borg El Arab near Alexandria, Egypt, with a 180MW first phase estimated at about US$2.15bn including an on-site solar park. Developers target financial close by end-2027 and first-phase service in Q4 2028."
  }
 }
