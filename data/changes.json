@@ -1,6 +1,64 @@
 {
  "changes": [
   {
+   "date": "2026-12-01",
+   "id": "om-mubbadrah-salalah",
+   "name": "Mubbadrah Salalah AI Data Centre Campus",
+   "country": "Oman",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "sa-khazna-dammam",
+   "name": "Khazna Dammam AI Data Centre",
+   "country": "Saudi Arabia",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "tr-khazna-ankara",
+   "name": "Khazna Ankara AI Data Centre",
+   "country": "Turkey",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "jo-ailo-albs-ai-factory",
+   "name": "AI Factory Jordan (NUJŪM16)",
+   "country": "Jordan",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "eg-atlas-borg-el-arab",
+   "name": "Project Atlas Green AI Data Centre",
+   "country": "Egypt",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "epoch-openai-stargate-uae",
+   "name": "OpenAI Stargate UAE",
+   "country": "UAE",
+   "type": "status",
+   "from": "construction",
+   "to": "operational"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "epoch-google-fort-wayne",
+   "name": "Google Fort Wayne",
+   "country": "United States",
+   "type": "status",
+   "from": "construction",
+   "to": "operational"
+  },
+  {
    "date": "2026-11-29",
    "id": "it-eni-khazna-ferrera-erbognone",
    "name": "Eni–Khazna AI Data Center Campus (Ferrera Erbognone)",
@@ -707,5 +765,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-11-30"
+ "updatedAt": "2026-12-01"
 }
