@@ -1,6 +1,49 @@
 {
  "changes": [
   {
+   "date": "2026-12-03",
+   "id": "hk-range-sandy-ridge",
+   "name": "Range Sandy Ridge Data Facility Cluster",
+   "country": "Hong Kong",
+   "type": "timeline",
+   "from": "2029 (operations start, reported)",
+   "to": "Mid-2027 (phased operations start, reported)"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "cn-chindata-hec-shaoguan",
+   "name": "Chindata–HEC Shaoguan AI Green Compute Campus",
+   "country": "China",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "cn-gds-ulanqab-green-cluster",
+   "name": "GDS Ulanqab GW-Scale Green AI Data Center Cluster",
+   "country": "China",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "epoch-google-cedar-rapids",
+   "name": "Google Cedar Rapids",
+   "country": "United States",
+   "type": "timeline",
+   "from": "2027-05 — full capacity expected (Epoch estimate)",
+   "to": "2029-03 — full capacity expected (Epoch estimate)"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "epoch-google-cedar-rapids",
+   "name": "Google Cedar Rapids",
+   "country": "United States",
+   "type": "capacity",
+   "from": 314,
+   "to": 698
+  },
+  {
    "date": "2026-12-01",
    "id": "om-mubbadrah-salalah",
    "name": "Mubbadrah Salalah AI Data Centre Campus",
@@ -765,5 +808,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-01"
+ "updatedAt": "2026-12-03"
 }
