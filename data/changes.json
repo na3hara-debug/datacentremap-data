@@ -1,6 +1,54 @@
 {
  "changes": [
   {
+   "date": "2026-12-06",
+   "id": "us-meta-el-paso",
+   "name": "Meta El Paso Data Center",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "us-prologis-project-sail",
+   "name": "Project Sail Data Center Campus",
+   "country": "United States",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "us-aws-richmond-county",
+   "name": "AWS Richmond County AI Campus",
+   "country": "United States",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "us-google-west-memphis",
+   "name": "Google West Memphis Data Center",
+   "country": "United States",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "ca-beacon-indus",
+   "name": "Beacon AI Hub Indus",
+   "country": "Canada",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "ca-beacon-heartland-sturgeon",
+   "name": "Beacon Heartland AI Hub",
+   "country": "Canada",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
    "date": "2026-12-03",
    "id": "hk-range-sandy-ridge",
    "name": "Range Sandy Ridge Data Facility Cluster",
@@ -808,5 +856,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-03"
+ "updatedAt": "2026-12-06"
 }
