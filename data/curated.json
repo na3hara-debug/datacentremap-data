@@ -3414,7 +3414,7 @@
   "longitude": -101.56,
   "locationApproximate": true,
   "status": "permitting",
-  "statusNote": "TCEQ preliminarily approved 6GW of off-grid gas generation (Nov 2025). A US$150m tenant funding deal collapsed in Dec 2025; the Aug 2026 TensorWave lease (222MW) was terminated in Nov 2026. Nov 2026: an undisclosed investment-grade hyperscaler agreed to advance 600MW with a US$200m prepayment; development of the first 600MW begins in 2027 (Baxtel, 2026-11-13).",
+  "statusNote": "TCEQ preliminarily approved 6GW of off-grid gas generation (Nov 2025). A US$150m tenant funding deal collapsed in Dec 2025; the Aug 2026 TensorWave lease (222MW) was terminated in Nov 2026. Nov 2026: an undisclosed investment-grade hyperscaler agreed to advance 600MW with a US$200m prepayment; development of the first 600MW begins in 2027 (Baxtel, 2026-11-13). The 600MW hyperscaler agreement (2026-11-10) is a non-binding letter of intent; Fermi's Q3 2026 10-Q says Texas Tech may terminate the ground lease if a notice to proceed (requiring a signed 200MW+ Phase 1 tenant lease) is not obtained by 2026-12-31 (FourWeekMBA, 2026-11-30).",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
@@ -3440,6 +3440,10 @@
   "originalTargetYM": "2026-12",
   "sources": [
    {
+    "title": "FourWeekMBA — Fermi has 31 days to sign a 200MW tenant (Q3 10-Q)",
+    "url": "https://fourweekmba.com/ai-fermi-has-31-days-to-sign-a-200mw-tenant-or-risk-its-site/"
+   },
+   {
     "title": "Baxtel — Fermi secures 600MW hyperscaler deal, terminates TensorWave lease",
     "url": "https://baxtel.com/news/fermi-secures-600mw-hyperscaler-deal-terminates-tensorwave-lease"
    },
@@ -3452,7 +3456,7 @@
     "url": "https://news.constructconnect.com/150m-deal-fails-at-hypergrid-ai-project-fermi-america-stock-falls"
    }
   ],
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-06"
  },
  {
   "id": "us-homer-city-energy-campus",
@@ -4797,5 +4801,269 @@
    }
   ],
   "lastVerified": "2026-12-03"
+ },
+ {
+  "id": "us-meta-el-paso",
+  "name": "Meta El Paso Data Center",
+  "operator": "Meta",
+  "country": "United States",
+  "location": "El Paso, Texas",
+  "latitude": 31.76,
+  "longitude": -106.49,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Groundbreaking announced Oct 2025 (initial US$1.5bn, scalable to 1GW). Mar 2026: Meta raised the investment to more than US$10bn and said the campus will grow to 1GW. Feb 2026 reports cite 366MW of modular gas generation slated to come online by 2027.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 1000,
+   "quality": "confirmed",
+   "note": "Meta: campus to grow to 1GW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "More than US$10bn (raised from US$1.5bn initial, Mar 2026)",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "El Paso Electric grid (Meta-funded transmission lines and substations)",
+   "On-site modular natural gas generation (366MW reported)",
+   "Matched with 100% clean and renewable energy"
+  ],
+  "powerCategories": [
+   "grid",
+   "gas",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Meta — Breaking Ground on Our New AI-Optimized Data Center in El Paso",
+    "url": "https://about.fb.com/news/2025/10/metas-new-ai-optimized-data-center-el-paso/"
+   },
+   {
+    "title": "Baxtel — Meta plans 366MW of modular gas-fired units for 1GW El Paso data center",
+    "url": "https://baxtel.com/news/meta-plans-to-deploy-366mw-of-modular-gas-fired-units-to-support-a-1gw-data-center-in-el-paso-texas"
+   }
+  ],
+  "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "us-prologis-project-sail",
+  "name": "Project Sail Data Center Campus",
+  "operator": "Prologis (site under contract from Atlas Development)",
+  "country": "United States",
+  "location": "Off Welcome to Sargent Road and Wagers Mill Road, Coweta County, Georgia",
+  "latitude": 33.43,
+  "longitude": -84.87,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "Coweta County commissioners approved the 829-acre rezoning 3-2 on 2026-04-07 (nine buildings, up to 4.3m sq ft). Prologis has the site under contract; construction start dates not confirmed.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 900,
+   "quality": "reported",
+   "note": "Power requirement reported at rezoning"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$17bn (estimated)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Georgia Power grid (near Plant Yates)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "The Real Deal — Prologis wins approval for massive Georgia data center",
+    "url": "https://therealdeal.com/national/atlanta/2026/04/10/prologis-wins-approval-for-massive-georgia-data-center"
+   },
+   {
+    "title": "FOX 5 Atlanta — Coweta County approves massive Project Sail data center",
+    "url": "https://www.fox5atlanta.com/news/coweta-county-approves-massive-project-sail-data-center"
+   }
+  ],
+  "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "us-aws-richmond-county",
+  "name": "AWS Richmond County AI Campus",
+  "operator": "Amazon Web Services",
+  "country": "United States",
+  "location": "Energy Way Industrial Park, Rockingham, Richmond County, North Carolina (next to Duke Energy Smith Energy Complex)",
+  "latitude": 34.84,
+  "longitude": -79.74,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced by Governor Stein 2025-06-04: at least US$10bn over five years, about 800 acres, up to 20 buildings. No MW published; included as clearly hyperscale.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "At least US$10bn",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "Duke Energy grid (adjacent Smith Energy Complex gas plant)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "NC Commerce — Governor Stein announces Amazon plans to invest $10 billion",
+    "url": "https://www.commerce.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure"
+   },
+   {
+    "title": "Business North Carolina — Amazon plots state-record $10B data center project",
+    "url": "https://businessnc.com/amazon-plots-state-record-10b-data-center-project-in-richmond-county/"
+   }
+  ],
+  "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "us-google-west-memphis",
+  "name": "Google West Memphis Data Center",
+  "operator": "Google",
+  "country": "United States",
+  "location": "West Memphis, Crittenden County, Arkansas (1,100-acre site)",
+  "latitude": 35.15,
+  "longitude": -90.18,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "First phase announced 2025-10-02 (US$4bn through 2027). Oct 2026: about US$600m added for solar, battery storage and grid upgrades with Entergy Arkansas. No MW published; construction status not confirmed by sources opened.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "US$4bn (plus about US$600m in power and grid commitments, Oct 2026)",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "Entergy Arkansas grid",
+   "Big Island solar 440MW (PPA)",
+   "Battery storage (2,800MWh across supporting projects)"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable",
+   "battery"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Route Fifty — Google marks start of $4 billion AI data center in West Memphis",
+    "url": "https://www.route-fifty.com/artificial-intelligence/2025/10/google-state-and-local-officials-mark-start-4-billion-ai-data-center-west-memphis/408587/"
+   },
+   {
+    "title": "Construction Review Online — Google adds $600M in solar, storage and grid upgrades",
+    "url": "https://constructionreviewonline.com/4bn-west-memphis-data-center-project-google-adds-600m-in-solar-storage-and-grid-upgrades/2/"
+   }
+  ],
+  "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "ca-beacon-indus",
+  "name": "Beacon AI Hub Indus",
+  "operator": "Beacon AI Centers",
+  "country": "Canada",
+  "location": "Near Indus, Rocky View County, east of Calgary, Alberta (about 900 acres)",
+  "latitude": 50.89,
+  "longitude": -113.75,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Rocky View County approved the area structure plan and data centre land-use designation 2025-06-17. The Alberta Utilities Commission approved the 1,494MW Indus Thermal Power Plant with conditions on 2026-11-17; a county development permit is still required.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 400,
+   "quality": "reported",
+   "note": "Planned campus capacity (DCD)"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About C$4bn",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "On-site Indus Thermal Power Plant, 1,494MW natural gas (AUC-approved Nov 2026)",
+   "Solar farm (planned)"
+  ],
+  "powerCategories": [
+   "gas",
+   "renewable"
+  ],
+  "originalTargetDate": "December 2026 (energization target)",
+  "currentTargetDate": null,
+  "originalTargetYM": "2026-12",
+  "sources": [
+   {
+    "title": "Rocky View County — Proposed Beacon AI Hub Data Centre and Power Plant",
+    "url": "https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/beacon-ai-hub-area-structure-plan"
+   },
+   {
+    "title": "DCD — Details emerge around Beacon AI's planned 400MW Alberta campuses",
+    "url": "https://datacenterdynamics.com/en/news/details-emerge-around-beacon-ais-planned-400mw-alberta-data-center-campuses"
+   }
+  ],
+  "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "ca-beacon-heartland-sturgeon",
+  "name": "Beacon Heartland AI Hub",
+  "operator": "Beacon AI Centers",
+  "country": "Canada",
+  "location": "Sturgeon County (Alberta's Industrial Heartland), northeast of Edmonton, Alberta",
+  "latitude": 53.78,
+  "longitude": -113.25,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "The Alberta Utilities Commission approved the 920MW on-site gas plant on 2026-10-23 (the approval does not cover the data centre itself); construction expected to start Q4 2026 with the plant in service by end-2027. The Globe and Mail reported (2026-10-30) Anthropic in talks to lease the campus; no deal announced.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 800,
+   "quality": "reported",
+   "note": "Planned data centre capacity"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "On-site 920MW natural gas plant (AUC-approved Oct 2026)"
+  ],
+  "powerCategories": [
+   "gas"
+  ],
+  "originalTargetDate": "End 2027 (power plant in service)",
+  "currentTargetDate": "End 2027 (power plant in service)",
+  "sources": [
+   {
+    "title": "The Logic — Power plant for Alberta data centre campus gets green light",
+    "url": "https://thelogic.co/briefing/power-plant-for-alberta-data-centre-campus-gets-green-light/"
+   },
+   {
+    "title": "FourWeekMBA — Anthropic in talks for Edmonton AI campus with 920MW plant",
+    "url": "https://fourweekmba.com/ai-anthropic-in-talks-for-edmonton-ai-campus-with-920-mw-plant/"
+   }
+  ],
+  "lastVerified": "2026-12-06"
  }
 ]

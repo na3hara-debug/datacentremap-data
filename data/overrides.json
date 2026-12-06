@@ -105,5 +105,14 @@
  },
  "eg-atlas-borg-el-arab": {
   "summary": "A planned green AI data centre in New Borg El Arab near Alexandria, Egypt, with a 180MW first phase estimated at about US$2.15bn including an on-site solar park. Developers target financial close by end-2027 and first-phase service in Q4 2028."
+ },
+ "us-meta-el-paso": {
+  "summary": "Meta's AI-optimised campus in El Paso, Texas, which broke ground in October 2025 with an initial US$1.5bn budget. In March 2026 Meta raised the planned investment to more than US$10bn and said the site will grow to 1GW. It draws power from El Paso Electric, with Meta funding new transmission and substations, and uses closed-loop liquid cooling."
+ },
+ "us-prologis-project-sail": {
+  "summary": "A proposed nine-building data centre campus on 829 acres in rural Coweta County, south-west of Atlanta, rezoned for industrial use in April 2026. Prologis has the site under contract; the campus is reported to need about 900MW and has an estimated cost of around US$17bn. No construction start date has been confirmed."
+ },
+ "ca-beacon-heartland-sturgeon": {
+  "summary": "A planned 800MW AI data centre hub in Alberta's Industrial Heartland north-east of Edmonton, powered by its own 920MW gas plant. The Alberta Utilities Commission approved the plant in October 2026, with service targeted by the end of 2027. Anthropic was reported to be in lease talks, but no deal has been announced."
  }
 }
