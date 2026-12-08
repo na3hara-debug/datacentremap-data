@@ -1,6 +1,71 @@
 {
  "changes": [
   {
+   "date": "2026-12-08",
+   "id": "au-firmus-bell-bay",
+   "name": "Firmus Long Reach AI Factory (Bell Bay)",
+   "country": "Australia",
+   "type": "status",
+   "from": "permitting",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-ispt-julius-avenue",
+   "name": "ISPT Julius Avenue Data Centre",
+   "country": "Australia",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-macquarie-dc-macquarie-park",
+   "name": "Macquarie Engineering and Technology Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-airtrunk-kurri-kurri",
+   "name": "AirTrunk Kurri Kurri (Loxford) Data Centre",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-energy-north-project-ares",
+   "name": "Project Ares Hyperscale Data Centre",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-beetaloo-digital-weddell",
+   "name": "Beetaloo Digital Weddell Data Centre Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-hyperdc-moorabool-mbl1",
+   "name": "HyperDC MBL1 Moorabool Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "au-doverdc-south-morang-sm1b",
+   "name": "DoverDC SM1B South Morang",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
    "date": "2026-12-06",
    "id": "us-meta-el-paso",
    "name": "Meta El Paso Data Center",
@@ -856,5 +921,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-07"
+ "updatedAt": "2026-12-08"
 }

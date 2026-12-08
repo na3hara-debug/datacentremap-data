@@ -86,11 +86,21 @@
   "lat": 32.399543508385,
   "lng": -90.120485603023
  },
+ "165 Williamsons Road, South Morang VIC 3752, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -37.6435044,
+  "lng": 145.0813
+ },
  "175 Private Road 1604, Abilene, TX 79601, Shackelford County, United States": null,
  "1772-2396 145th St, Rosemount, MN 55068, USA, United States": {
   "by": "US Census Geocoder",
   "lat": 44.738819595512,
   "lng": -93.057004685235
+ },
+ "2 Alma Road, Macquarie Park NSW 2113, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -33.7751114,
+  "lng": 151.1231117
  },
  "2 Glendenning Road, Glendenning NSW 2761, Australia": {
   "by": "OpenStreetMap Nominatim",
@@ -211,6 +221,11 @@
   "lng": -91.715629615019
  },
  "5855 SW Kerry St, Cumming, IA 50061, United States": null,
+ "6-8 Julius Avenue, North Ryde NSW 2113, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -33.798616,
+  "lng": 151.143196
+ },
  "6000 Technology Blvd, Sandston, VA 23150, United States": {
   "by": "OpenStreetMap Nominatim",
   "lat": 37.4888273,
