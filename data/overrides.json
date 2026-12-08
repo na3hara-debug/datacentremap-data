@@ -114,5 +114,20 @@
  },
  "ca-beacon-heartland-sturgeon": {
   "summary": "A planned 800MW AI data centre hub in Alberta's Industrial Heartland north-east of Edmonton, powered by its own 920MW gas plant. The Alberta Utilities Commission approved the plant in October 2026, with service targeted by the end of 2027. Anthropic was reported to be in lease talks, but no deal has been announced."
+ },
+ "au-ispt-julius-avenue": {
+  "address": "6-8 Julius Avenue, North Ryde NSW 2113"
+ },
+ "au-macquarie-dc-macquarie-park": {
+  "address": "2 Alma Road, Macquarie Park NSW 2113"
+ },
+ "au-doverdc-south-morang-sm1b": {
+  "address": "165 Williamsons Road, South Morang VIC 3752"
+ },
+ "au-energy-north-project-ares": {
+  "summary": "An off-grid hyperscale campus proposed by Energy North on Murranji Station in the Northern Territory's Barkly Region, planned at 1GW of IT capacity with a first phase of about 500MW. It would run on up to 3GW of solar, a 16GWh battery and about 1GW of gas generation. The project is undergoing a full environmental impact assessment and its original 2028 first-power date has been dropped."
+ },
+ "au-airtrunk-kurri-kurri": {
+  "summary": "AirTrunk's proposed A$3.7bn campus on the former Hydro Aluminium smelter site near Kurri Kurri in the Hunter, sized at around 540MW. The State Significant Development application has been exhibited and awaits a NSW Government decision. AirTrunk has lined up exclusive talks for new wind, solar and battery projects to match its demand."
  }
 }

@@ -3721,8 +3721,8 @@
   "latitude": -41.15,
   "longitude": 146.88,
   "locationApproximate": true,
-  "status": "permitting",
-  "statusNote": "Development application lodged with George Town Council; public submissions closed 2026-06-29 (The Urban Developer, 2026-06-17). DCD (2026-09) reported the project had been granted approval, not yet confirmed by other sources. Firmus and CDC ended the wider Project Southgate partnership in 2026 (Baxtel, 2026-10-06).",
+  "status": "approved",
+  "statusNote": "George Town Council approved the development application 6-1 on 2026-08-25 with conditions (generator run limits, noise and air-quality assessments, updated bushfire plan). Next steps are detailed design, procurement and construction planning; no construction dates given. Firmus and CDC ended the wider Project Southgate partnership in 2026 (Baxtel, 2026-10-06).",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
@@ -3749,6 +3749,10 @@
   ],
   "sources": [
    {
+    "title": "W.Media — Firmus secures approval for 288MW Bell Bay AI factory",
+    "url": "https://w.media/firmus-secures-approval-for-288mw-bell-bay-ai-factory/"
+   },
+   {
     "title": "The Urban Developer — Firmus plots AI supercampus for Tassie mill site",
     "url": "https://www.theurbandeveloper.com/articles/firmus-technologies-ai-factory-bell-bay-gunns-pulp-mill-tasmania"
    },
@@ -3765,7 +3769,7 @@
     "url": "https://baxtel.com/news/firmus-and-cdc-scrap-1-6gw-project-southgate-with-just-42mw-built"
    }
   ],
-  "lastVerified": "2026-11-24"
+  "lastVerified": "2026-12-08"
  },
  {
   "id": "au-firmus-launceston",
@@ -5065,5 +5069,319 @@
    }
   ],
   "lastVerified": "2026-12-06"
+ },
+ {
+  "id": "au-ispt-julius-avenue",
+  "name": "ISPT Julius Avenue Data Centre",
+  "operator": "ISPT",
+  "country": "Australia",
+  "location": "6-8 Julius Avenue, North Ryde, Sydney NSW",
+  "latitude": -33.795,
+  "longitude": 151.139,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "NSW Independent Planning Commission approved the State Significant Development on 2026-11-26, with maximum consumption cut to 120MW from the 169MW originally proposed. Construction expected to take up to 30 months; no tenant named.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 120,
+   "quality": "confirmed",
+   "note": "Maximum electricity consumption per planning consent; IT vs facility basis not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "A$1.267bn (estimated development cost)",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "Grid",
+   "Additional firmed renewable supply matching demand (consent condition)",
+   "Diesel backup generators (up to 155MW)",
+   "On-site lithium-ion battery storage"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable",
+   "battery"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — NSW approves AU$1.27bn, 120MW Julius Avenue data centre",
+    "url": "https://w.media/?p=45782"
+   },
+   {
+    "title": "Construction Review — Julius Avenue Data Centre secures approval",
+    "url": "https://constructionreviewonline.com/julius-avenue-data-centre-in-nsw-secures-approval-as-australias-ispt-eyes-au1-27b-120mw-build-out/"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-macquarie-dc-macquarie-park",
+  "name": "Macquarie Engineering and Technology Campus",
+  "operator": "Macquarie Data Centres",
+  "country": "Australia",
+  "location": "2 Alma Road, Macquarie Park, Sydney NSW",
+  "latitude": -33.778,
+  "longitude": 151.121,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Site (3.42ha) bought for A$240m (option exercised July 2026). State Significant Development application SSD-151494240 at the 'prepare SEARs' stage, with assessment requirements requested in October 2026 (Baxtel, 2026-11-17). First load targeted for late 2029.",
+  "facilityType": "AI",
+  "itLoad": {
+   "mw": 200,
+   "quality": "reported",
+   "note": "200MW IT load per SSD filing as reported; peak demand 350-400MVA"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "A$2bn (estimated, reported)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "Late 2029 (first load)",
+  "currentTargetDate": "Late 2029 (first load)",
+  "sources": [
+   {
+    "title": "Baxtel — Macquarie Data Centres files plans for 200MW Macquarie Park campus",
+    "url": "https://baxtel.com/news/macquarie-data-centres-files-plans-for-200mw-macquarie-park-campus"
+   },
+   {
+    "title": "CRN Australia — Macquarie unveils plans for 200MW data centre campus",
+    "url": "https://www.crn.com.au/news/2026/data-center/macquarie-unveils-plans-for-200mw-data-centre-campus-as-ai-fuels-demand"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-airtrunk-kurri-kurri",
+  "name": "AirTrunk Kurri Kurri (Loxford) Data Centre",
+  "operator": "AirTrunk (Blackstone·CPP Investments)",
+  "country": "Australia",
+  "location": "Former Hydro Aluminium smelter site, Hart Road, Loxford, near Kurri Kurri, Hunter Region NSW",
+  "latitude": -32.8,
+  "longitude": 151.49,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "EIS for the State Significant Development (SSD-128819490) lodged September 2026 and placed on public exhibition; submissions have closed and the NSW Government will decide. AirTrunk signed an exclusivity agreement with European Energy Australia for up to 350MW wind, 260MW solar and 800MWh+ batteries (no PPA yet). Newcastle Herald reported Anthropic as front-runner to occupy the site from 2028 if approved; no tenant confirmed.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 540,
+   "quality": "reported",
+   "note": "540MW (W.Media); Newcastle Herald reports about 550MW; IT vs facility basis not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "A$3.7bn (approximate)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid via new 132kV connection and substation funded by AirTrunk",
+   "Planned renewable generation in NSW (European Energy Australia exclusivity: wind, solar, battery)"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable"
+  ],
+  "originalTargetDate": "2028 (reported, subject to approvals)",
+  "currentTargetDate": "2028 (reported, subject to approvals)",
+  "investors": [
+   "Blackstone",
+   "CPP Investments"
+  ],
+  "sources": [
+   {
+    "title": "W.Media — AirTrunk proposes AUD 3.7bn NSW data centre",
+    "url": "https://w.media/airtrunk-proposes-aud-3-7bn-nsw-data-centre-with-aud-37m-community-offer/"
+   },
+   {
+    "title": "Newcastle Herald — AirTrunk agrees Hunter clean energy deal for Kurri Kurri",
+    "url": "https://www.newcastleherald.com.au/story/9389861/airtrunk-agrees-hunter-clean-energy-deal-for-kurri-kurri/"
+   },
+   {
+    "title": "Newcastle Herald — Kurri Kurri data centre: Anthropic plans global AI hub",
+    "url": "https://www.newcastleherald.com.au/story/9361606/kurri-kurri-data-centre-anthropic-plans-4b-global-ai-hub/"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-energy-north-project-ares",
+  "name": "Project Ares Hyperscale Data Centre",
+  "operator": "Energy North",
+  "country": "Australia",
+  "location": "Murranji Station, Barkly Region, Northern Territory (about 52km north-west of Elliott)",
+  "latitude": -17.22,
+  "longitude": 133.19,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Off-grid campus under NT EPA assessment: referral accepted 2026-07-06, EIS-level assessment decided 2026-09-15, EIS terms of reference issued 2026-11-20. Also referred under the federal EPBC Act. On 2026-10-07 the NT EPA suspended its decision deadline to seek federal advice; Energy North then said its 2028-06-28 first-power date was indicative and no longer being worked to (Reuters, 2026-11-03).",
+  "facilityType": "AI",
+  "itLoad": {
+   "mw": 1000,
+   "quality": "confirmed",
+   "note": "1GW total IT capacity per NT EPA register; Phase 1 about 500MW"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Off-grid solar PV up to 3,000MWp",
+   "Battery storage up to 16GWh (MWh capacity)",
+   "Gas-fired generation about 1,038MW for firm and backup power"
+  ],
+  "powerCategories": [
+   "renewable",
+   "battery",
+   "gas"
+  ],
+  "originalTargetDate": "2028-06-28 (first power, regulatory filings)",
+  "currentTargetDate": null,
+  "originalTargetYM": "2028-06",
+  "sources": [
+   {
+    "title": "NT EPA — Project Ares assessment register",
+    "url": "https://ntepa.nt.gov.au/your-business/public-registers/environmental-impact-assessments-register/assessments-in-progress-register/project-ares"
+   },
+   {
+    "title": "Energy-Storage.news — Energy North submits 1GW off-grid hyperscale data centre",
+    "url": "https://www.energy-storage.news/energy-north-submits-1gw-off-grid-hyperscale-data-centre-with-16gwh-of-battery-storage-to-australias-epbc-act/"
+   },
+   {
+    "title": "Otago Daily Times (Reuters) — Australian outback data centre pulls timeline",
+    "url": "https://www.odt.co.nz/news/world/australian-outback-data-centre-pulls-timeline-a2olhr3y"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-beetaloo-digital-weddell",
+  "name": "Beetaloo Digital Weddell Data Centre Campus",
+  "operator": "Beetaloo Digital (Beetaloo Energy Australia)",
+  "country": "Australia",
+  "location": "Weddell, about 30km south of Darwin, Northern Territory",
+  "latitude": -12.63,
+  "longitude": 131.03,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "NT Government granted a 12-month exclusive commitment over a 185ha site for up to two hyperscale campuses (July 2026). Feasibility work and regulatory approvals still to be pursued; company in talks with potential partners. Non-binding MOU with Halliburton on upstream gas.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Up to A$40bn at full build-out",
+   "quality": "confirmed"
+  },
+  "powerSources": [
+   "On-site gas-fired generation up to 2GW using Beetaloo Basin shale gas",
+   "Renewables support (proposed)"
+  ],
+  "powerCategories": [
+   "gas",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "NT Territory Coordinator — Beetaloo Digital advances plans for Weddell data centre",
+    "url": "https://territorycoordinator.nt.gov.au/news-and-insights/beetaloo-digital-advances-plans-for-weddell-data-centre"
+   },
+   {
+    "title": "Mining Weekly — Gas-rich Australian region backs $28bn data centre project",
+    "url": "https://www.miningweekly.com/article/gas-rich-australian-region-backs-28bn-data-centre-project-2026-07-22"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-hyperdc-moorabool-mbl1",
+  "name": "HyperDC MBL1 Moorabool Campus",
+  "operator": "HyperDC",
+  "country": "Australia",
+  "location": "715 Ballan Road, Moorabool, west of Melbourne, Victoria",
+  "latitude": -38.05,
+  "longitude": 144.3,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Planning permit application filed for a 39ha campus (Baxtel, 2026-09-29). No construction schedule disclosed.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 400,
+   "quality": "reported",
+   "note": "400MW IT capacity per developer website as reported by Baxtel"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Baxtel — HyperDC files plans for 400MW data center campus west of Melbourne",
+    "url": "https://baxtel.com/posts/hyperdc-files-plans-for-400mw-data-center-campus-west-of-melbourne"
+   }
+  ],
+  "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "au-doverdc-south-morang-sm1b",
+  "name": "DoverDC SM1B South Morang",
+  "operator": "DoverDC",
+  "country": "Australia",
+  "location": "165 Williamsons Road, South Morang, northern Melbourne, Victoria (next to South Morang Terminal Station)",
+  "latitude": -37.64,
+  "longitude": 145.07,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Application received by the Victorian government on 2026-08-14 and assessed under the Development Facilitation Program; no permit issued yet. Sister project SM1A on the same site received a permit in September 2024.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 200,
+   "quality": "reported",
+   "note": "Up to 200MW; IT vs facility basis not disclosed"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid (adjacent South Morang Terminal Station)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "Late 2028 to early 2029 (initial operations)",
+  "currentTargetDate": "Late 2028 to early 2029 (initial operations)",
+  "originalTargetYM": "2028-12",
+  "currentTargetYM": "2028-12",
+  "sources": [
+   {
+    "title": "W.Media — Whittlesea seeks greater oversight as Dover plans 200MW Victorian facility",
+    "url": "https://w.media/whittlesea-seeks-greater-oversight-as-dover-plans-200mw-victorian-facility/"
+   },
+   {
+    "title": "DCD — Application filed for 200MW data center in Melbourne",
+    "url": "https://www.datacenterdynamics.com/en/news/application-filed-for-200mw-data-center-in-melbourne-australia/"
+   }
+  ],
+  "lastVerified": "2026-12-08"
  }
 ]
