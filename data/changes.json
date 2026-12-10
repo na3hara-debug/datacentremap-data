@@ -1,6 +1,102 @@
 {
  "changes": [
   {
+   "date": "2026-12-10",
+   "id": "kr-gs-donghae",
+   "name": "GS Donghae AI Data Center Campus",
+   "country": "South Korea",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "kr-lguplus-paju",
+   "name": "LG Uplus Paju AI Data Center",
+   "country": "South Korea",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "kr-samsungsds-gumi",
+   "name": "Samsung SDS Gumi AI Data Center",
+   "country": "South Korea",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "jp-airtrunk-osaka-new",
+   "name": "AirTrunk Osaka New Campus (2026 plan)",
+   "country": "Japan",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "jp-airtrunk-greater-tokyo-new",
+   "name": "AirTrunk Greater Tokyo Expansion (2026 plan)",
+   "country": "Japan",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "my-empyrion-my1-nusajaya",
+   "name": "Empyrion Digital MY1 Johor Campus",
+   "country": "Malaysia",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "th-trueidc-eec-ai",
+   "name": "True IDC AI Hyperscale Data Center (EEC)",
+   "country": "Thailand",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "th-haoyang-rayong",
+   "name": "Beijing Haoyang Rayong Data Center",
+   "country": "Thailand",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "in-adani-naraj",
+   "name": "Adani Naraj AI Data Centre Park",
+   "country": "India",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "in-digital-connexion-vizag",
+   "name": "Digital Connexion Visakhapatnam AI Campus",
+   "country": "India",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "in-sify-vizag",
+   "name": "Sify Visakhapatnam AI Data Centre Campus",
+   "country": "India",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "in-stt-palava",
+   "name": "STT GDC Palava Data Centre Campus",
+   "country": "India",
+   "type": "new",
+   "to": "construction"
+  },
+  {
    "date": "2026-12-08",
    "id": "au-firmus-bell-bay",
    "name": "Firmus Long Reach AI Factory (Bell Bay)",
@@ -921,5 +1017,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-08"
+ "updatedAt": "2026-12-10"
 }
