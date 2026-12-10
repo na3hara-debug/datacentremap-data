@@ -1127,7 +1127,7 @@
   "powerSources": [],
   "originalTargetDate": null,
   "currentTargetDate": "2028 (AI factory 200MW)",
-  "lastVerified": "2026-11-10",
+  "lastVerified": "2026-12-10",
   "id": "kr-naver-gak-sejong",
   "name": "NAVER Gak Sejong",
   "operator": "NAVER Cloud",
@@ -1136,7 +1136,7 @@
   "latitude": 36.48,
   "longitude": 127.29,
   "status": "operational",
-  "statusNote": "Phase 1 opened 2023-11 (partial). 2026-10-29 Brookfield financing of up to US$9bn — AI factory expansion 55MW (H1 2027) → 100MW (end 2027) → 200MW (2028)",
+  "statusNote": "Phase 1 opened 2023-11 (partial). 2026-10-29 Brookfield financing of up to US$9bn — AI factory expansion 55MW (H1 2027) → 100MW (end 2027) → 200MW (2028). 2026-06: government mega-project plan lists Naver for 1GW of AI data centre capacity centred on Sejong, first phase by 2029 (site details not disclosed)",
   "facilityType": "Hyperscale cloud",
   "sources": [
    {
@@ -1146,6 +1146,10 @@
    {
     "title": "Baxtel — Naver $9B Brookfield deal, 200MW AI factory",
     "url": "https://baxtel.com/news/naver-signs-9b-brookfield-deal-for-200mw-sejong-ai-factory"
+   },
+   {
+    "title": "Seoul Economic Daily — Korea targets 550 trillion won AI data center push in Ulsan, Donghae, Sejong",
+    "url": "https://en.sedaily.com/technology/2026/06/29/korea-targets-550-trillion-won-ai-data-center-push-in-ulsan"
    }
   ],
   "investors": [
@@ -1164,10 +1168,12 @@
   "gridConnection": null,
   "operationalNow": null,
   "investment": null,
-  "powerSources": [],
-  "originalTargetDate": null,
-  "currentTargetDate": null,
-  "lastVerified": "2026-11-10",
+  "powerSources": [
+   "Grid (KEPCO 300MW supply agreement)"
+  ],
+  "originalTargetDate": "Q1 2028 (Phase 1 RFS)",
+  "currentTargetDate": "Q1 2028 (Phase 1 RFS)",
+  "lastVerified": "2026-12-10",
   "id": "kr-nfd-dangjin",
   "name": "NFD Korea Dangjin Campus",
   "operator": "NFD Korea",
@@ -1176,14 +1182,20 @@
   "latitude": 36.89,
   "longitude": 126.63,
   "status": "approved",
-  "statusNote": "Building permit and KEPCO power agreement secured 2026-06 (reported). Construction start not disclosed",
+  "statusNote": "Building permit and KEPCO 300MW power agreement secured 2026-06 (reported). 2026-09-09 investment agreement added a 100MW parcel (Building C, permitting targeted by 2026-12). Construction of the first 200MW phase was set to begin in early November 2026 (start not yet confirmed). Phase 1 (Building A) RFS targeted Q1 2028, full 300MW during 2028",
   "facilityType": "Hyperscale cloud",
   "sources": [
    {
     "title": "Baxtel — NFD Korea 300MW campus",
     "url": "https://baxtel.com/data-center/sc-zeus-samsong-bldg-b"
+   },
+   {
+    "title": "Mingtiandi — NFD Korea 300MW AI data center campus in Dangjin",
+    "url": "https://www.mingtiandi.com/sponsored/nfd-korea-breaks-ground-on-300mw-ai-data-center-campus-in-danjin/"
    }
-  ]
+  ],
+  "originalTargetYM": "2028-03",
+  "currentTargetYM": "2028-03"
  },
  {
   "locationApproximate": true,
@@ -5383,5 +5395,490 @@
    }
   ],
   "lastVerified": "2026-12-08"
+ },
+ {
+  "id": "kr-gs-donghae",
+  "name": "GS Donghae AI Data Center Campus",
+  "operator": "GS AI Infra (GS Group)",
+  "country": "South Korea",
+  "location": "Bukpyeong No. 2 General Industrial Complex, Donghae, Gangwon",
+  "latitude": 37.47,
+  "longitude": 129.12,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Ground broken 2026-11-28 (Korea JoongAng Daily). First 100MW building targeted for Q2 2028; remaining Phase 1 (1.2GW: 700MW at Bukpyeong plus 500MW on additional land) in stages by 2029; Phase 2 adds another 1.2GW. One of the government-backed gigawatt-scale AI data centre projects. No tenant named.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 2400,
+   "quality": "reported",
+   "note": "Two phases of 1.2GW each; first building 100MW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About KRW 30 trillion for the full campus (Phase 1 KRW 15 trillion); up to KRW 120 trillion including GPUs and memory",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid (154kV from Bukpyeong Substation, 345kV from GS Donghae Electric Power, new on-site substation)"
+  ],
+  "originalTargetDate": "Q2 2028 (first 100MW building)",
+  "currentTargetDate": "Q2 2028 (first 100MW building)",
+  "originalTargetYM": "2028-06",
+  "currentTargetYM": "2028-06",
+  "sources": [
+   {
+    "title": "Korea JoongAng Daily — GS breaks ground on 30 trillion won AI data center in Donghae",
+    "url": "https://www.koreajoongangdaily.com/business/gs-breaks-ground-on-30-trillion-won-ai-data-center-in-donghae/12995971"
+   },
+   {
+    "title": "Second Order — GS Group breaks ground on 100 MW of a 2.4 GW Korea AI campus",
+    "url": "https://secondorderbytkn.substack.com/p/gs-group-breaks-ground-on-100-mw"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "kr-lguplus-paju",
+  "name": "LG Uplus Paju AI Data Center",
+  "operator": "LG Uplus",
+  "country": "South Korea",
+  "location": "Wollong-myeon, Paju, Gyeonggi (former LG Display industrial site)",
+  "latitude": 37.8,
+  "longitude": 126.8,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Building 1 (50MW) about 20% complete in June 2026 and fully contracted to one unnamed large customer; completion due June 2027. Board approved second-phase investment (Computer Centers 2 and 3) on 2026-07-29; Computer Center 4 in design.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 200,
+   "quality": "reported",
+   "note": "200MW power supply secured; Building 1 is 50MW (about 30MW IT load)"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Additional KRW 1.3 trillion (US$910m) approved for second phase; total not disclosed",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid (345kV substation with 154kV backup line)"
+  ],
+  "originalTargetDate": "June 2027 (Building 1)",
+  "currentTargetDate": "June 2027 (Building 1)",
+  "originalTargetYM": "2027-06",
+  "currentTargetYM": "2027-06",
+  "sources": [
+   {
+    "title": "Korea JoongAng Daily — Paju AI data center at heart of LG U+ order push",
+    "url": "https://www.koreajoongangdaily.com/business/paju-ai-data-center-at-heart-of-lg-us-33-billion-order-push/12585363"
+   },
+   {
+    "title": "W.Media — LG Uplus to invest additional US$910 million for Paju AIDC expansion",
+    "url": "https://w.media/lg-uplus-to-invest-additional-us-910-million-for-paju-aidc-expansion/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "kr-samsungsds-gumi",
+  "name": "Samsung SDS Gumi AI Data Center",
+  "operator": "Samsung SDS",
+  "country": "South Korea",
+  "location": "Former Samsung Gumi plant 1 site, Gongdan-dong, Gumi, Gyeongsangbuk-do",
+  "latitude": 36.1,
+  "longitude": 128.38,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Construction started on 2026-11-02 on a 46,281 sq m site. Opens with 60MW, designed for phased expansion to 120MW; completion expected by end-2028.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 120,
+   "quality": "reported",
+   "note": "60MW initial, designed to expand to 120MW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "KRW 427.3bn (about US$320m)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": "End 2028 (completion)",
+  "currentTargetDate": "End 2028 (completion)",
+  "originalTargetYM": "2028-12",
+  "currentTargetYM": "2028-12",
+  "sources": [
+   {
+    "title": "Data Centre Magazine — Samsung SDS breaks ground on 60–120MW AI data centre in Gumi",
+    "url": "https://datacentremagazine.com/news/samsung-sds-breaks-ground-on-60-120mw-ai-data-centre-in-gumi"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "jp-airtrunk-osaka-new",
+  "name": "AirTrunk Osaka New Campus (2026 plan)",
+  "operator": "AirTrunk",
+  "country": "Japan",
+  "location": "Osaka (site not disclosed)",
+  "latitude": 34.69,
+  "longitude": 135.5,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced 2026-12-04 as part of a ~US$20bn Japan expansion; in planning, initial capacity expected from 2029. Specific site not disclosed.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 130,
+   "quality": "confirmed",
+   "note": "\"More than 130MW of IT capacity\""
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$4bn (JPY 600bn) planned",
+   "quality": "confirmed"
+  },
+  "powerSources": [],
+  "originalTargetDate": "2029 (initial capacity)",
+  "currentTargetDate": "2029 (initial capacity)",
+  "originalTargetYM": "2029-12",
+  "currentTargetYM": "2029-12",
+  "sources": [
+   {
+    "title": "TelecomTV — AirTrunk plans circa $20bn for new developments in Japan",
+    "url": "https://www.telecomtv.com/content/digital-platforms-services/airtrunk-plans-circa-20bn-for-new-developments-in-japan-under-its-30bn-roadmap-56809/"
+   },
+   {
+    "title": "Mingtiandi — AirTrunk plans $20B Japan data centre expansion adding 900MW",
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/blackstones-airtrunk-plans-20b-japan-data-centre-expansion-adding-900mw/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "jp-airtrunk-greater-tokyo-new",
+  "name": "AirTrunk Greater Tokyo Expansion (2026 plan)",
+  "operator": "AirTrunk",
+  "country": "Japan",
+  "location": "Greater Tokyo (sites not disclosed)",
+  "latitude": 35.68,
+  "longitude": 139.69,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced 2026-12-04 as part of a ~US$20bn Japan expansion; 360MW+ of IT capacity over the next few years, initial capacity expected from 2029. Sites not disclosed (may span more than one campus).",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 360,
+   "quality": "confirmed",
+   "note": "\"360MW+ of IT capacity\""
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$10bn (JPY 1.5 trillion) planned",
+   "quality": "confirmed"
+  },
+  "powerSources": [],
+  "originalTargetDate": "2029 (initial capacity)",
+  "currentTargetDate": "2029 (initial capacity)",
+  "originalTargetYM": "2029-12",
+  "currentTargetYM": "2029-12",
+  "sources": [
+   {
+    "title": "TelecomTV — AirTrunk plans circa $20bn for new developments in Japan",
+    "url": "https://www.telecomtv.com/content/digital-platforms-services/airtrunk-plans-circa-20bn-for-new-developments-in-japan-under-its-30bn-roadmap-56809/"
+   },
+   {
+    "title": "Mingtiandi — AirTrunk plans $20B Japan data centre expansion adding 900MW",
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/blackstones-airtrunk-plans-20b-japan-data-centre-expansion-adding-900mw/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "my-empyrion-my1-nusajaya",
+  "name": "Empyrion Digital MY1 Johor Campus",
+  "operator": "Empyrion Digital",
+  "country": "Malaysia",
+  "location": "SiLC Industrial Cluster, Nusajaya, Johor",
+  "latitude": 1.43,
+  "longitude": 103.62,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Site and TNB electricity supply agreement approved (announced 2025-12-09). Phase 1 (40MW) topped out in August 2026; ready-for-service moved to Q1 2027 from Q4 2026.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 200,
+   "quality": "reported",
+   "note": "Five 40MW buildings (\"200+MW\" campus)"
+  },
+  "campusPower": null,
+  "gridConnection": {
+   "mw": 145,
+   "quality": "confirmed",
+   "note": "Initial TNB power allocation, scalable to full campus"
+  },
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid (TNB)",
+   "Green energy via long-term PPAs"
+  ],
+  "originalTargetDate": "Q4 2026 (first phase RFS)",
+  "currentTargetDate": "Q1 2027 (Phase 1, 40MW RFS)",
+  "originalTargetYM": "2026-12",
+  "currentTargetYM": "2027-03",
+  "investors": [
+   "Seraya Partners"
+  ],
+  "sources": [
+   {
+    "title": "Empyrion Digital — Johor hyperscale data centre campus announcement",
+    "url": "https://empyriondigital.com/empyrion-digital-unveils-johors-newest-large-scale-next-generation-hyperscale-data-centre-campus/"
+   },
+   {
+    "title": "W.Media — Empyrion Digital tops out Phase 1 of maiden data center in Johor",
+    "url": "https://w.media/?p=42366"
+   },
+   {
+    "title": "Developing Telecoms — Empyrion Digital cleared to build 200MW data centre in Malaysia",
+    "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/19474-empyrion-digital-cleared-to-build-200-mw-data-centre-in-malaysia.html"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "th-trueidc-eec-ai",
+  "name": "True IDC AI Hyperscale Data Center (EEC)",
+  "operator": "True IDC",
+  "country": "Thailand",
+  "location": "Eastern Economic Corridor (exact site not disclosed)",
+  "latitude": 13.2,
+  "longitude": 101.1,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Ground broken 2026-04-02; BOI-approved first phase scheduled to be operational by 2027. True IDC operates under CP Group in partnership with GIP-BlackRock.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 250,
+   "quality": "reported",
+   "note": "250MW total (IT vs total not specified)"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "THB 77bn (about US$2.36bn)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": "2027 (first phase)",
+  "currentTargetDate": "2027 (first phase)",
+  "originalTargetYM": "2027-12",
+  "currentTargetYM": "2027-12",
+  "sources": [
+   {
+    "title": "W.Media — True IDC breaks ground on US$2.4 billion data center in Thailand",
+    "url": "https://w.media/true-idc-breaks-ground-on-us-2-4-billion-data-center-in-thailand/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "th-haoyang-rayong",
+  "name": "Beijing Haoyang Rayong Data Center",
+  "operator": "Haoyang Data Center 1 (Thailand) Ltd (Beijing Haoyang Cloud & Data Technology)",
+  "country": "Thailand",
+  "location": "WHA Eastern Seaboard Industrial Estate 4, Rayong",
+  "latitude": 13.0,
+  "longitude": 101.2,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "BOI approved the project in March 2025; land purchase from WHA announced 2025-06-11 with operation expected in 2026. No construction progress update found as of 2026-12.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 300,
+   "quality": "reported",
+   "note": "300MW IT load per WHA"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "THB 72.67bn (about US$2.2bn)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid",
+   "Renewable energy integration planned"
+  ],
+  "originalTargetDate": "2026 (operation)",
+  "currentTargetDate": "2026 (operation)",
+  "originalTargetYM": "2026-12",
+  "currentTargetYM": "2026-12",
+  "sources": [
+   {
+    "title": "WHA Industrial Estate — 72.67 billion baht for ASEAN's largest data center",
+    "url": "https://www.wha-industrialestate.com/jp/updates/customer-news/1540/7267-billion-baht-for-aseans-largest-data-center-reaffirming-thailands-digital-leadership"
+   },
+   {
+    "title": "Mingtiandi — Thailand approves $2.7B in data centre projects",
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/thailand-approves-2-7b-in-data-centre-projects"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "in-adani-naraj",
+  "name": "Adani Naraj AI Data Centre Park",
+  "operator": "High Density Data Centre Ltd (Adani Infra)",
+  "country": "India",
+  "location": "Naraj, near Cuttack, Odisha",
+  "latitude": 20.47,
+  "longitude": 85.78,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "Cleared by the Odisha High-Level Clearance Authority (reported 2026-09-29) on about 250 acres. No construction or completion timeline disclosed; local opposition over water use reported.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 1000,
+   "quality": "reported",
+   "note": "1GW (IT vs total not specified)"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "INR 1.04 lakh crore",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Entrepreneur India — Adani arm gets nod for INR 1.04 lakh cr Odisha data centre",
+    "url": "https://india.entrepreneur.com/business-news/adani-arm-gets-nod-for-inr-1-04-lakh-cr-odisha-data-centre"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "in-digital-connexion-vizag",
+  "name": "Digital Connexion Visakhapatnam AI Campus",
+  "operator": "Digital Connexion (Reliance / Brookfield / Digital Realty JV)",
+  "country": "India",
+  "location": "Visakhapatnam, Andhra Pradesh (site not disclosed)",
+  "latitude": 17.69,
+  "longitude": 83.22,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "MoU with the Andhra Pradesh government signed November 2025 for a 1GW campus on 400 acres, developed through 2030. No later milestone found.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 1000,
+   "quality": "reported",
+   "note": "1GW campus"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "US$11bn through 2030",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": "2030 (build-out)",
+  "currentTargetDate": "2030 (build-out)",
+  "originalTargetYM": "2030-12",
+  "currentTargetYM": "2030-12",
+  "investors": [
+   "Reliance Industries",
+   "Brookfield",
+   "Digital Realty"
+  ],
+  "sources": [
+   {
+    "title": "DCD — Digital Connexion signs MoU to build 1GW campus in Andhra Pradesh",
+    "url": "https://www.datacenterdynamics.com/en/news/digital-connexion-signs-mou-to-build-1gw-campus-in-andhra-pradesh-india/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "in-sify-vizag",
+  "name": "Sify Visakhapatnam AI Data Centre Campus",
+  "operator": "Sify Infinit Spaces Ltd",
+  "country": "India",
+  "location": "Madhurawada / Paradesipalem, Visakhapatnam, Andhra Pradesh",
+  "latitude": 17.81,
+  "longitude": 83.37,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "Andhra Pradesh government approved the INR 15,266 crore expansion and allotted 25 further acres for phase two (July 2026), partly subject to pending land cases. Phase 1 must be implemented before remaining land is allocated.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 500,
+   "quality": "reported",
+   "note": "500MW total project"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "INR 15,266 crore (about US$1.6bn)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — Andhra Pradesh allocates extra 25 acres for Sify's 500MW DC",
+    "url": "https://w.media/andhra-pradesh-allocates-extra-25-acres-for-sifys-500-mw-dc/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
+ },
+ {
+  "id": "in-stt-palava",
+  "name": "STT GDC Palava Data Centre Campus",
+  "operator": "ST Telemedia Global Data Centres India",
+  "country": "India",
+  "location": "Palava, Mumbai Metropolitan Region, Maharashtra",
+  "latitude": 19.15,
+  "longitude": 73.08,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Ground broken March 2026 on a 46-acre site under an October 2025 MoU with the Maharashtra government; 50MW initial IT load, scalable to about 400MW.",
+  "facilityType": "Colocation",
+  "itLoad": {
+   "mw": 400,
+   "quality": "reported",
+   "note": "50MW initial IT load, scalable to about 400MW"
+  },
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "INR 5,000 crore (Maharashtra MoU)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — STT GDC India breaks ground for data center campus in Palava",
+    "url": "https://w.media/stt-gdc-india-breaks-ground-for-data-center-campus-in-palava/"
+   }
+  ],
+  "lastVerified": "2026-12-10"
  }
 ]

@@ -129,5 +129,14 @@
  },
  "au-airtrunk-kurri-kurri": {
   "summary": "AirTrunk's proposed A$3.7bn campus on the former Hydro Aluminium smelter site near Kurri Kurri in the Hunter, sized at around 540MW. The State Significant Development application has been exhibited and awaits a NSW Government decision. AirTrunk has lined up exclusive talks for new wind, solar and battery projects to match its demand."
+ },
+ "kr-gs-donghae": {
+  "summary": "GS Group's AI data centre campus in Donghae's Bukpyeong industrial complex, planned at 2.4GW in two 1.2GW phases. Construction began in November 2026, with the first 100MW building targeted for the second quarter of 2028 and the rest of Phase 1 by 2029. It is one of South Korea's government-backed gigawatt-scale AI data centre projects, and no tenant has been named."
+ },
+ "kr-lguplus-paju": {
+  "summary": "LG Uplus is building a 200MW-class AI data centre on a former LG Display site in Paju, north of Seoul. The first 50MW building is fully contracted to an unnamed customer and is due in June 2027, and a second phase of two more buildings was approved in July 2026."
+ },
+ "jp-airtrunk-greater-tokyo-new": {
+  "summary": "Part of AirTrunk's roughly US$20bn Japan expansion announced in December 2026, adding more than 360MW of IT capacity in Greater Tokyo. Sites have not been disclosed, and initial capacity is expected from 2029."
  }
 }
