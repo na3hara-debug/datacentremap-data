@@ -1,6 +1,71 @@
 {
  "changes": [
   {
+   "date": "2026-12-13",
+   "id": "es-azora-tillion-villamayor",
+   "name": "Tillion Data Centers Villamayor de Gállego Campus",
+   "country": "Spain",
+   "type": "status",
+   "from": "announced",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "de-digitalrealty-neuss",
+   "name": "Digital Realty Neuss Campus (Speira Rheinwerk site)",
+   "country": "Germany",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "dk-atnorth-den02-varde",
+   "name": "atNorth DEN02 Campus",
+   "country": "Denmark",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "pt-dayone-pego-abrantes",
+   "name": "DayOne Pego Data Centre Campus",
+   "country": "Portugal",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "ie-red-admiral-rochfortbridge",
+   "name": "Red Admiral Rochfortbridge Data Centre Campus",
+   "country": "Ireland",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "hr-pantheon-topusko",
+   "name": "Pantheon AI Topusko Data Centre Campus",
+   "country": "Croatia",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "uk-equinix-south-mimms",
+   "name": "Equinix Hertfordshire Campus (formerly DC01UK), South Mimms",
+   "country": "United Kingdom",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "pl-wbs-power-lublewo",
+   "name": "WBS Power Lublewo Hyperscale Data Centre Campus",
+   "country": "Poland",
+   "type": "new",
+   "to": "announced"
+  },
+  {
    "date": "2026-12-10",
    "id": "kr-gs-donghae",
    "name": "GS Donghae AI Data Center Campus",
@@ -1017,5 +1082,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-10"
+ "updatedAt": "2026-12-13"
 }
