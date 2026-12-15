@@ -138,5 +138,11 @@
  },
  "jp-airtrunk-greater-tokyo-new": {
   "summary": "Part of AirTrunk's roughly US$20bn Japan expansion announced in December 2026, adding more than 360MW of IT capacity in Greater Tokyo. Sites have not been disclosed, and initial capacity is expected from 2029."
+ },
+ "sa-sdaia-hexagon-riyadh": {
+  "summary": "A government data centre being built in Riyadh by the Saudi Data and AI Authority, billed as the world's largest government facility by capacity at 480MW. Construction began with a foundation-stone ceremony in January 2026, with AlBawani as main contractor and a reported investment of about US$2.7bn."
+ },
+ "za-equinix-king-air-cape-town": {
+  "summary": "Equinix plans two data centres on former golf-course land next to Cape Town International Airport, with combined electrical demand of roughly 170MW. The city's planning tribunal approved the rezoning in July 2026, but community groups have appealed and site development and building plans are still needed."
  }
 }

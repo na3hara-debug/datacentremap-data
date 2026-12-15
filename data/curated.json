@@ -2638,7 +2638,7 @@
   "originalTargetDate": "December 2026 (initial phase)",
   "currentTargetDate": "December 2026 (initial phase)",
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-15",
   "id": "ae-khazna-qaj1-ajman",
   "name": "Khazna QAJ1 Ajman AI Data Centre",
   "operator": "Khazna Data Centers (G42)",
@@ -2647,7 +2647,7 @@
   "latitude": 25.4,
   "longitude": 55.48,
   "status": "construction",
-  "statusNote": "Steel structures complete and construction progressing (MEED, 2025-04-22); initial phase due December 2026",
+  "statusNote": "Steel structures complete (MEED, 2025-04-22); Khazna completed a scheduled construction phase in 2026 and expects customer handover over the coming months (IT Magazine ME, 2026-12-09). Tier III design certified.",
   "facilityType": "AI",
   "powerCategories": [
    "grid"
@@ -2660,6 +2660,10 @@
    {
     "title": "MEED — Khazna breaks ground on new UAE data centre projects",
     "url": "https://www.meed.com/khazna-breaks-ground-on-new-uae-data-centre-projects/"
+   },
+   {
+    "title": "IT Magazine ME — Khazna Data Centers completes first 200MW build at AI campus and Ajman phase",
+    "url": "https://itmagazineme.com/khazna-data-centers-completes-first-200mw-build-at-ai-campus-and-ajman-phase/"
    }
   ]
  },
@@ -6183,5 +6187,205 @@
    }
   ],
   "lastVerified": "2026-12-13"
+ },
+ {
+  "id": "sa-sdaia-hexagon-riyadh",
+  "name": "Hexagon Government Data Centre",
+  "operator": "Saudi Data and AI Authority (SDAIA)",
+  "country": "Saudi Arabia",
+  "location": "Riyadh",
+  "latitude": 24.71,
+  "longitude": 46.68,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Foundation stone laid in Riyadh at the start of January 2026 (Saudi Gazette, W.Media); AlBawani named main contractor. No completion date published.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 480,
+   "quality": "confirmed",
+   "note": "480MW total capacity announced by SDAIA; IT vs total not specified"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$2.7bn (SAR 10bn)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid",
+   "Renewable energy (integrated, unspecified)"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — SDAIA lays foundation stone for 480MW Hexagon government data center in Riyadh",
+    "url": "https://w.media/sdaia-lays-foundation-stone-for-480mw-hexagon-government-data-center-in-riyadh/"
+   },
+   {
+    "title": "Saudi Gazette — Foundation stone laid for Hexagon, world's largest government data center, in Riyadh",
+    "url": "https://saudigazette.com.sa/article/657868/SAUDI-ARABIA/Foundation-stone-laid-for-Hexagon-worlds-largest-government-data-center-in-Riyadh"
+   },
+   {
+    "title": "Gulf News — Saudi Arabia to build world's largest government data centre in $2.7 billion digital infrastructure drive",
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-build-worlds-largest-government-data-centre-in-27-billion-digital-infrastructure-drive-1.500397013"
+   },
+   {
+    "title": "Zawya — Saudi AlBawani named main contractor for Hexagon data centre facility",
+    "url": "https://www.zawya.com/en/business/technology-and-telecom/saudi-albawani-named-main-contractor-for-hexagon-data-centre-facility-fei2pxcc"
+   }
+  ],
+  "lastVerified": "2026-12-15"
+ },
+ {
+  "id": "sa-airtrunk-humain-riyadh",
+  "name": "AirTrunk–HUMAIN Saudi Data Centre Campus",
+  "operator": "AirTrunk / HUMAIN",
+  "country": "Saudi Arabia",
+  "location": "Riyadh (reported; site not disclosed)",
+  "latitude": 24.69,
+  "longitude": 46.72,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Partnership and ~US$3bn initial campus announced 2025-10-28; contractor bids for the 250MW campus were due 2026-05-04 (MEED / Construction Review). No contract award or construction start confirmed as of 2026-12.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 250,
+   "quality": "reported",
+   "note": "250MW per MEED tender report; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$3bn for the initial campus",
+   "quality": "confirmed"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Blackstone — HUMAIN and Blackstone-backed AirTrunk announce partnership to build data centers in Saudi Arabia",
+    "url": "https://www.blackstone.com/news/press/humain-and-blackstone-backed-airtrunk-announce-partnership-to-build-state-of-the-art-data-centers-in-the-kingdom-of-saudi-arabia/"
+   },
+   {
+    "title": "MEED — Firms prepare bids for 250MW Airtrunk data centre",
+    "url": "https://www.meed.com/firms-prepare-250mw-airtrunk-data-centre-bids"
+   },
+   {
+    "title": "Construction Review — $3bn AirTrunk data center campus in Saudi Arabia prepares to receive project bids",
+    "url": "https://constructionreviewonline.com/3bn-airtrunk-data-center-campus-in-saudi-arabia-prepares-to-receive-project-bids/"
+   },
+   {
+    "title": "Renewable Vision — AirTrunk-HUMAIN Riyadh data center",
+    "url": "https://renewablevision.com.sa/en/data/projects/airtrunk-humain"
+   }
+  ],
+  "lastVerified": "2026-12-15"
+ },
+ {
+  "id": "za-equinix-king-air-cape-town",
+  "name": "Equinix King Air Industria Data Centres (Cape Town Airport)",
+  "operator": "Equinix",
+  "country": "South Africa",
+  "location": "King Air Industria, near Cape Town International Airport, Cape Town",
+  "latitude": -33.958,
+  "longitude": 18.588,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Rezoning, subdivision and consolidation for two data centres approved 4-1 by Cape Town's Municipal Planning Tribunal on 2026-07-15; appeal by Housing Assembly and Foxglove heard by the Planning Appeals Advisory Panel (2026-10). Site Development Plan and building plans still required.",
+  "facilityType": "Colocation",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 174,
+   "quality": "reported",
+   "note": "About 174MW electrical demand for two data centres (GroundUp/EWN); Equinix called a 160MW peak figure a maximum-case scenario"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "EWN — Giant data centres get the first green light from Cape Town tribunal",
+    "url": "https://www.ewn.co.za/2026/07/15/giant-data-centres-get-the-first-green-light-from-cape-town-tribunal"
+   },
+   {
+    "title": "EWN — City of Cape Town denies locking applicants out of data centre appeal",
+    "url": "https://www.ewn.co.za/2026/10/13/city-of-cape-town-denies-locking-applicants-out-of-data-centre-appeal"
+   },
+   {
+    "title": "TechCentral — Activists challenge 160MW Cape Town data centre project",
+    "url": "https://techcentral.co.za/activists-challenge-160mw-cape-town-data-centre-project/281431/"
+   },
+   {
+    "title": "Daily Maverick — New data centres set to swallow 34% of Cape Town's current electricity supply",
+    "url": "https://www.dailymaverick.co.za/article/2026-04-28-new-data-centres-set-to-swallow-34-of-cape-towns-current-electricity-supply/"
+   }
+  ],
+  "lastVerified": "2026-12-15"
+ },
+ {
+  "id": "ma-nexus-core-nouaceur",
+  "name": "Nexus Core AI Factory, Nouaceur",
+  "operator": "Nexus Core Systems",
+  "tenant": "NAVER Cloud (platform operator)",
+  "country": "Morocco",
+  "location": "Nouaceur, near Casablanca",
+  "latitude": 33.37,
+  "longitude": -7.58,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced 2025-06/07 with NAVER Cloud, Lloyds Capital and Maroc Telecom; site in Nouaceur selected and 666ha approved by the Casablanca-Settat Regional Council (reported 2026-04). Initial ~40MW phase was due Q1 2026 but has slipped; no construction start confirmed.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 500,
+   "quality": "reported",
+   "note": "Up to 500MW full programme; initial phase over 40MW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$1.2bn",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Renewable energy supplied by TAQA Morocco (up to 500MW)"
+  ],
+  "powerCategories": [
+   "renewable"
+  ],
+  "originalTargetDate": "Q1 2026 (first phase)",
+  "currentTargetDate": null,
+  "originalTargetYM": "2026-03",
+  "investors": [
+   "Lloyds Capital"
+  ],
+  "sources": [
+   {
+    "title": "Intelligent CIO — Nexus Core Systems to build 500 MW AI factory in Morocco backed by NAVER Cloud",
+    "url": "https://www.intelligentcio.com/africa/2025/07/28/nexus-core-systems-to-build-500-mw-ai-factory-in-morocco-backed-by-naver-cloud-and-powered-by-renewable-energy/"
+   },
+   {
+    "title": "Morocco World News — Data center mega project planned in Nouaceur",
+    "url": "https://www.moroccoworldnews.com/2026/04/285780/data-center-mega-project-worth-over-1-billion-mad-planned-in-nouaceur/"
+   },
+   {
+    "title": "EnterpriseAM — Morocco lines up a bigger AI infrastructure play in Nouaceur",
+    "url": "https://enterpriseam.com/logistics/2026/04/06/morocco-lines-up-a-bigger-ai-infrastructure-play-in-nouaceur/"
+   }
+  ],
+  "lastVerified": "2026-12-15"
  }
 ]
