@@ -1,6 +1,56 @@
 {
  "changes": [
   {
+   "date": "2026-12-15",
+   "id": "sa-sdaia-hexagon-riyadh",
+   "name": "Hexagon Government Data Centre",
+   "country": "Saudi Arabia",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "sa-airtrunk-humain-riyadh",
+   "name": "AirTrunk–HUMAIN Saudi Data Centre Campus",
+   "country": "Saudi Arabia",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "za-equinix-king-air-cape-town",
+   "name": "Equinix King Air Industria Data Centres (Cape Town Airport)",
+   "country": "South Africa",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "ma-nexus-core-nouaceur",
+   "name": "Nexus Core AI Factory, Nouaceur",
+   "country": "Morocco",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "epoch-meta-prometheus",
+   "name": "Meta Prometheus",
+   "country": "United States",
+   "type": "timeline",
+   "from": "2028-07 — full capacity expected (Epoch estimate)",
+   "to": "2027-09 — full capacity expected (Epoch estimate)"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "epoch-meta-prometheus",
+   "name": "Meta Prometheus",
+   "country": "United States",
+   "type": "capacity",
+   "from": 1328,
+   "to": 1848
+  },
+  {
    "date": "2026-12-13",
    "id": "es-azora-tillion-villamayor",
    "name": "Tillion Data Centers Villamayor de Gállego Campus",
@@ -1082,5 +1132,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-14"
+ "updatedAt": "2026-12-15"
 }
