@@ -144,5 +144,8 @@
  },
  "za-equinix-king-air-cape-town": {
   "summary": "Equinix plans two data centres on former golf-course land next to Cape Town International Airport, with combined electrical demand of roughly 170MW. The city's planning tribunal approved the rezoning in July 2026, but community groups have appealed and site development and building plans are still needed."
+ },
+ "hk-chinatelecom-ai-dc": {
+  "summary": "China Telecom's first large-scale self-built AI data center outside mainland China, opened in Hong Kong in December 2026 with total planned capacity of more than 100MW. It is linked to three submarine cable landing stations, and China Telecom says it will invest over HK$10bn in Hong Kong over five years; the exact site and current operating capacity have not been disclosed."
  }
 }

@@ -3024,7 +3024,7 @@
   "longitude": 111.8,
   "locationApproximate": true,
   "status": "operational",
-  "statusNote": "First phase in operation since 2024-04 (Yicai, 2024-04-29). Expansion (buildings B25/B27, 44,500 m2) reported complete in 2026-10 per Inner Mongolia Daily; operation of the expansion not yet confirmed",
+  "statusNote": "First phase in operation since 2024-04 (Yicai, 2024-04-29). Expansion (44,500 m2, US$403m) reported complete in 2026-10 per Inner Mongolia Daily (via SCMP), tripling processing capacity to 20,100 petaflops; operation of the expansion not separately confirmed",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
@@ -3034,7 +3034,10 @@
   },
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "US$403m (expansion, reported)",
+   "quality": "reported"
+  },
   "powerSources": [],
   "originalTargetDate": null,
   "currentTargetDate": null,
@@ -3046,9 +3049,13 @@
    {
     "title": "DiarioBitcoin — China Mobile triples Inner Mongolia computing centre capacity",
     "url": "https://www.diariobitcoin.com/china/china-mobile-triplica-la-capacidad-de-su-centro-de-computo-en-mongolia-interior/"
+   },
+   {
+    "title": "SCMP — China Mobile triples capacity of mega Inner Mongolia computing hub amid nation's AI push",
+    "url": "https://scmp.com/tech/big-tech/article/3370600/china-mobile-triples-capacity-mega-inner-mongolia-computing-hub-amid-nations-ai-push"
    }
   ],
-  "lastVerified": "2026-11-19"
+  "lastVerified": "2026-12-17"
  },
  {
   "id": "cn-chinatelecom-lingang-2",
@@ -6387,5 +6394,48 @@
    }
   ],
   "lastVerified": "2026-12-15"
+ },
+ {
+  "id": "hk-chinatelecom-ai-dc",
+  "name": "China Telecom Hong Kong AI Data Center",
+  "operator": "China Telecom (China Telecom Global)",
+  "country": "Hong Kong",
+  "location": "Hong Kong (exact site not disclosed)",
+  "latitude": 22.32,
+  "longitude": 114.17,
+  "locationApproximate": true,
+  "status": "operational",
+  "statusNote": "Opened at a ceremony on 2026-12-07 (China Telecom press release). Described as China Telecom's first large-scale self-built AI data center outside mainland China, with total planned capacity of over 100MW. Current operating capacity and exact location not disclosed (DCD, 2026-12-09)",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 100,
+   "quality": "confirmed",
+   "note": "Total planned capacity 'over 100MW' (company release); IT vs total power not specified"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Over HK$10bn (about US$1.28bn) planned in Hong Kong over the 15th Five-Year Plan period, across AI computing, submarine cables and digital services (not specific to this facility)",
+   "quality": "confirmed"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Malay Mail (Media OutReach release) — China Telecom · Hong Kong AI Data Center launches with three hubs",
+    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/07/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure/506816"
+   },
+   {
+    "title": "DCD — China Telecom launches Hong Kong data center",
+    "url": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/"
+   },
+   {
+    "title": "W.Media — China Telecom launches Hong Kong AI data center",
+    "url": "https://w.media/china-telecom-launches-hong-kong-ai-data-center/"
+   }
+  ],
+  "lastVerified": "2026-12-17"
  }
 ]
