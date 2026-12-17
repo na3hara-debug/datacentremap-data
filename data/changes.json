@@ -1,6 +1,14 @@
 {
  "changes": [
   {
+   "date": "2026-12-17",
+   "id": "hk-chinatelecom-ai-dc",
+   "name": "China Telecom Hong Kong AI Data Center",
+   "country": "Hong Kong",
+   "type": "new",
+   "to": "operational"
+  },
+  {
    "date": "2026-12-15",
    "id": "sa-sdaia-hexagon-riyadh",
    "name": "Hexagon Government Data Centre",
@@ -1132,5 +1140,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-15"
+ "updatedAt": "2026-12-17"
 }
