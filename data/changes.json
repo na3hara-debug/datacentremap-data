@@ -1,6 +1,112 @@
 {
  "changes": [
   {
+   "date": "2026-12-20",
+   "id": "ca-meta-sturgeon-county",
+   "name": "Meta Sturgeon County Data Centre",
+   "country": "Canada",
+   "type": "status",
+   "from": "announced",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "ca-beacon-indus",
+   "name": "Beacon AI Hub Indus",
+   "country": "Canada",
+   "type": "capacity",
+   "from": 400,
+   "to": 1200
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-nscale-monarch",
+   "name": "Monarch Compute Campus",
+   "country": "United States",
+   "type": "new",
+   "to": "on_hold"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-amazon-gw-ranch-pecos",
+   "name": "Amazon GW Ranch Data Center Campus",
+   "country": "United States",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-openai-camellia-effingham",
+   "name": "Project Camellia (OpenAI Effingham County)",
+   "country": "United States",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-google-tembo-cheyenne",
+   "name": "Google Project Tembo (Cheyenne)",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-joule-millard",
+   "name": "Joule High Performance Compute Campus",
+   "country": "United States",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-creekstone-delta",
+   "name": "Creekstone Delta Gigasite",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-cipher-colchis",
+   "name": "Cipher Colchis",
+   "country": "United States",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "us-cipher-stingray",
+   "name": "Cipher Stingray",
+   "country": "United States",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "ca-bell-sherwood",
+   "name": "Bell AI Fabric Saskatchewan",
+   "country": "Canada",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "ca-synapse-olds",
+   "name": "Synapse Data Center (Olds)",
+   "country": "Canada",
+   "type": "new",
+   "to": "cancelled"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "br-terranova-campinas",
+   "name": "Terranova Campus Campinas",
+   "country": "Brazil",
+   "type": "new",
+   "to": "construction"
+  },
+  {
    "date": "2026-12-17",
    "id": "hk-chinatelecom-ai-dc",
    "name": "China Telecom Hong Kong AI Data Center",
@@ -1140,5 +1246,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-17"
+ "updatedAt": "2026-12-20"
 }
