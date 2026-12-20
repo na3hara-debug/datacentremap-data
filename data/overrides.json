@@ -15,7 +15,7 @@
   "summary": "Meta's largest AI campus, in Richland Parish, Louisiana, developed in a joint venture with Blue Owl. Construction began in December 2024 and the plan was expanded from 2GW to 5GW in July 2026. New Entergy gas plants, batteries and nuclear uprates are planned to supply it."
  },
  "us-cochise-supercomputer": {
-  "summary": "A proposed 6GW AI campus in Cochise County, Arizona, by Tombstone Resources. It is still in the permitting stage: the first community meeting was held in November 2026 and a county zoning hearing is scheduled for December 2026, with an opposition petition of more than 1,000 signatures."
+  "summary": "A proposed AI supercomputer campus of up to 6GW in Cochise County, Arizona, which SpaceX calls Colossus 3 and is developing through its subsidiary Tombstone Resources. The county planning commission approved the land use 7-2 in December 2026, but a development agreement and building permits are still required before construction."
  },
  "au-zerra-wddp": {
   "summary": "A proposed campus of up to about 2.2GW at Kogan near Dalby, Queensland, by Zerra DC with Dexus and Macquarie. A development application was lodged in August 2026, and Anthropic is reported as the Phase 1 tenant for AI inference. Council and FIRB approvals are still pending."
@@ -147,5 +147,29 @@
  },
  "hk-chinatelecom-ai-dc": {
   "summary": "China Telecom's first large-scale self-built AI data center outside mainland China, opened in Hong Kong in December 2026 with total planned capacity of more than 100MW. It is linked to three submarine cable landing stations, and China Telecom says it will invest over HK$10bn in Hong Kong over five years; the exact site and current operating capacity have not been disclosed."
+ },
+ "us-nscale-monarch": {
+  "summary": "A multi-gigawatt AI campus in Mason County, West Virginia, powered by on-site gas generators, with Anthropic as its contracted customer. Nscale began a temporary, staged construction pause in December 2026 while it arranges project financing, and expects to resume in Q1 2027."
+ },
+ "us-amazon-gw-ranch-pecos": {
+  "summary": "Amazon's planned data centre campus on more than 8,000 acres north of Fort Stockton, Texas. It would initially run off-grid on a new gas plant permitted for up to 7.65GW gross, with grid service to follow. Amazon has not published the campus's data centre load."
+ },
+ "us-openai-camellia-effingham": {
+  "summary": "OpenAI's planned US$20bn campus near Rincon, Georgia, with 3.2GW of power to be delivered by Georgia Power in phases between 2028 and 2032. The county approved the site plan for six buildings in November 2026; further permits are needed and lawsuits are pending."
+ },
+ "us-google-tembo-cheyenne": {
+  "summary": "Google's campus south of Cheyenne, Wyoming, acquired from Crusoe and previously known as Project Jade. About 2.7GW of gas, fuel cell and grid resources are being lined up to supply it, with full completion targeted for 2031."
+ },
+ "us-creekstone-delta": {
+  "summary": "A gas-powered AI campus under development beside the Intermountain Power Project near Delta, Utah. The first block is about 220MW with generation expected in 2027; the 10GW figure is the developer's long-term master plan."
+ },
+ "ca-bell-sherwood": {
+  "summary": "Bell's 300MW AI data centre outside Regina, Saskatchewan, with CoreWeave and Cerebras as customers. Four first-phase buildings are under construction and the first data hall is due in the first half of 2027."
+ },
+ "br-terranova-campinas": {
+  "summary": "An AI-focused campus in Campinas, Brazil, built by Terranova, the data centre platform of investment firm Actis. The first phase provides 216MW of IT capacity on a 300MW grid substation due to be energised in December 2027."
+ },
+ "ca-meta-sturgeon-county": {
+  "summary": "Meta's first Canadian AI data centre, a 1GW campus in Alberta's Industrial Heartland north of Edmonton. Construction began in 2026; it will start on grid power, with the neighbouring Greenlight gas plant following in 2030."
  }
 }
