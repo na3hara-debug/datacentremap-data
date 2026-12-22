@@ -32,6 +32,11 @@
   "lat": 41.45826725086,
   "lng": -83.636217439419
  },
+ "127 Todd Road, Port Melbourne VIC 3207, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -37.8253816,
+  "lng": 144.9114837
+ },
  "1275 N Community Cir, Eagle Mountain, UT 84005, United States": null,
  "13001 Rollins Ford Road, Bristow, VA 20136, United States": {
   "by": "US Census Geocoder",
@@ -128,10 +133,25 @@
   "lat": 33.479282344597,
   "lng": -112.35932850694
  },
+ "3 Davis Road, Wetherill Park NSW 2164, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -33.8364272,
+  "lng": 150.8996984
+ },
+ "30 Lucca Road, Wyong NSW 2259, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -33.2631319,
+  "lng": 151.4432786
+ },
  "307 Kenwick Rd, Maddington WA 6109, Australia": {
   "by": "OpenStreetMap Nominatim",
   "lat": -32.0318579,
   "lng": 116.0058005
+ },
+ "312 Collins Road, Tungkillo SA 5236, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -34.8697944,
+  "lng": 139.0503947
  },
  "3231 Paul R. Lowry Rd, Memphis, TN 38109, United States": {
   "by": "US Census Geocoder",
@@ -148,6 +168,11 @@
   "lat": 32.529975790363,
   "lng": -96.799787783078
  },
+ "343 Masonite Road, Heatherbrae NSW 2324, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -32.7911978,
+  "lng": 151.7444854
+ },
  "35 Huntingwood Drive, Huntingwood NSW 2148, Australia": {
   "by": "OpenStreetMap Nominatim",
   "lat": -33.7993607,
@@ -163,6 +188,11 @@
   "by": "OpenStreetMap Nominatim",
   "lat": -33.7826211,
   "lng": 151.1316307
+ },
+ "411 Palmers Road, Truganina VIC 3029, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -37.817386,
+  "lng": 144.749403
  },
  "4250 Messenger Lp, Los Lunas, NM 87031, United States": {
   "by": "OpenStreetMap Nominatim",
@@ -259,6 +289,11 @@
   "lat": 43.348940357577,
   "lng": -78.603357217695
  },
+ "78 Lockwood Road, Erskine Park NSW 2759, Australia": {
+  "by": "OpenStreetMap Nominatim",
+  "lat": -33.8175506,
+  "lng": 150.8095435
+ },
  "8-14 Sha Tsui Road, Tsuen Wan, Hong Kong": {
   "by": "OpenStreetMap Nominatim",
   "lat": 22.3717094,
@@ -269,6 +304,7 @@
   "lat": 33.2192732,
   "lng": -97.174715
  },
+ "859-901 Mamre Road, Kemps Creek NSW 2178, Australia": null,
  "9590 Hornbaker Rd, Manassas, VA 20109, United States": {
   "by": "US Census Geocoder",
   "lat": 38.749819262609,

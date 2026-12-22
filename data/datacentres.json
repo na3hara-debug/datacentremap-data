@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21",
- "count": 246,
+ "generatedAt": "2026-12-22",
+ "count": 255,
  "attribution": "Epoch AI, \"AI data centers\" (CC BY 4.0), https://epoch.ai/data/ai-data-centers — transformed. Curated records cite their own sources.",
  "records": [
   {
@@ -691,18 +691,22 @@
    "name": "NEXTDC M4 Melbourne",
    "operator": "NEXTDC",
    "country": "Australia",
-   "location": "Port Melbourne VIC",
-   "latitude": -37.83,
-   "longitude": 144.93,
-   "locationApproximate": true,
-   "status": "approved",
-   "statusNote": "Development approved 2026-01-19 / 2026-10-21 NEXTDC paused all new developments and land acquisitions — impact on this project not disclosed",
+   "location": "127 Todd Road, Port Melbourne (Fishermans Bend) VIC",
+   "latitude": -37.82538,
+   "longitude": 144.91148,
+   "locationApproximate": false,
+   "status": "on_hold",
+   "statusNote": "Planning approval granted January 2026. NEXTDC froze new developments and land acquisitions on 2026-10-21 and on 2026-11-09 paused all projects without customer contracts; Certified Strategic reports M4 as uncontracted and on hold as of the 2026-11-20 capital review, while keeping its planning permit.",
    "facilityType": "Hyperscale cloud",
-   "itLoad": null,
+   "itLoad": {
+    "mw": 150,
+    "quality": "confirmed",
+    "note": "NEXTDC: targeting 150MW of IT capacity"
+   },
    "campusPower": {
     "mw": 162,
     "quality": "reported",
-    "note": "Reported 150–162MW"
+    "note": "Reported 150-162MW (162MW per iTWire)"
    },
    "gridConnection": null,
    "operationalNow": null,
@@ -725,13 +729,31 @@
     {
      "title": "W.Media — NextDC pauses new projects over M3 power delay",
      "url": "https://w.media/?p=44554"
+    },
+    {
+     "title": "NEXTDC — M4 Melbourne Data Centre",
+     "url": "https://www.nextdc.com/data-centres/melbourne-data-centres/m4-melbourne"
+    },
+    {
+     "title": "iTWire — Victoria fast-tracks NEXTDC's Port Melbourne campus",
+     "url": "https://itwire.com/business-it-news/data-centres/victoria-fast-tracks-nextdc’s-port-melbourne-campus-amid-east-coast-data-centre-surge.html"
+    },
+    {
+     "title": "The Star (Reuters) — NextDC pauses uncontracted projects",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/09/nextdc-pauses-uncontracted-projects-after-australian-data-centre-woes"
+    },
+    {
+     "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+     "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
     }
    ],
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-12-22",
+   "address": "127 Todd Road, Port Melbourne VIC 3207",
    "powerCategories": [],
    "originalTargetYM": null,
    "currentTargetYM": null,
-   "delayMonths": null
+   "delayMonths": null,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
   },
   {
    "id": "au-cdc-marsden-park",
@@ -743,7 +765,7 @@
    "longitude": 150.84,
    "locationApproximate": true,
    "status": "construction",
-   "statusNote": "Construction started 2024-10, NSW approval 2025-11. 6 buildings",
+   "statusNote": "Construction started 2024-10, NSW approval 2025-11 (504MW ICT, six buildings). CDC plans to lift the campus to 743.5MW on the same land (Certified Strategic, December 2026).",
    "facilityType": "Hyperscale cloud",
    "itLoad": {
     "mw": 504,
@@ -768,9 +790,17 @@
     {
      "title": "AI Scale Business — Australian DC pipeline",
      "url": "https://aiscalebusiness.com/data-centre-projects"
+    },
+    {
+     "title": "NSW Government — Southern Hemisphere's biggest data centre gets the green light",
+     "url": "https://www.nsw.gov.au/ministerial-releases/southern-hemispheres-biggest-data-centre-gets-green-light"
+    },
+    {
+     "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+     "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
     }
    ],
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-12-22",
    "powerCategories": [],
    "originalTargetYM": null,
    "currentTargetYM": null,
@@ -826,7 +856,7 @@
    "longitude": 116.0058,
    "locationApproximate": false,
    "status": "construction",
-   "statusNote": "Approved, under construction — largest planned AI data centre in Western Australia",
+   "statusNote": "Approved; first building MA.1 under construction (Baxtel lists MA.1 for 2027, MA.2-MA.4 planned 2028-2030). Largest planned AI data centre in Western Australia. Separate CDC proposal at Bushmead Road, Hazelmere was refused 4-1 by the Metro Outer Development Assessment Panel in December 2026.",
    "facilityType": "Hyperscale cloud",
    "itLoad": null,
    "campusPower": {
@@ -842,7 +872,7 @@
    },
    "powerSources": [],
    "originalTargetDate": "2026 (Phase 1 operational)",
-   "currentTargetDate": "2026 (Phase 1 operational target)",
+   "currentTargetDate": "2027 (MA.1 completion, reported)",
    "sources": [
     {
      "title": "W.Media — CDC WA largest AI campus",
@@ -855,16 +885,20 @@
     {
      "title": "Commercial Property Marketing — DCs Australia 2026",
      "url": "https://commercialpropertymarketing.com.au/data-centres-australia-2026-major-projects-by-city/"
+    },
+    {
+     "title": "Baxtel — CDC Maddington Campus",
+     "url": "https://baxtel.com/campus/cdc-maddington-campus-perth"
     }
    ],
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-12-22",
    "address": "307 Kenwick Rd, Maddington WA 6109",
    "officialUrl": "https://cdc.com/locations/perth/maddington/",
    "summary": "CDC's first Western Australian campus, in the industrial area off Bickley Road in Maddington, about 20km south-east of the Perth CBD. Planned for up to 200MW, with A$415m committed to Stage 1. It was approved by a Development Assessment Panel and is under construction; CDC says it will run on renewable electricity with a low-water cooling design.",
    "powerCategories": [],
    "originalTargetYM": "2026-12",
-   "currentTargetYM": "2026-12",
-   "delayMonths": 0,
+   "currentTargetYM": "2027-12",
+   "delayMonths": 12,
    "locationSource": "Street address (OpenStreetMap Nominatim)"
   },
   {
@@ -1022,13 +1056,13 @@
    "longitude": 151.0,
    "locationApproximate": true,
    "status": "permitting",
-   "statusNote": "Development application lodged 2026-08 — awaiting council and FIRB approval. Anthropic leasing Phase 1 (inference)",
+   "statusNote": "Development application lodged 2026-08; Anthropic leasing Phase 1 (inference); FIRB approval also required. Federal environmental approval granted in November 2026. On about 2026-11-29 Queensland Deputy Premier Jarrod Bleijie told Western Downs Regional Council to pause its decision for 60 business days while the state considers calling the project in, pushing any decision into 2027; 625 of 627 council submissions objected or sought delay.",
    "facilityType": "AI",
    "itLoad": null,
    "campusPower": {
     "mw": 2160,
     "quality": "reported",
-    "note": "Up to 2.16GW planned (DA: four 360MW buildings)"
+    "note": "DA covers four 360MW buildings (1.44GW); up to 2.16GW reported for full plan; state-pause reporting cites maximum power demand of 3.24GW"
    },
    "gridConnection": null,
    "operationalNow": null,
@@ -1054,9 +1088,17 @@
     {
      "title": "iTnews — Anthropic first Australian DC",
      "url": "https://www.itnews.com.au/news/anthropic-signs-first-australia-data-centre-agreement-628972"
+    },
+    {
+     "title": "ESD News — State tells council to pause decision on Western Downs Digital Park",
+     "url": "https://esdnews.com.au/state-tells-council-to-pause-decision-on-western-downs-digital-park/"
+    },
+    {
+     "title": "ABC PM — EPA approves Australia's largest data centre",
+     "url": "https://www.abc.net.au/listen/programs/pm/epa-approves-australia-s-largest-data-centre/107432258"
     }
    ],
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-12-22",
    "tenant": "Anthropic (Phase 1)",
    "investors": [
     "Dexus",
@@ -1109,21 +1151,21 @@
   },
   {
    "id": "au-cdc-kc1",
-   "name": "CDC Kemps Creek KC1",
+   "name": "CDC Kemps Creek Campus (KC1-KC6)",
    "operator": "CDC Data Centres",
    "country": "Australia",
-   "location": "Kemps Creek, Sydney NSW",
+   "location": "859-901 Mamre Road, Kemps Creek, Sydney NSW",
    "latitude": -33.88,
    "longitude": 150.77,
    "locationApproximate": true,
-   "status": "announced",
-   "statusNote": "NSW SEARs requested",
+   "status": "permitting",
+   "statusNote": "Original August 2026 SEARs request (144MW, one building) was refiled in November 2026 as six two-storey buildings (KC1-KC6) rated at 1.4GW under SSD-133677993, at the Amend SEARs stage; EIS exhibition is the next step (Baxtel, 2026-11-12). Not yet approved.",
    "facilityType": "Hyperscale cloud",
    "itLoad": null,
    "campusPower": {
-    "mw": 144,
-    "quality": "confirmed",
-    "note": "SEARs request: 144MW"
+    "mw": 1400,
+    "quality": "reported",
+    "note": "1.4GW across six buildings per revised SSD filing; originally 144MW"
    },
    "gridConnection": null,
    "operationalNow": null,
@@ -1135,9 +1177,14 @@
     {
      "title": "DCD — CDC files Kemps Creek",
      "url": "https://www.datacenterdynamics.com/en/news/australias-cdc-files-for-data-center-in-kemps-creek-sydney/"
+    },
+    {
+     "title": "Baxtel — CDC refiles Kemps Creek plan lifting Sydney campus to 1.4GW",
+     "url": "https://baxtel.com/posts/cdc-refiles-kemps-creek-plan-lifting-sydney-campus-to-1-4gw"
     }
    ],
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-12-22",
+   "address": "859-901 Mamre Road, Kemps Creek NSW 2178",
    "powerCategories": [],
    "originalTargetYM": null,
    "currentTargetYM": null,
@@ -3978,8 +4025,8 @@
    "latitude": -46.33,
    "longitude": 168.34,
    "locationApproximate": true,
-   "status": "approved",
-   "statusNote": "Full resource consent from Southland District Council, Environment Southland and Invercargill City Council reported 2026-03-11; construction targeted from mid-2026. 140MW 15-year power purchase option agreement with Mercury (2026-03-18). Transpower 360MVA on-site substation equipment pre-purchase agreed 2026-08, commissioning targeted late 2027. Construction start not confirmed.",
+   "status": "construction",
+   "statusNote": "Full resource consent from Southland District Council, Environment Southland and Invercargill City Council reported 2026-03-11; construction targeted from mid-2026. 140MW 15-year power purchase option agreement with Mercury (2026-03-18). Transpower 360MVA on-site substation equipment pre-purchase agreed 2026-08, commissioning targeted late 2027. Horizontal earthworks by HEB Construction began on the 49ha Makarewa site on 2026-08-18; foundation platform, cable landing station and substation targeted for end-2026 (ODT, SubTel Forum).",
    "facilityType": "AI",
    "itLoad": null,
    "campusPower": {
@@ -3989,7 +4036,10 @@
    },
    "gridConnection": null,
    "operationalNow": null,
-   "investment": null,
+   "investment": {
+    "text": "NZ$3.5bn (reported)",
+    "quality": "reported"
+   },
    "powerSources": [
     "Grid via dedicated 220kV Grid Exit Point substation (Transpower, Manapouri-Tiwai line)",
     "Mercury 140MW renewable power purchase option agreement"
@@ -4014,9 +4064,17 @@
     {
      "title": "W.Media — Datagrid inks equipment supply deal for 360MVA substation",
      "url": "https://w.media/datagrid-inks-equipment-supply-deal-for-360mva-substation-to-power-new-zealands-largest-ai-data-center/"
+    },
+    {
+     "title": "ODT — Major milestone in construction of NZ's largest data centre",
+     "url": "https://www.odt.co.nz/business/major-milestone-in-construction-of-nzs-largest-data-centre-f05f54th"
+    },
+    {
+     "title": "SubTel Forum — Datagrid begins Southland data center construction",
+     "url": "https://subtelforum.com/datagrid-begins-southland-data-center-construction/"
     }
    ],
-   "lastVerified": "2026-11-24",
+   "lastVerified": "2026-12-22",
    "summary": "A planned 280MW AI data centre campus at Makarewa near Invercargill, close to New Zealand's largest hydro station. Datagrid received full resource consent in March 2026, has a 140MW renewable power option agreement with Mercury, and is building a dedicated 360MVA substation targeted for late 2027.",
    "delayMonths": 0
   },
@@ -5938,25 +5996,28 @@
   },
   {
    "id": "au-hyperdc-moorabool-mbl1",
-   "name": "HyperDC MBL1 Moorabool Campus",
-   "operator": "HyperDC",
+   "name": "CDC Moorabool Campus (formerly HyperDC MBL1)",
+   "operator": "CDC Data Centres (proposal originated by HyperDC)",
    "country": "Australia",
    "location": "715 Ballan Road, Moorabool, west of Melbourne, Victoria",
    "latitude": -38.05,
    "longitude": 144.3,
    "locationApproximate": true,
    "status": "permitting",
-   "statusNote": "Planning permit application filed for a 39ha campus (Baxtel, 2026-09-29). No construction schedule disclosed.",
+   "statusNote": "HyperDC lodged the planning permit application (received by Victoria's Department of Transport and Planning 2026-09-22). In December 2026 CDC Data Centres moved to take over the proposal and acquire the land; public notice dated 2026-12-04, no decision recorded (W.Media, 2026-12-08). Capacity raised from 400MW to 480MW IT.",
    "facilityType": "Hyperscale cloud",
    "itLoad": {
-    "mw": 400,
+    "mw": 480,
     "quality": "reported",
-    "note": "400MW IT capacity per developer website as reported by Baxtel"
+    "note": "Proposed IT capacity, built in stages (earlier HyperDC pitch 400MW)"
    },
    "campusPower": null,
    "gridConnection": null,
    "operationalNow": null,
-   "investment": null,
+   "investment": {
+    "text": "About A$6bn end value (reported)",
+    "quality": "reported"
+   },
    "powerSources": [],
    "originalTargetDate": null,
    "currentTargetDate": null,
@@ -5964,9 +6025,17 @@
     {
      "title": "Baxtel — HyperDC files plans for 400MW data center campus west of Melbourne",
      "url": "https://baxtel.com/posts/hyperdc-files-plans-for-400mw-data-center-campus-west-of-melbourne"
+    },
+    {
+     "title": "W.Media — CDC moves to take over HyperDC's 480MW Moorabool data centre proposal",
+     "url": "https://w.media/cdc-moves-to-take-over-hyperdcs-480mw-moorabool-data-centre-proposal/"
+    },
+    {
+     "title": "Real Estate Source — CDC Data Centres buys $6b Geelong project after Perth refusal",
+     "url": "https://www.realestatesource.com.au/cdc-data-centres-buys-6b-geelong-project-after-perth-refusal/"
     }
    ],
-   "lastVerified": "2026-12-08",
+   "lastVerified": "2026-12-22",
    "powerCategories": [],
    "originalTargetYM": null,
    "currentTargetYM": null,
@@ -7741,6 +7810,466 @@
    "delayMonths": 0
   },
   {
+   "id": "au-cabp-hunter-horizon-park",
+   "name": "Hunter Horizon Park Data Centre Campus",
+   "operator": "CABP High Tech Park (CABP Group)",
+   "location": "343 Masonite Road, Heatherbrae, Port Stephens, NSW",
+   "latitude": -32.7912,
+   "longitude": 151.74449,
+   "status": "permitting",
+   "statusNote": "SEARs request lodged with the NSW government by Energy Development Corporation on behalf of CABP High Tech Park (reported late November 2026). Ausgrid preliminary assessment for up to 450MW import via a new 132kV switching station; not a final connection agreement.",
+   "facilityType": "AI",
+   "itLoad": {
+    "mw": 300,
+    "quality": "reported",
+    "note": "About 300MW IT"
+   },
+   "campusPower": {
+    "mw": 390,
+    "quality": "reported",
+    "note": "About 390MW total demand at design PUE 1.3"
+   },
+   "gridConnection": {
+    "mw": 450,
+    "quality": "reported",
+    "note": "Ausgrid preliminary assessment: up to 450MW import / 200MW export"
+   },
+   "powerSources": [
+    "Grid (new 132kV switching station, Ausgrid)",
+    "100MW co-located solar",
+    "450MW battery energy storage"
+   ],
+   "powerCategories": [
+    "grid",
+    "renewable",
+    "battery"
+   ],
+   "originalTargetDate": "Q2 2030 (first phase operations)",
+   "currentTargetDate": "Q2 2030 (first phase operations)",
+   "originalTargetYM": "2030-06",
+   "currentTargetYM": "2030-06",
+   "sources": [
+    {
+     "title": "W.Media — Ausgrid identifies major network upgrades for proposed 300MW NSW data centre",
+     "url": "https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre/"
+    },
+    {
+     "title": "BeBeez — 300MW data center and energy campus proposed outside Newcastle",
+     "url": "https://bebeez.eu/2026/11/30/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/"
+    }
+   ],
+   "operationalNow": null,
+   "investment": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "343 Masonite Road, Heatherbrae NSW 2324",
+   "summary": "A proposed data centre campus near Heatherbrae, north of Newcastle, planned at about 300MW of IT load within a wider technology park. It pairs a grid connection with 100MW of co-located solar and a large battery, and targets first operations in 2030 subject to NSW approval.",
+   "delayMonths": 0,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "au-stockland-aldington-road",
+   "name": "Aldington Road Data Centre Campus",
+   "operator": "Stockland / EdgeConneX joint venture",
+   "location": "Aldington Road, Kemps Creek (Mamre Road Precinct), Sydney NSW",
+   "latitude": -33.85,
+   "longitude": 150.775,
+   "status": "permitting",
+   "statusNote": "SSD-112059740 EIS on public exhibition 2026-11-19 to 2026-12-17; planning portal now at Response to Submissions. Determination expected in 2027. April 2026 SEARs request was for 168MW at 90 Aldington Road; the EIS scales it to two buildings.",
+   "facilityType": "Hyperscale cloud",
+   "itLoad": {
+    "mw": 365,
+    "quality": "reported",
+    "note": "Maximum IT load per EIS (reported)"
+   },
+   "campusPower": {
+    "mw": 444,
+    "quality": "confirmed",
+    "note": "Maximum power consumption per NSW Planning Portal"
+   },
+   "investment": {
+    "text": "A$4.99bn excl. GST (reported)",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Grid"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": "Q1 2029 (first stage)",
+   "currentTargetDate": "Q1 2029 (first stage)",
+   "sources": [
+    {
+     "title": "NSW Planning Portal — 90 Aldington Road Data Centre",
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/90-aldington-road-data-centre"
+    },
+    {
+     "title": "Baxtel — Stockland's 444MW Kemps Creek data center plan enters public review",
+     "url": "https://baxtel.com/news/stockland-s-444mw-kemps-creek-data-center-plan-enters-public-review"
+    },
+    {
+     "title": "Baxtel — Stockland files proposal for 168MW Sydney data center",
+     "url": "https://baxtel.com/posts/stockland-files-proposal-for-168mw-sydney-data-center"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": true,
+   "summary": "A two-building campus in Western Sydney's Mamre Road precinct proposed by a Stockland and EdgeConneX joint venture, with maximum power consumption of 444MW and a maximum IT load of 365MW. The environmental impact statement went on exhibition in November 2026, with a first stage targeted for early 2029 if approved.",
+   "originalTargetYM": "2029-03",
+   "currentTargetYM": "2029-03",
+   "delayMonths": 0
+  },
+  {
+   "id": "au-davis-road-wetherill-park",
+   "name": "Davis Road Data Centre, Wetherill Park",
+   "operator": "Not disclosed (applicant: Cundall Johnston and Partners)",
+   "location": "3 Davis Road, Wetherill Park, Sydney NSW",
+   "latitude": -33.83643,
+   "longitude": 150.8997,
+   "status": "approved",
+   "statusNote": "SSD-59416728 approved by the Director on 2024-12-20 for two data centre buildings plus a tape storage building. Endeavour Energy is assessing underground cable works to supply the site from Wetherill Park zone substation. End user not named.",
+   "facilityType": "Hyperscale cloud",
+   "itLoad": {
+    "mw": 132,
+    "quality": "reported",
+    "note": "Two buildings at 66MW IT each (DCD)"
+   },
+   "campusPower": {
+    "mw": 180,
+    "quality": "confirmed",
+    "note": "Total power consumption per NSW Planning Portal (DCD reported 160MW for the two buildings)"
+   },
+   "powerSources": [
+    "Grid (Endeavour Energy, on-site Transgrid substation)"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "NSW Planning Portal — Davis Road Data Centre",
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/davis-road-data-centre-cundall"
+    },
+    {
+     "title": "DCD — 160MW data center campus and tape building proposed in Sydney",
+     "url": "https://datacenterdynamics.com/en/news/160mw-data-center-campus-and-tape-building-proposed-in-sydney-australia/"
+    },
+    {
+     "title": "Endeavour Energy — Wetherill Park data centres",
+     "url": "https://www.endeavourenergy.com.au/community/works-in-your-area/wetherill-park-data-centres"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "3 Davis Road, Wetherill Park NSW 2164",
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "au-dcg-lucca-road-wyong",
+   "name": "Lucca Road Data Centre, Wyong",
+   "operator": "DCG Admin",
+   "location": "30 Lucca Road, Wyong (North Wyong Industrial and Enterprise Precinct), Central Coast NSW",
+   "latitude": -33.26313,
+   "longitude": 151.44328,
+   "status": "permitting",
+   "statusNote": "State significant development SSD-148199991; SEARs issued, now at Prepare EIS stage (NSW Planning Portal, December 2026). Two-storey dry air-cooled facility on 12.43ha.",
+   "facilityType": "Hyperscale cloud",
+   "itLoad": {
+    "mw": 96,
+    "quality": "reported",
+    "note": "Target IT load; Planning Portal lists 96MW load capacity"
+   },
+   "campusPower": {
+    "mw": 150,
+    "quality": "reported",
+    "note": "About 150MW total power consumption (Newcastle Herald)"
+   },
+   "investment": {
+    "text": "A$1.5bn (reported)",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Grid"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "NSW Planning Portal — Lucca Road Data Centre Wyong",
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/lucca-road-data-centre-wyong"
+    },
+    {
+     "title": "Newcastle Herald — Plans for a $1.5 billion data centre at Wyong unveiled by DCG Admin",
+     "url": "https://www.newcastleherald.com.au/story/9367512/plans-for-a-15-billion-data-centre-at-wyong-have-been-unveiled-by-dcg-admin/"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "30 Lucca Road, Wyong NSW 2259",
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "au-skylab-cooke-plains",
+   "name": "Cooke Plains Hub",
+   "operator": "Skylab Australia",
+   "location": "Lot 50 Dukes Highway, about 18km south of Tailem Bend, Coorong District, South Australia",
+   "latitude": -35.4,
+   "longitude": 139.53,
+   "status": "announced",
+   "statusNote": "Upsized to 1.2GW in December 2026 with on-site gas generation. No development application lodged yet; Skylab expects the planning assessment stage in Q1 2027, with construction possibly from H2 2027 (W.Media, 2026-12-04).",
+   "facilityType": "AI",
+   "itLoad": {
+    "mw": 960,
+    "quality": "reported",
+    "note": "Four 240MW IT blocks"
+   },
+   "campusPower": {
+    "mw": 1200,
+    "quality": "reported",
+    "note": "Total facility demand; not explicitly confirmed by Skylab"
+   },
+   "powerSources": [
+    "Up to 840MW on-site gas-fired generation",
+    "400MW / 1,600MWh battery",
+    "Grid connection (design underway)"
+   ],
+   "powerCategories": [
+    "gas",
+    "battery",
+    "grid"
+   ],
+   "originalTargetDate": "2028-2030 (operations)",
+   "currentTargetDate": "2028-2030 (operations)",
+   "originalTargetYM": "2028-12",
+   "currentTargetYM": "2028-12",
+   "sources": [
+    {
+     "title": "W.Media — Skylab upsizes South Australia data centre to 1.2GW, adds up to 840MW gas plant",
+     "url": "https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant/"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": true,
+   "summary": "A proposed AI data centre hub on farmland south of Tailem Bend in South Australia, upsized in December 2026 to about 1.2GW across four 240MW IT blocks. It would rely on up to 840MW of on-site gas generation and a large battery; no development application had been lodged as of December 2026.",
+   "delayMonths": 0
+  },
+  {
+   "id": "au-quantumdc-tungkillo",
+   "name": "Tungkillo Compute and Energy Hub",
+   "operator": "Quantum DC",
+   "location": "312 Collins Road, near Tungkillo, Adelaide Hills, South Australia",
+   "latitude": -34.86979,
+   "longitude": 139.05039,
+   "status": "on_hold",
+   "statusNote": "Proposed in October 2026 (three stages, first operations 2028, full build 2031). On 2026-11-12 Quantum DC paused the project and said it will not lodge a development application this year (W.Media, 2026-12-04).",
+   "facilityType": "AI",
+   "campusPower": {
+    "mw": 1200,
+    "quality": "reported",
+    "note": "About 1.2GW for the data centre and energy hub; IT vs total not stated"
+   },
+   "powerSources": [
+    "Contracted South Australian wind and solar (about 80%)",
+    "On-site gas turbines (about 20%)"
+   ],
+   "powerCategories": [
+    "renewable",
+    "gas"
+   ],
+   "originalTargetDate": "2028 (first stage operations)",
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "W.Media — Quantum DC proposes 1.2GW data centre and energy hub in South Australia",
+     "url": "https://w.media/quantum-dc-proposes-1-2gw-data-centre-and-energy-hub-in-south-australia/"
+    },
+    {
+     "title": "W.Media — Skylab upsizes South Australia data centre (notes Quantum DC pause)",
+     "url": "https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant/"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "itLoad": null,
+   "investment": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "312 Collins Road, Tungkillo SA 5236",
+   "originalTargetYM": "2028-12",
+   "currentTargetYM": null,
+   "delayMonths": null,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "au-nextdc-m5-lovely-banks",
+   "name": "NEXTDC M5 Lovely Banks Campus",
+   "operator": "NEXTDC",
+   "location": "Anakie Road, Lovely Banks, north-west Geelong, Victoria",
+   "latitude": -38.06,
+   "longitude": 144.33,
+   "status": "on_hold",
+   "statusNote": "NEXTDC assembled a 207ha holding (latest parcels at 910 and 930 Anakie Road agreed August 2026). New projects and land acquisitions frozen on 2026-10-21; the 2026-11-20 capital review kept the 1,200MW M5 campus on the shelf (The Urban Developer, 2026-11-30).",
+   "facilityType": "Hyperscale cloud",
+   "campusPower": {
+    "mw": 1200,
+    "quality": "reported",
+    "note": "Proposed M5 campus capacity"
+   },
+   "investment": {
+    "text": "A$232.25m land (207ha holding)",
+    "quality": "reported"
+   },
+   "powerSources": [],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "The Urban Developer — NEXTDC Lovely Banks data centre site",
+     "url": "https://www.theurbandeveloper.com/articles/nextdc-lovely-banks-data-centre-site"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "itLoad": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": true,
+   "powerCategories": [],
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null
+  },
+  {
+   "id": "au-stack-mel02-truganina",
+   "name": "STACK MEL02 Truganina",
+   "operator": "STACK Infrastructure",
+   "location": "411 Palmers Road, Truganina, Melbourne VIC",
+   "latitude": -37.81739,
+   "longitude": 144.7494,
+   "status": "construction",
+   "statusNote": "Site works started 2025; A$2.955bn five-year loan for the 252MW building in February 2026; electrical works on the first half due Q3 2027 (Baxtel). Listed as approved in Certified Strategic's December 2026 rankings.",
+   "facilityType": "Hyperscale cloud",
+   "itLoad": {
+    "mw": 252,
+    "quality": "confirmed",
+    "note": "STACK: 252MW (\"250MW of critical capacity\")"
+   },
+   "gridConnection": {
+    "mw": 300,
+    "quality": "confirmed",
+    "note": "Dedicated onsite 132kV substation, 300+MW gross capacity"
+   },
+   "investment": {
+    "text": "A$2.955bn construction loan (reported)",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Grid (dedicated onsite 132kV substation)"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": "2027 (MEL02A), 2028 (MEL02B) (reported)",
+   "currentTargetDate": "2027 (MEL02A), 2028 (MEL02B) (reported)",
+   "originalTargetYM": "2027-12",
+   "currentTargetYM": "2027-12",
+   "sources": [
+    {
+     "title": "STACK — MEL02 Melbourne",
+     "url": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel02/"
+    },
+    {
+     "title": "Baxtel — STACK Truganina MEL02 campus",
+     "url": "https://baxtel.com/campus/stack-truganina-mel02-campus"
+    },
+    {
+     "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+     "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
+    }
+   ],
+   "operationalNow": null,
+   "campusPower": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "411 Palmers Road, Truganina VIC 3029",
+   "delayMonths": 0,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "au-stack-syd01-erskine-park",
+   "name": "STACK SYD01 Erskine Park",
+   "operator": "STACK Infrastructure",
+   "location": "78 Lockwood Road, Erskine Park, Sydney NSW",
+   "latitude": -33.81755,
+   "longitude": 150.80954,
+   "status": "permitting",
+   "statusNote": "SSD-82211208 with the NSW planning department; Planning Portal status \"More Information Required\" (December 2026). SEARs filed April 2025 for one three-storey 82,020 sqm building.",
+   "facilityType": "Hyperscale cloud",
+   "campusPower": {
+    "mw": 450,
+    "quality": "confirmed",
+    "note": "450MW operational capacity per NSW Planning Portal (Certified Strategic cites 360MW)"
+   },
+   "investment": {
+    "text": "A$650m (reported)",
+    "quality": "reported"
+   },
+   "powerSources": [],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "NSW Planning Portal — STACK SYD01 Data Centre Erskine Park",
+     "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/stack-syd01-data-centre-erskine-park"
+    },
+    {
+     "title": "DCD — STACK files for 450MW data center campus in Sydney",
+     "url": "https://datacenterdynamics.com/en/news/stack-files-for-450mw-data-center-campus-in-sydney-australia"
+    }
+   ],
+   "gridConnection": null,
+   "operationalNow": null,
+   "itLoad": null,
+   "lastVerified": "2026-12-22",
+   "country": "Australia",
+   "locationApproximate": false,
+   "address": "78 Lockwood Road, Erskine Park NSW 2759",
+   "powerCategories": [],
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
    "id": "epoch-openai-stargate-new-mexico",
    "name": "OpenAI Stargate New Mexico",
    "operator": "Oracle",
@@ -7792,7 +8321,7 @@
      "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [
@@ -7868,7 +8397,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5420 Tulane Rd, Memphis, TN 38109",
    "summary": "xAI's second Colossus campus in the Whitehaven area of Memphis, based on a large former warehouse bought in 2025 and later expanded with more buildings. Epoch AI estimates it is already partly operating and heading for about 2GW of facility power.",
@@ -7936,7 +8465,7 @@
      "url": "https://t.co/HsAO7oyKa2"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "55001 Larrison Blvd, New Carlisle, IN 46552",
    "summary": "Amazon's AI campus in New Carlisle, Indiana, used by Anthropic. Epoch AI estimates more than 1.2GW is already operating, with about 2.3GW at full build-out.",
@@ -8000,7 +8529,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024094"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "175 Private Road 1604, Abilene, TX 79601, Shackelford County",
    "powerCategories": [],
@@ -8065,7 +8594,7 @@
      "url": "https://drive.google.com/file/d/1OMbFbdNGPmfSkwVWqOAK-5pOufiKQBu1/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1 Community Cir, New Albany, OH 43054",
    "summary": "Meta's Prometheus AI cluster in New Albany, Ohio. Epoch AI estimates about 600MW is operating, growing to about 1.3GW.",
@@ -8140,7 +8669,7 @@
      "url": "https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "6200 76th Ave SW, Fairfax, IA 52228",
    "powerCategories": [
@@ -8205,7 +8734,7 @@
      "url": "https://www.bloomberg.com/news/articles/2025-10-09/us-approves-several-billion-dollars-of-nvidia-nvda-ai-chip-sales-to-uae"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Nexus L&T Project Office, Al Bihouth, Al Dhafrah, Abu Dhabi, United Arab Emirates",
    "powerCategories": [],
@@ -8271,7 +8800,7 @@
      "url": "https://www.thesalinebarn.com/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -8325,7 +8854,7 @@
      "url": "https://drive.google.com/file/d/1ft2ZzqAYZtsTqMwyML4eo_EFYuclVxE6/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -8393,7 +8922,7 @@
      "url": "https://drive.google.com/file/d/1sI8t1MzjDTAEnn-yY4zv3SiiTCpruzSQ/view?usp=drive_link"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "10001 Lima Rd, Claude, TX 79019",
    "powerCategories": [
@@ -8453,7 +8982,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026017746"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -8519,7 +9048,7 @@
      "url": "https://citycouncildocuments.acfw.net/documents/download/2023-12-19/R-23-12-02.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "6015 Adams Center Road, Fort Wayne, IN 46806",
    "powerCategories": [],
@@ -8588,7 +9117,7 @@
      "url": "https://www.nytimes.com/2025/06/24/technology/amazon-ai-data-centers.html"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1626 County Line Road Ridgeland, Mississippi",
    "powerCategories": [
@@ -8653,7 +9182,7 @@
      "url": "https://x.com/mustafasuleyman/status/2037547756320141587"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5502 Spinks Rd, Abilene, TX 79601",
    "powerCategories": [],
@@ -8722,7 +9251,7 @@
      "url": "https://www.bloomberg.com/news/features/2024-12-08/georgia-s-blackstone-backed-qts-data-center-hits-resistance-over-ai-power-needs"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1435 Hwy 54 W, Fayetteville, GA 30214",
    "summary": "Microsoft's Fairwater AI site in Fayetteville, Georgia, south of Atlanta. Epoch AI estimates it reached its full capacity of about 860MW in mid-2026.",
@@ -8792,7 +9321,7 @@
      "url": "https://newsletter.semianalysis.com/p/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Amazon Data Services Inc, Madison Mega Site Nissan Parkway and Highway 22 Canton, Mississippi Madison County",
    "powerCategories": [],
@@ -8858,7 +9387,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2025012175"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "984 County Road 112, Afton, TX 79220",
    "powerCategories": [],
@@ -8909,7 +9438,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Bayin, Ulanqab, China",
    "powerCategories": [],
@@ -8963,7 +9492,7 @@
      "url": "https://www.govonlinesaas.com/LCPH/EasyAir/Public/EnSuite/Shared/Pages/util/StreamDoc.ashx?id=260&type=attachment"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",
    "powerCategories": [],
@@ -9030,7 +9559,7 @@
      "url": "https://www.ft.com/content/96fe9898-a3a4-4a33-be1d-da06bdb6cb2b"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9080,7 +9609,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9146,7 +9675,7 @@
      "url": "https://www.ft.com/content/96fe9898-a3a4-4a33-be1d-da06bdb6cb2b"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "HP79+MP, 81300 Johor Bahru, Johor, Malaysia",
    "powerCategories": [],
@@ -9196,7 +9725,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Wuhu, China",
    "powerCategories": [],
@@ -9260,7 +9789,7 @@
      "url": "https://drive.google.com/file/d/1L154XKyiHqRzeZj36zqMRkjdG7QIFL41/view?usp=drive_link"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "12356 Middleton Pike, Bowling Green, OH 43402",
    "powerCategories": [
@@ -9325,7 +9854,7 @@
      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/157/applied-digital-delivers-second-building-at-polaris-forge-1"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "9685 87th Ave SE, Ellendale, ND 58436",
    "powerCategories": [],
@@ -9388,7 +9917,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25966/638633868679100000"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "9590 Hornbaker Rd, Manassas, VA 20109",
    "powerCategories": [],
@@ -9447,7 +9976,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "11110 State St, Omaha, NE 68142",
    "powerCategories": [],
@@ -9510,7 +10039,7 @@
      "url": "https://www.henselphelps.com/meta-awards-hensel-phelps-montgomery-data-center/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Co Rd 42, Montgomery, AL 36105, USA",
    "powerCategories": [],
@@ -9569,7 +10098,7 @@
      "url": "https://www.aeptransmission.com/ohio/docs/Hartman%20Farms%20Extension%20No.%202%20138%20kV%20Transmission%20Line%20Project%20Construction%20Notice.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5076 S High St, Columbus, OH 43207",
    "powerCategories": [],
@@ -9632,7 +10161,7 @@
      "url": "https://techcrunch.com/2022/05/11/google-launches-a-9-exaflop-cluster-of-cloud-tpu-v4-pods-into-public-preview/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "4581 Webb St, Pryor, OK 74361",
    "summary": "Part of Google's large data centre campus at the MidAmerica Industrial Park near Pryor in Mayes County, Oklahoma.",
@@ -9703,7 +10232,7 @@
      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "7725 Lake Rd, Barker, NY 14012",
    "powerCategories": [],
@@ -9737,9 +10266,9 @@
    },
    "gridConnection": null,
    "operationalNow": {
-    "mw": 212,
+    "mw": 270,
     "quality": "estimate",
-    "note": "Current operating power (Epoch AI estimate, as of 2026-08-18)"
+    "note": "Current operating power (Epoch AI estimate, as of 2026-12-22)"
    },
    "investment": {
     "text": "About US$13.3bn (total capex incl. chips, 2025 USD)",
@@ -9754,7 +10283,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Huawei, Horinger, China",
    "powerCategories": [],
@@ -9808,7 +10337,7 @@
      "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "652 E Hyperscale Way, Eagle Mountain, UT 84013",
    "powerCategories": [],
@@ -9875,7 +10404,7 @@
      "url": "https://www.wosu.org/politics-government/2023-09-20/new-albany-city-council-approves-tax-break-deal-for-3-5-billion-amazon-data-center-project"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "13360 Miller Rd NW",
    "powerCategories": [],
@@ -9934,7 +10463,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1101 Beech Rd SW, New Albany, OH 43054",
    "powerCategories": [],
@@ -10001,7 +10530,7 @@
      "url": "https://www.wsj.com/tech/ai/coreweave-stock-market-ai-bubble-a3c8c321"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "8171 Jim Christal Rd, Denton, TX 76207",
    "powerCategories": [],
@@ -10064,7 +10593,7 @@
      "url": "https://www.youtube.com/watch?v=HODHjDbFt10"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "YTL Green Data Centers, Kulai, Johor, Malaysia",
    "powerCategories": [],
@@ -10126,7 +10655,7 @@
      "url": "https://datacenters.google/locations/storey-county-nevada/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -10188,7 +10717,7 @@
      "url": "https://lnklan.granicus.com/DocumentViewer.php?file=lnklan_bfe1e3023d49404348f26355e113cb22.pdf&view=1"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5475 Cloud Ct, Lincoln, NE 68514",
    "powerCategories": [],
@@ -10249,7 +10778,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "3525–3543 Portugee Rd, Sandston, VA 23150",
    "powerCategories": [
@@ -10311,7 +10840,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "6000 Technology Blvd, Sandston, VA 23150",
    "powerCategories": [
@@ -10384,7 +10913,7 @@
      "url": "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-Appointed-Engineering-Procurement-and-Construction-Management-Lead-for-Hut-8-AI-Data-Center-2026.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "PM7P+P3, St. Francisville, LA 70775",
    "powerCategories": [],
@@ -10450,7 +10979,7 @@
      "url": "https://www.google.com/maps/@1.695402,103.4214409,3a,47.7y,213.04h,92.05t/data=!3m7!1e1!3m5!1sG4O28vWhkgGAlyz3dZ-fdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2.0537269881136098%26panoid%3DG4O28vWhkgGAlyz3dZ-fdg%26yaw%3D213.043859649809!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Bridge Data Centres, Sedenak Tech Park, Johor, Malaysia",
    "powerCategories": [],
@@ -10520,7 +11049,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/cipher-mining-secures-fluidstack-as-a-customer-and-google-as-an-investor/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -10578,7 +11107,7 @@
      "url": "https://drive.google.com/file/d/1xl4Ql2jdmKhcYFhn43ymM2TJ56Z8cInL/view?usp=drivesdk"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "2300 Hallock Young Rd, Warren, OH 44481",
    "powerCategories": [],
@@ -10633,7 +11162,7 @@
      "url": "https://sustainability.google/reports/google-2026-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "13001 Rollins Ford Road, Bristow, VA 20136",
    "powerCategories": [],
@@ -10692,7 +11221,7 @@
      "url": "https://programs.iowadnr.gov/easyair/Public/EnSuite/Shared/Pages/Util/ServerRptViewer.aspx?sr=/IDNR/Reports/EASY/RPT_Construction_Application_E_EU&SUBMISSION_RID=67330&SUB_FORM_RID=148297"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "10410 Bunge Ave, Council Bluffs, IA 51503",
    "powerCategories": [],
@@ -10751,7 +11280,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA",
    "powerCategories": [],
@@ -10813,7 +11342,7 @@
      "url": "https://lp.startcampus.pt/start-campus-hosts-eus-first-nvidia-gb300-chips-with-nscale-for-microsoft"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Start Campus - Sustainable Data Center Services, Sines, Portugal",
    "powerCategories": [],
@@ -10875,7 +11404,7 @@
      "url": "https://fortisconstruction.com/project/meta-los-lunas-campus/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "4250 Messenger Lp, Los Lunas, NM 87031",
    "powerCategories": [],
@@ -10934,7 +11463,7 @@
      "url": "https://www.streamdatacenters.com/wp-content/uploads/2026/01/SDC-Goodyear-CaseStudy-251218.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "2950 S. Litchfield Road",
    "powerCategories": [],
@@ -10997,7 +11526,7 @@
      "url": "https://newsletter.semianalysis.com/p/microsofts-ai-strategy-deconstructed"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "14250 W Broadway Rd, Goodyear, AZ 85338",
    "powerCategories": [],
@@ -11058,7 +11587,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "6030–6070 Technology Blvd, Sandston, VA 23150",
    "powerCategories": [
@@ -11122,7 +11651,7 @@
      "url": "https://cheyenneleads.org/meta-announces-new-data-center-a-major-investment-in-cheyenne-wyoming/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Cheyenne, WY 82007, USA",
    "powerCategories": [],
@@ -11183,7 +11712,7 @@
      "url": "https://q.com/news/avangrid-and-portland-general-electric-collaborate-with-qts-and-meta-to-build-120-mwac-solar-project-in-oregon/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "4755 NE Huffman St, Hillsboro, OR 97124",
    "powerCategories": [
@@ -11244,7 +11773,7 @@
      "url": "https://drive.google.com/file/d/1i2D0eMp9uc1CfRhymu69Bms5wz9q0Rkc/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1772-2396 145th St, Rosemount, MN 55068, USA",
    "powerCategories": [],
@@ -11307,7 +11836,7 @@
      "url": "https://drive.google.com/file/d/1RpOCS_z32qaWskhhAJL8_QjU9VSz5Eqh/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "500 8th St, Jeffersonville, IN 47130, USA",
    "powerCategories": [],
@@ -11378,7 +11907,7 @@
      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1414 Farm to Market Rd 54, Abernathy, TX 79311",
    "powerCategories": [],
@@ -11441,7 +11970,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "East Elliot Road & S Sossaman Rd, Arizona 85212",
    "powerCategories": [],
@@ -11504,7 +12033,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026008019"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "2310 Eberhardt Rd, Temple, TX 76504",
    "powerCategories": [],
@@ -11571,7 +12100,7 @@
      "url": "https://news.microsoft.com/source/features/ai/west-des-moines-iowa-ai-supercomputer/?msockid=23bbdd21a02166402e27c929a1a567ce"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5855 SW Kerry St, Cumming, IA 50061",
    "powerCategories": [],
@@ -11637,7 +12166,7 @@
      "url": "https://www.srbc.gov/about/news/docs/2025-159-final-public-comment-responses-20260128.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1125 Electron Ave, Berwick, PA 18603",
    "powerCategories": [],
@@ -11688,7 +12217,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Alibaba Zhangbei Yun Calculation Data Center, Zhangbei County, Zhangjiakou, Hebei, China, 076471",
    "powerCategories": [],
@@ -11764,7 +12293,7 @@
      "url": "https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/IPC/IPCE2442/OrdNotc/20241210Notice_of_Application_Order_No_36419.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "601 Kuna Mora Rd,  Kuna ID 83634",
    "powerCategories": [
@@ -11829,7 +12358,7 @@
      "url": "https://www.prnewswire.com/news-releases/tva-announces-largest-valley-solar-installations--built-for-facebook-300743255.html"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "5400 Prosperity Dr NW, Toney, AL",
    "powerCategories": [
@@ -11894,7 +12423,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/chirisa-offers-former-capital-one-data-center-in-virginia-to-hyperscalers/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1401 Meadowville Technology Parkway, Chester, VA",
    "powerCategories": [],
@@ -11953,7 +12482,7 @@
      "url": "https://nebius.com/blog/posts/first-live-nvidia-gb300-nvl72-deployment-in-europe"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -12011,7 +12540,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "330 Austin Blvd, Red Oak, TX 75154",
    "powerCategories": [],
@@ -12070,7 +12599,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "3500 River Rd, The Dalles, OR",
    "summary": "Google's first company-built data centre, opened in 2006 on the Columbia River in The Dalles, Oregon. The campus has since grown with further buildings and is now one of Google's largest sites.",
@@ -12137,7 +12666,7 @@
      "url": "https://applications.deq.ok.gov/permitspublic/storedpermits/9138.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1525 W 43rd St S, Muskogee, OK 74401, USA",
    "powerCategories": [],
@@ -12197,7 +12726,7 @@
      "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.02.05_Eagle%20Mountain%20Power%20Plant_Application_32a5238b.pdf"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1275 N Community Cir, Eagle Mountain, UT 84005",
    "powerCategories": [
@@ -12261,7 +12790,7 @@
      "url": "https://drive.google.com/file/d/1rbF-RT5Sq-iZ26hK5cKzbM2K4Vq2vObY/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "14720 Omicron Dr, San Antonio, TX 78245",
    "powerCategories": [],
@@ -12320,7 +12849,7 @@
      "url": "https://www.dpr.com/projects/meta-aiken-data-center-aiken-sc"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "7601 State Hwy 105, Trenton, SC 29847, USA",
    "powerCategories": [],
@@ -12374,7 +12903,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/google-to-build-two-more-data-centers-in-columbus-ohio/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "105 Whiley Rd, Lancaster, OH 43130",
    "powerCategories": [],
@@ -12433,7 +12962,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/google-files-project-plan-for-data-center-in-kansas-city-missouri/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -12502,7 +13031,7 @@
      "url": "https://www.cpreherts.org.uk/resources/land-at-maxwells-farm-west-great-cambridge-road-cheshunt-hertfordshire/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "Land at Maxwell's Farm West, Great Cambridge Road, Cheshunt, EN8 8XH",
    "powerCategories": [
@@ -12558,7 +13087,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/machine-investment-acquires-two-printing-press-sites-in-pennsylvania-plans-data-center-redevelopment/?utm_source=datacentermap.com"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "216 Greenfield Rd, Lancaster, PA \n",
    "powerCategories": [],
@@ -12617,7 +13146,7 @@
      "url": "https://time.com/article/2026/06/03/ai-norway-nscale-data-center/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -12675,7 +13204,7 @@
      "url": "https://archive-stream.granicus.com/OnDemand/_definst_/mp4:swagitVideo/midlothiantx/eefcd9e0-4c12-41ba-986a-165a20124c72.mp4/playlist.m3u8"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "3250 Railport Parkway, Midlothian, TX 76065",
    "powerCategories": [],
@@ -12734,7 +13263,7 @@
      "url": "https://www.gallatingetsit.com/newsroom/meta-approved-for-another-data-center-on-gallatin-campus"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "1 Meta Lp, Gallatin, TN 37066",
    "powerCategories": [],
@@ -12792,7 +13321,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/EABPRJB8824650"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "15000 Lambda Drive, San Antonio, TX 78245",
    "powerCategories": [],
@@ -12846,7 +13375,7 @@
      "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/"
     }
    ],
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-22",
    "dataSource": "Epoch AI",
    "address": "14436-14998 Fairview Rd, Springfield, NE 68059, USA",
    "powerCategories": [],

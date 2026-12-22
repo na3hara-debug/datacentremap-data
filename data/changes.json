@@ -1,6 +1,132 @@
 {
  "changes": [
   {
+   "date": "2026-12-22",
+   "id": "au-nextdc-m4",
+   "name": "NEXTDC M4 Melbourne",
+   "country": "Australia",
+   "type": "status",
+   "from": "approved",
+   "to": "on_hold"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-cdc-maddington",
+   "name": "CDC Perth (Maddington)",
+   "country": "Australia",
+   "type": "timeline",
+   "from": "2026 (Phase 1 operational target)",
+   "to": "2027 (MA.1 completion, reported)"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-cdc-kc1",
+   "name": "CDC Kemps Creek Campus (KC1-KC6)",
+   "country": "Australia",
+   "type": "status",
+   "from": "announced",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-cdc-kc1",
+   "name": "CDC Kemps Creek Campus (KC1-KC6)",
+   "country": "Australia",
+   "type": "capacity",
+   "from": 144,
+   "to": 1400
+  },
+  {
+   "date": "2026-12-22",
+   "id": "nz-datagrid-southland",
+   "name": "Datagrid Southland AI Campus",
+   "country": "New Zealand",
+   "type": "status",
+   "from": "approved",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-hyperdc-moorabool-mbl1",
+   "name": "CDC Moorabool Campus (formerly HyperDC MBL1)",
+   "country": "Australia",
+   "type": "capacity",
+   "from": 400,
+   "to": 480
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-cabp-hunter-horizon-park",
+   "name": "Hunter Horizon Park Data Centre Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-stockland-aldington-road",
+   "name": "Aldington Road Data Centre Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-davis-road-wetherill-park",
+   "name": "Davis Road Data Centre, Wetherill Park",
+   "country": "Australia",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-dcg-lucca-road-wyong",
+   "name": "Lucca Road Data Centre, Wyong",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-skylab-cooke-plains",
+   "name": "Cooke Plains Hub",
+   "country": "Australia",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-quantumdc-tungkillo",
+   "name": "Tungkillo Compute and Energy Hub",
+   "country": "Australia",
+   "type": "new",
+   "to": "on_hold"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-nextdc-m5-lovely-banks",
+   "name": "NEXTDC M5 Lovely Banks Campus",
+   "country": "Australia",
+   "type": "new",
+   "to": "on_hold"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-stack-mel02-truganina",
+   "name": "STACK MEL02 Truganina",
+   "country": "Australia",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "au-stack-syd01-erskine-park",
+   "name": "STACK SYD01 Erskine Park",
+   "country": "Australia",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
    "date": "2026-12-20",
    "id": "ca-meta-sturgeon-county",
    "name": "Meta Sturgeon County Data Centre",
@@ -1246,5 +1372,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-21"
+ "updatedAt": "2026-12-22"
 }
