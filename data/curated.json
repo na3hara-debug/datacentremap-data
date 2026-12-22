@@ -598,18 +598,22 @@
   "name": "NEXTDC M4 Melbourne",
   "operator": "NEXTDC",
   "country": "Australia",
-  "location": "Port Melbourne VIC",
+  "location": "127 Todd Road, Port Melbourne (Fishermans Bend) VIC",
   "latitude": -37.83,
   "longitude": 144.93,
   "locationApproximate": true,
-  "status": "approved",
-  "statusNote": "Development approved 2026-01-19 / 2026-10-21 NEXTDC paused all new developments and land acquisitions — impact on this project not disclosed",
+  "status": "on_hold",
+  "statusNote": "Planning approval granted January 2026. NEXTDC froze new developments and land acquisitions on 2026-10-21 and on 2026-11-09 paused all projects without customer contracts; Certified Strategic reports M4 as uncontracted and on hold as of the 2026-11-20 capital review, while keeping its planning permit.",
   "facilityType": "Hyperscale cloud",
-  "itLoad": null,
+  "itLoad": {
+   "mw": 150,
+   "quality": "confirmed",
+   "note": "NEXTDC: targeting 150MW of IT capacity"
+  },
   "campusPower": {
    "mw": 162,
    "quality": "reported",
-   "note": "Reported 150–162MW"
+   "note": "Reported 150-162MW (162MW per iTWire)"
   },
   "gridConnection": null,
   "operationalNow": null,
@@ -632,9 +636,25 @@
    {
     "title": "W.Media — NextDC pauses new projects over M3 power delay",
     "url": "https://w.media/?p=44554"
+   },
+   {
+    "title": "NEXTDC — M4 Melbourne Data Centre",
+    "url": "https://www.nextdc.com/data-centres/melbourne-data-centres/m4-melbourne"
+   },
+   {
+    "title": "iTWire — Victoria fast-tracks NEXTDC's Port Melbourne campus",
+    "url": "https://itwire.com/business-it-news/data-centres/victoria-fast-tracks-nextdc’s-port-melbourne-campus-amid-east-coast-data-centre-surge.html"
+   },
+   {
+    "title": "The Star (Reuters) — NextDC pauses uncontracted projects",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/11/09/nextdc-pauses-uncontracted-projects-after-australian-data-centre-woes"
+   },
+   {
+    "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+    "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
    }
   ],
-  "lastVerified": "2026-11-10"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-cdc-marsden-park",
@@ -646,7 +666,7 @@
   "longitude": 150.84,
   "locationApproximate": true,
   "status": "construction",
-  "statusNote": "Construction started 2024-10, NSW approval 2025-11. 6 buildings",
+  "statusNote": "Construction started 2024-10, NSW approval 2025-11 (504MW ICT, six buildings). CDC plans to lift the campus to 743.5MW on the same land (Certified Strategic, December 2026).",
   "facilityType": "Hyperscale cloud",
   "itLoad": {
    "mw": 504,
@@ -671,9 +691,17 @@
    {
     "title": "AI Scale Business — Australian DC pipeline",
     "url": "https://aiscalebusiness.com/data-centre-projects"
+   },
+   {
+    "title": "NSW Government — Southern Hemisphere's biggest data centre gets the green light",
+    "url": "https://www.nsw.gov.au/ministerial-releases/southern-hemispheres-biggest-data-centre-gets-green-light"
+   },
+   {
+    "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+    "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
    }
   ],
-  "lastVerified": "2026-11-10"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-cdc-laverton",
@@ -721,7 +749,7 @@
   "longitude": 116.0,
   "locationApproximate": true,
   "status": "construction",
-  "statusNote": "Approved, under construction — largest planned AI data centre in Western Australia",
+  "statusNote": "Approved; first building MA.1 under construction (Baxtel lists MA.1 for 2027, MA.2-MA.4 planned 2028-2030). Largest planned AI data centre in Western Australia. Separate CDC proposal at Bushmead Road, Hazelmere was refused 4-1 by the Metro Outer Development Assessment Panel in December 2026.",
   "facilityType": "Hyperscale cloud",
   "itLoad": null,
   "campusPower": {
@@ -737,7 +765,7 @@
   },
   "powerSources": [],
   "originalTargetDate": "2026 (Phase 1 operational)",
-  "currentTargetDate": "2026 (Phase 1 operational target)",
+  "currentTargetDate": "2027 (MA.1 completion, reported)",
   "sources": [
    {
     "title": "W.Media — CDC WA largest AI campus",
@@ -750,9 +778,13 @@
    {
     "title": "Commercial Property Marketing — DCs Australia 2026",
     "url": "https://commercialpropertymarketing.com.au/data-centres-australia-2026-major-projects-by-city/"
+   },
+   {
+    "title": "Baxtel — CDC Maddington Campus",
+    "url": "https://baxtel.com/campus/cdc-maddington-campus-perth"
    }
   ],
-  "lastVerified": "2026-11-10"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-cdc-wagga",
@@ -891,13 +923,13 @@
   "longitude": 151.0,
   "locationApproximate": true,
   "status": "permitting",
-  "statusNote": "Development application lodged 2026-08 — awaiting council and FIRB approval. Anthropic leasing Phase 1 (inference)",
+  "statusNote": "Development application lodged 2026-08; Anthropic leasing Phase 1 (inference); FIRB approval also required. Federal environmental approval granted in November 2026. On about 2026-11-29 Queensland Deputy Premier Jarrod Bleijie told Western Downs Regional Council to pause its decision for 60 business days while the state considers calling the project in, pushing any decision into 2027; 625 of 627 council submissions objected or sought delay.",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
    "mw": 2160,
    "quality": "reported",
-   "note": "Up to 2.16GW planned (DA: four 360MW buildings)"
+   "note": "DA covers four 360MW buildings (1.44GW); up to 2.16GW reported for full plan; state-pause reporting cites maximum power demand of 3.24GW"
   },
   "gridConnection": null,
   "operationalNow": null,
@@ -923,9 +955,17 @@
    {
     "title": "iTnews — Anthropic first Australian DC",
     "url": "https://www.itnews.com.au/news/anthropic-signs-first-australia-data-centre-agreement-628972"
+   },
+   {
+    "title": "ESD News — State tells council to pause decision on Western Downs Digital Park",
+    "url": "https://esdnews.com.au/state-tells-council-to-pause-decision-on-western-downs-digital-park/"
+   },
+   {
+    "title": "ABC PM — EPA approves Australia's largest data centre",
+    "url": "https://www.abc.net.au/listen/programs/pm/epa-approves-australia-s-largest-data-centre/107432258"
    }
   ],
-  "lastVerified": "2026-11-10",
+  "lastVerified": "2026-12-22",
   "tenant": "Anthropic (Phase 1)",
   "investors": [
    "Dexus",
@@ -966,21 +1006,21 @@
  },
  {
   "id": "au-cdc-kc1",
-  "name": "CDC Kemps Creek KC1",
+  "name": "CDC Kemps Creek Campus (KC1-KC6)",
   "operator": "CDC Data Centres",
   "country": "Australia",
-  "location": "Kemps Creek, Sydney NSW",
+  "location": "859-901 Mamre Road, Kemps Creek, Sydney NSW",
   "latitude": -33.88,
   "longitude": 150.77,
   "locationApproximate": true,
-  "status": "announced",
-  "statusNote": "NSW SEARs requested",
+  "status": "permitting",
+  "statusNote": "Original August 2026 SEARs request (144MW, one building) was refiled in November 2026 as six two-storey buildings (KC1-KC6) rated at 1.4GW under SSD-133677993, at the Amend SEARs stage; EIS exhibition is the next step (Baxtel, 2026-11-12). Not yet approved.",
   "facilityType": "Hyperscale cloud",
   "itLoad": null,
   "campusPower": {
-   "mw": 144,
-   "quality": "confirmed",
-   "note": "SEARs request: 144MW"
+   "mw": 1400,
+   "quality": "reported",
+   "note": "1.4GW across six buildings per revised SSD filing; originally 144MW"
   },
   "gridConnection": null,
   "operationalNow": null,
@@ -992,9 +1032,13 @@
    {
     "title": "DCD — CDC files Kemps Creek",
     "url": "https://www.datacenterdynamics.com/en/news/australias-cdc-files-for-data-center-in-kemps-creek-sydney/"
+   },
+   {
+    "title": "Baxtel — CDC refiles Kemps Creek plan lifting Sydney campus to 1.4GW",
+    "url": "https://baxtel.com/posts/cdc-refiles-kemps-creek-plan-lifting-sydney-campus-to-1-4gw"
    }
   ],
-  "lastVerified": "2026-11-10"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-greensquare-wai1",
@@ -3597,8 +3641,8 @@
   "latitude": -46.33,
   "longitude": 168.34,
   "locationApproximate": true,
-  "status": "approved",
-  "statusNote": "Full resource consent from Southland District Council, Environment Southland and Invercargill City Council reported 2026-03-11; construction targeted from mid-2026. 140MW 15-year power purchase option agreement with Mercury (2026-03-18). Transpower 360MVA on-site substation equipment pre-purchase agreed 2026-08, commissioning targeted late 2027. Construction start not confirmed.",
+  "status": "construction",
+  "statusNote": "Full resource consent from Southland District Council, Environment Southland and Invercargill City Council reported 2026-03-11; construction targeted from mid-2026. 140MW 15-year power purchase option agreement with Mercury (2026-03-18). Transpower 360MVA on-site substation equipment pre-purchase agreed 2026-08, commissioning targeted late 2027. Horizontal earthworks by HEB Construction began on the 49ha Makarewa site on 2026-08-18; foundation platform, cable landing station and substation targeted for end-2026 (ODT, SubTel Forum).",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
@@ -3608,7 +3652,10 @@
   },
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "NZ$3.5bn (reported)",
+   "quality": "reported"
+  },
   "powerSources": [
    "Grid via dedicated 220kV Grid Exit Point substation (Transpower, Manapouri-Tiwai line)",
    "Mercury 140MW renewable power purchase option agreement"
@@ -3633,9 +3680,17 @@
    {
     "title": "W.Media — Datagrid inks equipment supply deal for 360MVA substation",
     "url": "https://w.media/datagrid-inks-equipment-supply-deal-for-360mva-substation-to-power-new-zealands-largest-ai-data-center/"
+   },
+   {
+    "title": "ODT — Major milestone in construction of NZ's largest data centre",
+    "url": "https://www.odt.co.nz/business/major-milestone-in-construction-of-nzs-largest-data-centre-f05f54th"
+   },
+   {
+    "title": "SubTel Forum — Datagrid begins Southland data center construction",
+    "url": "https://subtelforum.com/datagrid-begins-southland-data-center-construction/"
    }
   ],
-  "lastVerified": "2026-11-24"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-keppel-latrobe-morwell",
@@ -5393,25 +5448,28 @@
  },
  {
   "id": "au-hyperdc-moorabool-mbl1",
-  "name": "HyperDC MBL1 Moorabool Campus",
-  "operator": "HyperDC",
+  "name": "CDC Moorabool Campus (formerly HyperDC MBL1)",
+  "operator": "CDC Data Centres (proposal originated by HyperDC)",
   "country": "Australia",
   "location": "715 Ballan Road, Moorabool, west of Melbourne, Victoria",
   "latitude": -38.05,
   "longitude": 144.3,
   "locationApproximate": true,
   "status": "permitting",
-  "statusNote": "Planning permit application filed for a 39ha campus (Baxtel, 2026-09-29). No construction schedule disclosed.",
+  "statusNote": "HyperDC lodged the planning permit application (received by Victoria's Department of Transport and Planning 2026-09-22). In December 2026 CDC Data Centres moved to take over the proposal and acquire the land; public notice dated 2026-12-04, no decision recorded (W.Media, 2026-12-08). Capacity raised from 400MW to 480MW IT.",
   "facilityType": "Hyperscale cloud",
   "itLoad": {
-   "mw": 400,
+   "mw": 480,
    "quality": "reported",
-   "note": "400MW IT capacity per developer website as reported by Baxtel"
+   "note": "Proposed IT capacity, built in stages (earlier HyperDC pitch 400MW)"
   },
   "campusPower": null,
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "About A$6bn end value (reported)",
+   "quality": "reported"
+  },
   "powerSources": [],
   "originalTargetDate": null,
   "currentTargetDate": null,
@@ -5419,9 +5477,17 @@
    {
     "title": "Baxtel — HyperDC files plans for 400MW data center campus west of Melbourne",
     "url": "https://baxtel.com/posts/hyperdc-files-plans-for-400mw-data-center-campus-west-of-melbourne"
+   },
+   {
+    "title": "W.Media — CDC moves to take over HyperDC's 480MW Moorabool data centre proposal",
+    "url": "https://w.media/cdc-moves-to-take-over-hyperdcs-480mw-moorabool-data-centre-proposal/"
+   },
+   {
+    "title": "Real Estate Source — CDC Data Centres buys $6b Geelong project after Perth refusal",
+    "url": "https://www.realestatesource.com.au/cdc-data-centres-buys-6b-geelong-project-after-perth-refusal/"
    }
   ],
-  "lastVerified": "2026-12-08"
+  "lastVerified": "2026-12-22"
  },
  {
   "id": "au-doverdc-south-morang-sm1b",
@@ -7042,5 +7108,427 @@
    }
   ],
   "lastVerified": "2026-12-20"
+ },
+ {
+  "id": "au-cabp-hunter-horizon-park",
+  "name": "Hunter Horizon Park Data Centre Campus",
+  "operator": "CABP High Tech Park (CABP Group)",
+  "location": "343 Masonite Road, Heatherbrae, Port Stephens, NSW",
+  "latitude": -32.79,
+  "longitude": 151.73,
+  "status": "permitting",
+  "statusNote": "SEARs request lodged with the NSW government by Energy Development Corporation on behalf of CABP High Tech Park (reported late November 2026). Ausgrid preliminary assessment for up to 450MW import via a new 132kV switching station; not a final connection agreement.",
+  "facilityType": "AI",
+  "itLoad": {
+   "mw": 300,
+   "quality": "reported",
+   "note": "About 300MW IT"
+  },
+  "campusPower": {
+   "mw": 390,
+   "quality": "reported",
+   "note": "About 390MW total demand at design PUE 1.3"
+  },
+  "gridConnection": {
+   "mw": 450,
+   "quality": "reported",
+   "note": "Ausgrid preliminary assessment: up to 450MW import / 200MW export"
+  },
+  "powerSources": [
+   "Grid (new 132kV switching station, Ausgrid)",
+   "100MW co-located solar",
+   "450MW battery energy storage"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable",
+   "battery"
+  ],
+  "originalTargetDate": "Q2 2030 (first phase operations)",
+  "currentTargetDate": "Q2 2030 (first phase operations)",
+  "originalTargetYM": "2030-06",
+  "currentTargetYM": "2030-06",
+  "sources": [
+   {
+    "title": "W.Media — Ausgrid identifies major network upgrades for proposed 300MW NSW data centre",
+    "url": "https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre/"
+   },
+   {
+    "title": "BeBeez — 300MW data center and energy campus proposed outside Newcastle",
+    "url": "https://bebeez.eu/2026/11/30/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/"
+   }
+  ],
+  "operationalNow": null,
+  "investment": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-stockland-aldington-road",
+  "name": "Aldington Road Data Centre Campus",
+  "operator": "Stockland / EdgeConneX joint venture",
+  "location": "Aldington Road, Kemps Creek (Mamre Road Precinct), Sydney NSW",
+  "latitude": -33.85,
+  "longitude": 150.775,
+  "status": "permitting",
+  "statusNote": "SSD-112059740 EIS on public exhibition 2026-11-19 to 2026-12-17; planning portal now at Response to Submissions. Determination expected in 2027. April 2026 SEARs request was for 168MW at 90 Aldington Road; the EIS scales it to two buildings.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 365,
+   "quality": "reported",
+   "note": "Maximum IT load per EIS (reported)"
+  },
+  "campusPower": {
+   "mw": 444,
+   "quality": "confirmed",
+   "note": "Maximum power consumption per NSW Planning Portal"
+  },
+  "investment": {
+   "text": "A$4.99bn excl. GST (reported)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "Q1 2029 (first stage)",
+  "currentTargetDate": "Q1 2029 (first stage)",
+  "sources": [
+   {
+    "title": "NSW Planning Portal — 90 Aldington Road Data Centre",
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/90-aldington-road-data-centre"
+   },
+   {
+    "title": "Baxtel — Stockland's 444MW Kemps Creek data center plan enters public review",
+    "url": "https://baxtel.com/news/stockland-s-444mw-kemps-creek-data-center-plan-enters-public-review"
+   },
+   {
+    "title": "Baxtel — Stockland files proposal for 168MW Sydney data center",
+    "url": "https://baxtel.com/posts/stockland-files-proposal-for-168mw-sydney-data-center"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-davis-road-wetherill-park",
+  "name": "Davis Road Data Centre, Wetherill Park",
+  "operator": "Not disclosed (applicant: Cundall Johnston and Partners)",
+  "location": "3 Davis Road, Wetherill Park, Sydney NSW",
+  "latitude": -33.845,
+  "longitude": 150.9,
+  "status": "approved",
+  "statusNote": "SSD-59416728 approved by the Director on 2024-12-20 for two data centre buildings plus a tape storage building. Endeavour Energy is assessing underground cable works to supply the site from Wetherill Park zone substation. End user not named.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 132,
+   "quality": "reported",
+   "note": "Two buildings at 66MW IT each (DCD)"
+  },
+  "campusPower": {
+   "mw": 180,
+   "quality": "confirmed",
+   "note": "Total power consumption per NSW Planning Portal (DCD reported 160MW for the two buildings)"
+  },
+  "powerSources": [
+   "Grid (Endeavour Energy, on-site Transgrid substation)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "NSW Planning Portal — Davis Road Data Centre",
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/davis-road-data-centre-cundall"
+   },
+   {
+    "title": "DCD — 160MW data center campus and tape building proposed in Sydney",
+    "url": "https://datacenterdynamics.com/en/news/160mw-data-center-campus-and-tape-building-proposed-in-sydney-australia/"
+   },
+   {
+    "title": "Endeavour Energy — Wetherill Park data centres",
+    "url": "https://www.endeavourenergy.com.au/community/works-in-your-area/wetherill-park-data-centres"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-dcg-lucca-road-wyong",
+  "name": "Lucca Road Data Centre, Wyong",
+  "operator": "DCG Admin",
+  "location": "30 Lucca Road, Wyong (North Wyong Industrial and Enterprise Precinct), Central Coast NSW",
+  "latitude": -33.265,
+  "longitude": 151.43,
+  "status": "permitting",
+  "statusNote": "State significant development SSD-148199991; SEARs issued, now at Prepare EIS stage (NSW Planning Portal, December 2026). Two-storey dry air-cooled facility on 12.43ha.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 96,
+   "quality": "reported",
+   "note": "Target IT load; Planning Portal lists 96MW load capacity"
+  },
+  "campusPower": {
+   "mw": 150,
+   "quality": "reported",
+   "note": "About 150MW total power consumption (Newcastle Herald)"
+  },
+  "investment": {
+   "text": "A$1.5bn (reported)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "NSW Planning Portal — Lucca Road Data Centre Wyong",
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/lucca-road-data-centre-wyong"
+   },
+   {
+    "title": "Newcastle Herald — Plans for a $1.5 billion data centre at Wyong unveiled by DCG Admin",
+    "url": "https://www.newcastleherald.com.au/story/9367512/plans-for-a-15-billion-data-centre-at-wyong-have-been-unveiled-by-dcg-admin/"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-skylab-cooke-plains",
+  "name": "Cooke Plains Hub",
+  "operator": "Skylab Australia",
+  "location": "Lot 50 Dukes Highway, about 18km south of Tailem Bend, Coorong District, South Australia",
+  "latitude": -35.4,
+  "longitude": 139.53,
+  "status": "announced",
+  "statusNote": "Upsized to 1.2GW in December 2026 with on-site gas generation. No development application lodged yet; Skylab expects the planning assessment stage in Q1 2027, with construction possibly from H2 2027 (W.Media, 2026-12-04).",
+  "facilityType": "AI",
+  "itLoad": {
+   "mw": 960,
+   "quality": "reported",
+   "note": "Four 240MW IT blocks"
+  },
+  "campusPower": {
+   "mw": 1200,
+   "quality": "reported",
+   "note": "Total facility demand; not explicitly confirmed by Skylab"
+  },
+  "powerSources": [
+   "Up to 840MW on-site gas-fired generation",
+   "400MW / 1,600MWh battery",
+   "Grid connection (design underway)"
+  ],
+  "powerCategories": [
+   "gas",
+   "battery",
+   "grid"
+  ],
+  "originalTargetDate": "2028-2030 (operations)",
+  "currentTargetDate": "2028-2030 (operations)",
+  "originalTargetYM": "2028-12",
+  "currentTargetYM": "2028-12",
+  "sources": [
+   {
+    "title": "W.Media — Skylab upsizes South Australia data centre to 1.2GW, adds up to 840MW gas plant",
+    "url": "https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant/"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-quantumdc-tungkillo",
+  "name": "Tungkillo Compute and Energy Hub",
+  "operator": "Quantum DC",
+  "location": "312 Collins Road, near Tungkillo, Adelaide Hills, South Australia",
+  "latitude": -34.82,
+  "longitude": 139.07,
+  "status": "on_hold",
+  "statusNote": "Proposed in October 2026 (three stages, first operations 2028, full build 2031). On 2026-11-12 Quantum DC paused the project and said it will not lodge a development application this year (W.Media, 2026-12-04).",
+  "facilityType": "AI",
+  "campusPower": {
+   "mw": 1200,
+   "quality": "reported",
+   "note": "About 1.2GW for the data centre and energy hub; IT vs total not stated"
+  },
+  "powerSources": [
+   "Contracted South Australian wind and solar (about 80%)",
+   "On-site gas turbines (about 20%)"
+  ],
+  "powerCategories": [
+   "renewable",
+   "gas"
+  ],
+  "originalTargetDate": "2028 (first stage operations)",
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "W.Media — Quantum DC proposes 1.2GW data centre and energy hub in South Australia",
+    "url": "https://w.media/quantum-dc-proposes-1-2gw-data-centre-and-energy-hub-in-south-australia/"
+   },
+   {
+    "title": "W.Media — Skylab upsizes South Australia data centre (notes Quantum DC pause)",
+    "url": "https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant/"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "itLoad": null,
+  "investment": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-nextdc-m5-lovely-banks",
+  "name": "NEXTDC M5 Lovely Banks Campus",
+  "operator": "NEXTDC",
+  "location": "Anakie Road, Lovely Banks, north-west Geelong, Victoria",
+  "latitude": -38.06,
+  "longitude": 144.33,
+  "status": "on_hold",
+  "statusNote": "NEXTDC assembled a 207ha holding (latest parcels at 910 and 930 Anakie Road agreed August 2026). New projects and land acquisitions frozen on 2026-10-21; the 2026-11-20 capital review kept the 1,200MW M5 campus on the shelf (The Urban Developer, 2026-11-30).",
+  "facilityType": "Hyperscale cloud",
+  "campusPower": {
+   "mw": 1200,
+   "quality": "reported",
+   "note": "Proposed M5 campus capacity"
+  },
+  "investment": {
+   "text": "A$232.25m land (207ha holding)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "The Urban Developer — NEXTDC Lovely Banks data centre site",
+    "url": "https://www.theurbandeveloper.com/articles/nextdc-lovely-banks-data-centre-site"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "itLoad": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-stack-mel02-truganina",
+  "name": "STACK MEL02 Truganina",
+  "operator": "STACK Infrastructure",
+  "location": "411 Palmers Road, Truganina, Melbourne VIC",
+  "latitude": -37.82,
+  "longitude": 144.72,
+  "status": "construction",
+  "statusNote": "Site works started 2025; A$2.955bn five-year loan for the 252MW building in February 2026; electrical works on the first half due Q3 2027 (Baxtel). Listed as approved in Certified Strategic's December 2026 rankings.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": {
+   "mw": 252,
+   "quality": "confirmed",
+   "note": "STACK: 252MW (\"250MW of critical capacity\")"
+  },
+  "gridConnection": {
+   "mw": 300,
+   "quality": "confirmed",
+   "note": "Dedicated onsite 132kV substation, 300+MW gross capacity"
+  },
+  "investment": {
+   "text": "A$2.955bn construction loan (reported)",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid (dedicated onsite 132kV substation)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "2027 (MEL02A), 2028 (MEL02B) (reported)",
+  "currentTargetDate": "2027 (MEL02A), 2028 (MEL02B) (reported)",
+  "originalTargetYM": "2027-12",
+  "currentTargetYM": "2027-12",
+  "sources": [
+   {
+    "title": "STACK — MEL02 Melbourne",
+    "url": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel02/"
+   },
+   {
+    "title": "Baxtel — STACK Truganina MEL02 campus",
+    "url": "https://baxtel.com/campus/stack-truganina-mel02-campus"
+   },
+   {
+    "title": "Certified Strategic — Australia data centre power rankings, December 2026",
+    "url": "https://certifiedstrategic.com/insights/australia-data-centre-power-rankings-december-2026"
+   }
+  ],
+  "operationalNow": null,
+  "campusPower": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
+ },
+ {
+  "id": "au-stack-syd01-erskine-park",
+  "name": "STACK SYD01 Erskine Park",
+  "operator": "STACK Infrastructure",
+  "location": "78 Lockwood Road, Erskine Park, Sydney NSW",
+  "latitude": -33.81,
+  "longitude": 150.79,
+  "status": "permitting",
+  "statusNote": "SSD-82211208 with the NSW planning department; Planning Portal status \"More Information Required\" (December 2026). SEARs filed April 2025 for one three-storey 82,020 sqm building.",
+  "facilityType": "Hyperscale cloud",
+  "campusPower": {
+   "mw": 450,
+   "quality": "confirmed",
+   "note": "450MW operational capacity per NSW Planning Portal (Certified Strategic cites 360MW)"
+  },
+  "investment": {
+   "text": "A$650m (reported)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "NSW Planning Portal — STACK SYD01 Data Centre Erskine Park",
+    "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/stack-syd01-data-centre-erskine-park"
+   },
+   {
+    "title": "DCD — STACK files for 450MW data center campus in Sydney",
+    "url": "https://datacenterdynamics.com/en/news/stack-files-for-450mw-data-center-campus-in-sydney-australia"
+   }
+  ],
+  "gridConnection": null,
+  "operationalNow": null,
+  "itLoad": null,
+  "lastVerified": "2026-12-22",
+  "country": "Australia",
+  "locationApproximate": true
  }
 ]

@@ -171,5 +171,36 @@
  },
  "ca-meta-sturgeon-county": {
   "summary": "Meta's first Canadian AI data centre, a 1GW campus in Alberta's Industrial Heartland north of Edmonton. Construction began in 2026; it will start on grid power, with the neighbouring Greenlight gas plant following in 2030."
+ },
+ "au-cdc-kc1": {
+  "address": "859-901 Mamre Road, Kemps Creek NSW 2178"
+ },
+ "au-nextdc-m4": {
+  "address": "127 Todd Road, Port Melbourne VIC 3207"
+ },
+ "au-cabp-hunter-horizon-park": {
+  "address": "343 Masonite Road, Heatherbrae NSW 2324",
+  "summary": "A proposed data centre campus near Heatherbrae, north of Newcastle, planned at about 300MW of IT load within a wider technology park. It pairs a grid connection with 100MW of co-located solar and a large battery, and targets first operations in 2030 subject to NSW approval."
+ },
+ "au-davis-road-wetherill-park": {
+  "address": "3 Davis Road, Wetherill Park NSW 2164"
+ },
+ "au-dcg-lucca-road-wyong": {
+  "address": "30 Lucca Road, Wyong NSW 2259"
+ },
+ "au-stack-mel02-truganina": {
+  "address": "411 Palmers Road, Truganina VIC 3029"
+ },
+ "au-stack-syd01-erskine-park": {
+  "address": "78 Lockwood Road, Erskine Park NSW 2759"
+ },
+ "au-quantumdc-tungkillo": {
+  "address": "312 Collins Road, Tungkillo SA 5236"
+ },
+ "au-stockland-aldington-road": {
+  "summary": "A two-building campus in Western Sydney's Mamre Road precinct proposed by a Stockland and EdgeConneX joint venture, with maximum power consumption of 444MW and a maximum IT load of 365MW. The environmental impact statement went on exhibition in November 2026, with a first stage targeted for early 2029 if approved."
+ },
+ "au-skylab-cooke-plains": {
+  "summary": "A proposed AI data centre hub on farmland south of Tailem Bend in South Australia, upsized in December 2026 to about 1.2GW across four 240MW IT blocks. It would rely on up to 840MW of on-site gas generation and a large battery; no development application had been lodged as of December 2026."
  }
 }
