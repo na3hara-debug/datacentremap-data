@@ -1211,22 +1211,25 @@
   },
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "About KRW 3.3 trillion for Phase 1; about KRW 5.1 trillion estimated total development cost (sponsored feature)",
+   "quality": "reported"
+  },
   "powerSources": [
    "Grid (KEPCO 300MW supply agreement)"
   ],
   "originalTargetDate": "Q1 2028 (Phase 1 RFS)",
-  "currentTargetDate": "Q1 2028 (Phase 1 RFS)",
-  "lastVerified": "2026-12-10",
+  "currentTargetDate": "H1 2028 (first building, sequential completion)",
+  "lastVerified": "2026-12-24",
   "id": "kr-nfd-dangjin",
   "name": "NFD Korea Dangjin Campus",
   "operator": "NFD Korea",
   "country": "South Korea",
-  "location": "Dangjin, Chungcheongnam-do",
+  "location": "Songsan 2 General Industrial Complex, Dangjin, Chungcheongnam-do",
   "latitude": 36.89,
   "longitude": 126.63,
-  "status": "approved",
-  "statusNote": "Building permit and KEPCO 300MW power agreement secured 2026-06 (reported). 2026-09-09 investment agreement added a 100MW parcel (Building C, permitting targeted by 2026-12). Construction of the first 200MW phase was set to begin in early November 2026 (start not yet confirmed). Phase 1 (Building A) RFS targeted Q1 2028, full 300MW during 2028",
+  "status": "construction",
+  "statusNote": "Ground broken 2026-12-18 on Phase 1 (Buildings A, B and C, 100MW each; Mingtiandi sponsored feature, 2026-12-22). Building permit and KEPCO 300MW power agreement secured 2026-06 (reported); Building C construction approval targeted February 2027. Buildings to complete sequentially from H1 2028 (earlier Q1 2028 RFS target for Building A). Long-term goal over 900MW with adjacent land. No tenant named.",
   "facilityType": "Hyperscale cloud",
   "sources": [
    {
@@ -1236,10 +1239,14 @@
    {
     "title": "Mingtiandi — NFD Korea 300MW AI data center campus in Dangjin",
     "url": "https://www.mingtiandi.com/sponsored/nfd-korea-breaks-ground-on-300mw-ai-data-center-campus-in-danjin/"
+   },
+   {
+    "title": "Mingtiandi — Dangjin AI data center cluster breaks ground on 300MW first phase",
+    "url": "https://www.mingtiandi.com/sponsored/dangjin-ai-data-center-cluster-breaks-ground-on-300mw-first-phase/"
    }
   ],
   "originalTargetYM": "2028-03",
-  "currentTargetYM": "2028-03"
+  "currentTargetYM": "2028-06"
  },
  {
   "locationApproximate": true,
@@ -3962,13 +3969,13 @@
   "longitude": 140.08,
   "locationApproximate": true,
   "status": "announced",
-  "statusNote": "Announced 2026-08 (Jiji Press): led by Akita server firm S2 and US startup Bitgrit in an industrial zone to be developed by Akita City and Prefecture; a special purpose company will seek investment. A UAE sovereign wealth fund has shown interest.",
+  "statusNote": "Announced 2026-08 (Jiji Press): led by Akita server firm S2 and US startup Bitgrit in an industrial zone to be developed by Akita City and Prefecture; a special purpose company will seek investment. A UAE sovereign wealth fund has shown interest. TechRepublic (2026-08-11): ~50ha in a renewable-energy industrial park in northern Akita City; city cooperation agreement with S2 and Bitgrit signed October 2025; full operation targeted around 2033; Mubadala considering investment (no commitment). Project site cites 300–500MW of renewable-energy potential, not confirmed IT load.",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
    "mw": 500,
    "quality": "reported",
-   "note": "Power-receiving capacity of up to 500MW; further expansion possible"
+   "note": "Power-receiving capacity of up to 500MW (Jiji); project site cites 300–500MW renewable-energy potential"
   },
   "gridConnection": null,
   "operationalNow": null,
@@ -3978,14 +3985,18 @@
   },
   "powerSources": [],
   "originalTargetDate": "As early as 2030",
-  "currentTargetDate": "As early as 2030",
+  "currentTargetDate": "As early as 2030 (first operation); full operation around 2033",
   "sources": [
    {
     "title": "Nippon.com (Jiji Press) — One of Japan's largest AI data centers to be built in Akita",
     "url": "https://www.nippon.com/en/news/yjj2026081600208/"
+   },
+   {
+    "title": "TechRepublic — Japan’s Akita AI data center now estimated at $12.6B",
+    "url": "https://www.techrepublic.com/article/news-apac-japan-akita-ai-data-center/"
    }
   ],
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2026-12-24"
  },
  {
   "id": "jp-dayone-imari",
@@ -7530,5 +7541,92 @@
   "lastVerified": "2026-12-22",
   "country": "Australia",
   "locationApproximate": true
+ },
+ {
+  "id": "in-airtrunk-raigad-pen",
+  "name": "AirTrunk Raigad Pen Growth Centre Campus",
+  "operator": "AirTrunk",
+  "country": "India",
+  "location": "Raigad Pen Growth Centre (\"Orange City\"), Raigad district, Maharashtra",
+  "latitude": 18.74,
+  "longitude": 73.1,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Maharashtra government exchanged a letter of intent for land allotment with AirTrunk on 2026-06-01 (ANI/Tribune). Centrepiece of AirTrunk's plan (announced 2026-06-05) to invest over US$30bn in India by 2030 for more than 5GW. No final land allotment, approval or construction start reported.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 3000,
+   "quality": "reported",
+   "note": "3GW planned; IT vs total not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About Rs 2 lakh crore (about US$21bn)",
+   "quality": "reported"
+  },
+  "powerSources": [],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "The Tribune — Maharashtra issues Letter of Intent to AirTrunk for Rs 2 lakh crore data centre project in Raigad",
+    "url": "https://www.tribuneindia.com/news/business/maharashtra-issues-letter-of-intent-to-airtrunk-for-rs-2-lakh-crore-data-centre-project-in-raigad/"
+   },
+   {
+    "title": "TechCrunch — AirTrunk commits $30B to build 5GW of AI data centers in India",
+    "url": "https://techcrunch.com/2026/06/05/airtrunk-commits-30b-to-build-5gw-of-ai-data-centers-in-india/"
+   },
+   {
+    "title": "The Next Web — Blackstone-backed AirTrunk plans $30bn India data centre push",
+    "url": "https://thenextweb.com/news/airtrunk-blackstone-30-billion-india-data-centres"
+   }
+  ],
+  "lastVerified": "2026-12-24"
+ },
+ {
+  "id": "kr-hyundai-saemangeum",
+  "name": "Hyundai Motor Group Saemangeum AI Data Center",
+  "operator": "HMG AI Data Center (Hyundai Motor Group)",
+  "country": "South Korea",
+  "location": "Saemangeum National Industrial Complex (AI Valley), Gunsan, Jeonbuk State",
+  "latitude": 35.9,
+  "longitude": 126.6,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Announced 2026-02-27 (Hyundai Motor Group: KRW 5.8tn, phased to 50,000 GPUs). First-phase investment agreements signed 2026-12-18 with the Saemangeum Development and Investment Agency, Jeonbuk State and Gunsan City; budget raised to about KRW 10tn. Construction planned from March 2027 subject to approvals; completion targeted 2029. HMG AI Factory to supply GPU compute. No MW figure published.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About KRW 10 trillion (about US$7.4–7.5bn), up from KRW 5.8 trillion",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Solar (200MW first-phase solar plant planned at Saemangeum)"
+  ],
+  "powerCategories": [
+   "renewable"
+  ],
+  "originalTargetDate": "2029 (completion)",
+  "currentTargetDate": "2029 (completion)",
+  "sources": [
+   {
+    "title": "Hyundai Motor Group — Innovation hub to lead robotics, AI and hydrogen energy in Korea",
+    "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-to-establish-innovation-hub-to-lead-robotics-ai-and-hydrogen-energy-in-korea"
+   },
+   {
+    "title": "Baxtel — Hyundai Motor Group signs $7.5B Saemangeum AI data center investment agreement",
+    "url": "https://baxtel.com/news/hyundai-motor-group-signs-7-5b-saemangeum-ai-data-center-investment-agreement"
+   },
+   {
+    "title": "Unite.AI — Hyundai's Saemangeum AI data center plan grows to about KRW 10 trillion",
+    "url": "https://www.unite.ai/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/"
+   }
+  ],
+  "lastVerified": "2026-12-24"
  }
 ]

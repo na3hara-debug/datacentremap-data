@@ -202,5 +202,11 @@
  },
  "au-skylab-cooke-plains": {
   "summary": "A proposed AI data centre hub on farmland south of Tailem Bend in South Australia, upsized in December 2026 to about 1.2GW across four 240MW IT blocks. It would rely on up to 840MW of on-site gas generation and a large battery; no development application had been lodged as of December 2026."
+ },
+ "in-airtrunk-raigad-pen": {
+  "summary": "AirTrunk's planned 3GW hyperscale campus at the Raigad Pen Growth Centre near Mumbai, the largest piece of its pledge to invest over US$30bn in India by 2030. Maharashtra exchanged a letter of intent for the land in June 2026; no final allotment or construction start has been reported."
+ },
+ "kr-hyundai-saemangeum": {
+  "summary": "Hyundai Motor Group's planned AI data centre in the Saemangeum industrial complex near Gunsan, scaling in phases to 50,000 GPUs and backed by a planned solar plant. Investment agreements signed in December 2026 lifted the budget to about KRW 10 trillion, with construction planned from 2027 and completion in 2029."
  }
 }
