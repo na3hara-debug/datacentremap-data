@@ -1,6 +1,40 @@
 {
  "changes": [
   {
+   "date": "2026-12-24",
+   "id": "kr-nfd-dangjin",
+   "name": "NFD Korea Dangjin Campus",
+   "country": "South Korea",
+   "type": "status",
+   "from": "approved",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "kr-nfd-dangjin",
+   "name": "NFD Korea Dangjin Campus",
+   "country": "South Korea",
+   "type": "timeline",
+   "from": "Q1 2028 (Phase 1 RFS)",
+   "to": "H1 2028 (first building, sequential completion)"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "in-airtrunk-raigad-pen",
+   "name": "AirTrunk Raigad Pen Growth Centre Campus",
+   "country": "India",
+   "type": "new",
+   "to": "announced"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "kr-hyundai-saemangeum",
+   "name": "Hyundai Motor Group Saemangeum AI Data Center",
+   "country": "South Korea",
+   "type": "new",
+   "to": "announced"
+  },
+  {
    "date": "2026-12-22",
    "id": "au-nextdc-m4",
    "name": "NEXTDC M4 Melbourne",
@@ -1372,5 +1406,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-22"
+ "updatedAt": "2026-12-24"
 }
