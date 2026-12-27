@@ -208,5 +208,15 @@
  },
  "kr-hyundai-saemangeum": {
   "summary": "Hyundai Motor Group's planned AI data centre in the Saemangeum industrial complex near Gunsan, scaling in phases to 50,000 GPUs and backed by a planned solar plant. Investment agreements signed in December 2026 lifted the budget to about KRW 10 trillion, with construction planned from 2027 and completion in 2029."
+ },
+ "se-ecodatacenter-borlange": {
+  "address": "Kvarnsvedsvägen 420, 784 66 Borlänge, Sweden",
+  "summary": "EcoDataCenter is converting the former Kvarnsveden paper mill in Borlänge into a large AI data centre campus, with 250MW available at launch and room to grow to 600MW. French AI developer Mistral AI has signed to lease capacity there for Nvidia-based compute. The first building is due for completion in early 2027."
+ },
+ "de-telekom-schweinfurt-ai-gigafactory": {
+  "summary": "Deutsche Telekom and the state of Bavaria plan an AI gigafactory on the former Conn Barracks US Army site near Schweinfurt, intended for an EU AI Gigafactory bid. A presentation by the Leibniz Supercomputing Centre put the first phase at about 223MW in six modules, though Telekom has not confirmed power figures. A smaller first stage is targeted for 2027."
+ },
+ "it-adriatic-dc-bari": {
+  "summary": "Adriatic DC plans a phased AI data centre campus of up to 1GW on a brownfield former tobacco-works site in Bari, southern Italy. It has secured a Terna grid connection, raised to 500MW for the first phase, plus access to a nearby gas plant for backup. Planning permission was still pending in December 2026, with construction targeted for Q3 2027."
  }
 }

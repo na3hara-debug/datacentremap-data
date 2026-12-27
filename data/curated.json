@@ -6149,7 +6149,7 @@
   "longitude": -7.3,
   "locationApproximate": true,
   "status": "permitting",
-  "statusNote": "Westmeath County Council granted 10-year permission on 2026-06-02 (six-unit campus plus solar farm and decentralised energy resource); third-party appeals lodged with An Coimisiún Pleanála (case PL25M.501550, lodged 2026-06-17). No appeal decision published as of 2026-12-13.",
+  "statusNote": "Westmeath County Council granted 10-year permission on 2026-06-02 (six-unit campus plus solar farm and decentralised energy resource); third-party appeals lodged with An Coimisiún Pleanála (case PL25M.501550, lodged 2026-06-17). No appeal decision published as of 2026-12-27.",
   "facilityType": "Colocation",
   "itLoad": null,
   "campusPower": {
@@ -7628,5 +7628,238 @@
    }
   ],
   "lastVerified": "2026-12-24"
+ },
+ {
+  "id": "se-ecodatacenter-borlange",
+  "name": "EcoDataCenter Borlänge Campus (Kvarnsveden)",
+  "operator": "EcoDataCenter",
+  "tenant": "Mistral AI",
+  "country": "Sweden",
+  "location": "Former Kvarnsveden paper mill, Kvarnsvedsvägen 420, Borlänge, Dalarna",
+  "latitude": 60.52,
+  "longitude": 15.42,
+  "locationApproximate": true,
+  "status": "construction",
+  "statusNote": "Groundbreaking announced 2025-09-24 on the former Kvarnsveden paper mill site (land bought 2024-09). Mistral AI signed a lease (reported as about EUR 1.2bn) on 2026-02-11 to deploy Nvidia Vera Rubin compute. First data centre scheduled for completion in early 2027.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 600,
+   "quality": "confirmed",
+   "note": "250MW available at launch, potential to scale to 600MW per EcoDataCenter; basis (IT vs facility) not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "Mistral AI lease/investment reported at about EUR 1.2bn (DCD); site bought for SEK 400m",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Swedish grid electricity"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "Early 2027",
+  "currentTargetDate": "Early 2027",
+  "sources": [
+   {
+    "title": "EcoDataCenter — EcoDataCenter breaks ground on mega campus in Borlänge",
+    "url": "https://ecodatacenter.tech/press/ecodatacenter-breaks-ground-on-mega-campus-in-borlnge-3406556"
+   },
+   {
+    "title": "DCD — French AI firm Mistral signs $1.2bn deal to lease EcoDataCenter facility in Sweden",
+    "url": "https://www.datacenterdynamics.com/en/news/french-ai-firm-mistral-signs-12bn-deal-to-lease-ecodatacenter-facility-in-sweden/"
+   }
+  ],
+  "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "es-meta-talavera",
+  "name": "Meta Talavera de la Reina Data Centre Campus",
+  "operator": "Meta",
+  "country": "Spain",
+  "location": "Torrehierro Phase 2 industrial area, Talavera de la Reina, Toledo, Castilla-La Mancha",
+  "latitude": 39.97,
+  "longitude": -4.78,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Declared a Project of Singular Interest (initial approval published 2023). Land reparcelling for Torrehierro Phase 2 (191 ha) opened 2025-11; regional government was set to authorise definitive reparcelling in late July 2026, after which Meta can file construction projects with the city council. No construction start or MW figure published as of 2026-12.",
+  "facilityType": "Hyperscale cloud",
+  "itLoad": null,
+  "campusPower": null,
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "EUR 750m (DCD, Nov 2025); close to EUR 1bn per regional reports",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Grid electricity",
+   "On-site solar park supplying part of campus demand"
+  ],
+  "powerCategories": [
+   "grid",
+   "renewable"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "DCD — Meta acelera su mega campus de datos en Talavera al entrar en fase clave de reparcelación",
+    "url": "https://www.datacenterdynamics.com/es/noticias/meta-acelera-su-mega-campus-de-datos-en-talavera-al-entrar-en-fase-clave-de-reparcelaci%C3%B3n/"
+   },
+   {
+    "title": "El Debate — Meta supera trámites decisivos en Talavera (2026-07-30)",
+    "url": "https://www.eldebate.com/espana/castilla-la-mancha/20260730/megaproyecto-transformara-talavera-avanza-meta-supera-tramites-decisivos_445213.html"
+   },
+   {
+    "title": "DCD — Data center de Meta en Talavera finalmente se consolidará",
+    "url": "https://www.datacenterdynamics.com/es/noticias/data-center-de-meta-en-talavera-finalmente-se-consolidar%C3%A1-este-proyecto/"
+   }
+  ],
+  "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "uk-teesworks-ai-data-centre",
+  "name": "Teesworks AI Data Centre (Redcar)",
+  "operator": "Teesworks Limited",
+  "country": "United Kingdom",
+  "location": "Former Redcar steelworks / sinter plant land, Teesworks, Redcar, North Yorkshire (North East AI Growth Zone)",
+  "latitude": 54.6184,
+  "longitude": -1.1273,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "Reserved matters (R/2025/0382/ESM, about 462,000 sq m) approved by Redcar and Cleveland Council on 2025-08-01; competing H2Teesside DCO withdrawn 2025-12. National Grid bought 70+ acres at Dorman Point (2026-10) for an up to 3.2GW substation. No operator or tenant confirmed as of 2026-12 (Google and AWS reported as interested; AWS sources deny pursuing).",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 498,
+   "quality": "reported",
+   "note": "498MW cited from applicant's July 2025 consultant documents (Data Centre Watch); developer has described potential of more than 1GW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid via new National Grid substation at Dorman Point (up to 3.2GW, serving the wider zone)",
+   "Battery storage planned on private-wire network"
+  ],
+  "powerCategories": [
+   "grid",
+   "battery"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "Data Centre Watch — Teesworks data centre, Redcar",
+    "url": "https://datacentrewatch.uk/scheme/teesworks/"
+   },
+   {
+    "title": "DCD — National Grid buys land in Teesside for 3.2GW substation to power AI data center",
+    "url": "https://www.datacenterdynamics.com/en/news/national-grid-buys-land-in-teesside-uk-for-32gw-substation-to-power-ai-data-center/"
+   },
+   {
+    "title": "CMS — H2Teesside vs South Tees Data Centre",
+    "url": "https://cms.law/en/gbr/legal-updates/h2teesside-vs-south-tees-data-centre-government-prioritisation-and-overlapping-consents"
+   }
+  ],
+  "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "it-adriatic-dc-bari",
+  "name": "Adriatic DC Bari AI Campus",
+  "operator": "Adriatic DC",
+  "country": "Italy",
+  "location": "Former Manifattura Tabacchi industrial area (22 ha brownfield), Bari, Puglia",
+  "latitude": 41.11,
+  "longitude": 16.85,
+  "locationApproximate": true,
+  "status": "permitting",
+  "statusNote": "Single-authorisation application under Italy's Special Economic Zone fast-track submitted 2026-08; planning permission pending as of 2026-12-09. Construction planned to start Q3 2027, subject to permission and anchor customers (earlier target was end-2026). Campus raised from 200MW (Jun 2025) to 1GW.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 1000,
+   "quality": "reported",
+   "note": "Full campus 1GW across several phases (DCD, Dec 2026); originally announced as 200MW in June 2025"
+  },
+  "gridConnection": {
+   "mw": 500,
+   "quality": "reported",
+   "note": "First-phase Terna grid connection raised from 200MW to 500MW"
+  },
+  "operationalNow": null,
+  "investment": {
+   "text": "About EUR 2bn estimated for the full campus; no capital committed yet",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Terna grid connection",
+   "Connection to nearby 800MW combined-cycle gas plant for bridge and backup power"
+  ],
+  "powerCategories": [
+   "grid",
+   "gas"
+  ],
+  "originalTargetDate": null,
+  "currentTargetDate": null,
+  "sources": [
+   {
+    "title": "DCD — Plans progress for 1GW AI data center campus in southern Italy",
+    "url": "https://datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy"
+   },
+   {
+    "title": "Adriatic DC — Puglia Data Center Valley set to become biggest AI hub in Europe",
+    "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/puglia-data-center-valley-set-to-become-biggest-ai-hub-in-europe-1043280"
+   }
+  ],
+  "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "de-telekom-schweinfurt-ai-gigafactory",
+  "name": "Deutsche Telekom Schweinfurt AI Gigafactory (Conn Barracks)",
+  "operator": "Deutsche Telekom",
+  "country": "Germany",
+  "location": "Former Conn Barracks US Army site near Schweinfurt, Bavaria",
+  "latitude": 50.06,
+  "longitude": 10.18,
+  "locationApproximate": true,
+  "status": "approved",
+  "statusNote": "Deutsche Telekom and the Free State of Bavaria (Blue Swan initiative, developer Investa) signed an MoU on 2026-12-21; a building permit for the campus has been obtained. Telekom planned to submit an EU AI Gigafactory bid by 2026-12-30. A first, smaller containerised phase is targeted for 2027; financing and final size remain open.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 223,
+   "quality": "reported",
+   "note": "223MW for the first phase across six modules, from a Leibniz Supercomputing Centre presentation; not confirmed by Telekom; basis not stated"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": null,
+  "powerSources": [
+   "Grid electricity (SuedLink HVDC connection via Bergrheinfeld converter planned from 2028)"
+  ],
+  "powerCategories": [
+   "grid"
+  ],
+  "originalTargetDate": "2027",
+  "currentTargetDate": "2027",
+  "sources": [
+   {
+    "title": "ingenieur.de — Die neue KI-Fabrik der Telekom könnte mehr Strom brauchen als ganz Schweinfurt",
+    "url": "https://www.ingenieur.de/die-neue-ki-fabrik-der-telekom-konnte-mehr-strom-brauchen-als-ganz-schweinfurt-d0d2daee-01cb-4f85-8e96-6d15da64a7a4/"
+   },
+   {
+    "title": "W.Media — Deutsche Telekom and Bavaria plan AI gigafactory in Germany",
+    "url": "https://w.media/deutsche-telekom-and-bavaria-plan-ai-gigafactory-in-germany/"
+   },
+   {
+    "title": "Computerwoche — Telekom baut KI-Gigafactory im bayrischen Schweinfurt",
+    "url": "https://www.computerwoche.de/article/4263875/telekom-baut-ki-gigafactory-im-bayrischen-schweinfurt.html"
+   }
+  ],
+  "lastVerified": "2026-12-27"
  }
 ]
