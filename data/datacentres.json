@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24",
- "count": 257,
+ "generatedAt": "2026-12-27",
+ "count": 262,
  "attribution": "Epoch AI, \"AI data centers\" (CC BY 4.0), https://epoch.ai/data/ai-data-centers — transformed. Curated records cite their own sources.",
  "records": [
   {
@@ -6762,7 +6762,7 @@
    "longitude": -7.3,
    "locationApproximate": true,
    "status": "permitting",
-   "statusNote": "Westmeath County Council granted 10-year permission on 2026-06-02 (six-unit campus plus solar farm and decentralised energy resource); third-party appeals lodged with An Coimisiún Pleanála (case PL25M.501550, lodged 2026-06-17). No appeal decision published as of 2026-12-13.",
+   "statusNote": "Westmeath County Council granted 10-year permission on 2026-06-02 (six-unit campus plus solar farm and decentralised energy resource); third-party appeals lodged with An Coimisiún Pleanála (case PL25M.501550, lodged 2026-06-17). No appeal decision published as of 2026-12-27.",
    "facilityType": "Colocation",
    "itLoad": null,
    "campusPower": {
@@ -8377,6 +8377,259 @@
    "delayMonths": 0
   },
   {
+   "id": "se-ecodatacenter-borlange",
+   "name": "EcoDataCenter Borlänge Campus (Kvarnsveden)",
+   "operator": "EcoDataCenter",
+   "tenant": "Mistral AI",
+   "country": "Sweden",
+   "location": "Former Kvarnsveden paper mill, Kvarnsvedsvägen 420, Borlänge, Dalarna",
+   "latitude": 60.52514,
+   "longitude": 15.41381,
+   "locationApproximate": false,
+   "status": "construction",
+   "statusNote": "Groundbreaking announced 2025-09-24 on the former Kvarnsveden paper mill site (land bought 2024-09). Mistral AI signed a lease (reported as about EUR 1.2bn) on 2026-02-11 to deploy Nvidia Vera Rubin compute. First data centre scheduled for completion in early 2027.",
+   "facilityType": "AI",
+   "itLoad": null,
+   "campusPower": {
+    "mw": 600,
+    "quality": "confirmed",
+    "note": "250MW available at launch, potential to scale to 600MW per EcoDataCenter; basis (IT vs facility) not stated"
+   },
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": {
+    "text": "Mistral AI lease/investment reported at about EUR 1.2bn (DCD); site bought for SEK 400m",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Swedish grid electricity"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": "Early 2027",
+   "currentTargetDate": "Early 2027",
+   "sources": [
+    {
+     "title": "EcoDataCenter — EcoDataCenter breaks ground on mega campus in Borlänge",
+     "url": "https://ecodatacenter.tech/press/ecodatacenter-breaks-ground-on-mega-campus-in-borlnge-3406556"
+    },
+    {
+     "title": "DCD — French AI firm Mistral signs $1.2bn deal to lease EcoDataCenter facility in Sweden",
+     "url": "https://www.datacenterdynamics.com/en/news/french-ai-firm-mistral-signs-12bn-deal-to-lease-ecodatacenter-facility-in-sweden/"
+    }
+   ],
+   "lastVerified": "2026-12-27",
+   "address": "Kvarnsvedsvägen 420, 784 66 Borlänge, Sweden",
+   "summary": "EcoDataCenter is converting the former Kvarnsveden paper mill in Borlänge into a large AI data centre campus, with 250MW available at launch and room to grow to 600MW. French AI developer Mistral AI has signed to lease capacity there for Nvidia-based compute. The first building is due for completion in early 2027.",
+   "originalTargetYM": "2027-03",
+   "currentTargetYM": "2027-03",
+   "delayMonths": 0,
+   "locationSource": "Street address (OpenStreetMap Nominatim)"
+  },
+  {
+   "id": "es-meta-talavera",
+   "name": "Meta Talavera de la Reina Data Centre Campus",
+   "operator": "Meta",
+   "country": "Spain",
+   "location": "Torrehierro Phase 2 industrial area, Talavera de la Reina, Toledo, Castilla-La Mancha",
+   "latitude": 39.97,
+   "longitude": -4.78,
+   "locationApproximate": true,
+   "status": "permitting",
+   "statusNote": "Declared a Project of Singular Interest (initial approval published 2023). Land reparcelling for Torrehierro Phase 2 (191 ha) opened 2025-11; regional government was set to authorise definitive reparcelling in late July 2026, after which Meta can file construction projects with the city council. No construction start or MW figure published as of 2026-12.",
+   "facilityType": "Hyperscale cloud",
+   "itLoad": null,
+   "campusPower": null,
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": {
+    "text": "EUR 750m (DCD, Nov 2025); close to EUR 1bn per regional reports",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Grid electricity",
+    "On-site solar park supplying part of campus demand"
+   ],
+   "powerCategories": [
+    "grid",
+    "renewable"
+   ],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "DCD — Meta acelera su mega campus de datos en Talavera al entrar en fase clave de reparcelación",
+     "url": "https://www.datacenterdynamics.com/es/noticias/meta-acelera-su-mega-campus-de-datos-en-talavera-al-entrar-en-fase-clave-de-reparcelaci%C3%B3n/"
+    },
+    {
+     "title": "El Debate — Meta supera trámites decisivos en Talavera (2026-07-30)",
+     "url": "https://www.eldebate.com/espana/castilla-la-mancha/20260730/megaproyecto-transformara-talavera-avanza-meta-supera-tramites-decisivos_445213.html"
+    },
+    {
+     "title": "DCD — Data center de Meta en Talavera finalmente se consolidará",
+     "url": "https://www.datacenterdynamics.com/es/noticias/data-center-de-meta-en-talavera-finalmente-se-consolidar%C3%A1-este-proyecto/"
+    }
+   ],
+   "lastVerified": "2026-12-27",
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null
+  },
+  {
+   "id": "uk-teesworks-ai-data-centre",
+   "name": "Teesworks AI Data Centre (Redcar)",
+   "operator": "Teesworks Limited",
+   "country": "United Kingdom",
+   "location": "Former Redcar steelworks / sinter plant land, Teesworks, Redcar, North Yorkshire (North East AI Growth Zone)",
+   "latitude": 54.6184,
+   "longitude": -1.1273,
+   "locationApproximate": true,
+   "status": "approved",
+   "statusNote": "Reserved matters (R/2025/0382/ESM, about 462,000 sq m) approved by Redcar and Cleveland Council on 2025-08-01; competing H2Teesside DCO withdrawn 2025-12. National Grid bought 70+ acres at Dorman Point (2026-10) for an up to 3.2GW substation. No operator or tenant confirmed as of 2026-12 (Google and AWS reported as interested; AWS sources deny pursuing).",
+   "facilityType": "AI",
+   "itLoad": null,
+   "campusPower": {
+    "mw": 498,
+    "quality": "reported",
+    "note": "498MW cited from applicant's July 2025 consultant documents (Data Centre Watch); developer has described potential of more than 1GW"
+   },
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": null,
+   "powerSources": [
+    "Grid via new National Grid substation at Dorman Point (up to 3.2GW, serving the wider zone)",
+    "Battery storage planned on private-wire network"
+   ],
+   "powerCategories": [
+    "grid",
+    "battery"
+   ],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "Data Centre Watch — Teesworks data centre, Redcar",
+     "url": "https://datacentrewatch.uk/scheme/teesworks/"
+    },
+    {
+     "title": "DCD — National Grid buys land in Teesside for 3.2GW substation to power AI data center",
+     "url": "https://www.datacenterdynamics.com/en/news/national-grid-buys-land-in-teesside-uk-for-32gw-substation-to-power-ai-data-center/"
+    },
+    {
+     "title": "CMS — H2Teesside vs South Tees Data Centre",
+     "url": "https://cms.law/en/gbr/legal-updates/h2teesside-vs-south-tees-data-centre-government-prioritisation-and-overlapping-consents"
+    }
+   ],
+   "lastVerified": "2026-12-27",
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null
+  },
+  {
+   "id": "it-adriatic-dc-bari",
+   "name": "Adriatic DC Bari AI Campus",
+   "operator": "Adriatic DC",
+   "country": "Italy",
+   "location": "Former Manifattura Tabacchi industrial area (22 ha brownfield), Bari, Puglia",
+   "latitude": 41.11,
+   "longitude": 16.85,
+   "locationApproximate": true,
+   "status": "permitting",
+   "statusNote": "Single-authorisation application under Italy's Special Economic Zone fast-track submitted 2026-08; planning permission pending as of 2026-12-09. Construction planned to start Q3 2027, subject to permission and anchor customers (earlier target was end-2026). Campus raised from 200MW (Jun 2025) to 1GW.",
+   "facilityType": "AI",
+   "itLoad": null,
+   "campusPower": {
+    "mw": 1000,
+    "quality": "reported",
+    "note": "Full campus 1GW across several phases (DCD, Dec 2026); originally announced as 200MW in June 2025"
+   },
+   "gridConnection": {
+    "mw": 500,
+    "quality": "reported",
+    "note": "First-phase Terna grid connection raised from 200MW to 500MW"
+   },
+   "operationalNow": null,
+   "investment": {
+    "text": "About EUR 2bn estimated for the full campus; no capital committed yet",
+    "quality": "reported"
+   },
+   "powerSources": [
+    "Terna grid connection",
+    "Connection to nearby 800MW combined-cycle gas plant for bridge and backup power"
+   ],
+   "powerCategories": [
+    "grid",
+    "gas"
+   ],
+   "originalTargetDate": null,
+   "currentTargetDate": null,
+   "sources": [
+    {
+     "title": "DCD — Plans progress for 1GW AI data center campus in southern Italy",
+     "url": "https://datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy"
+    },
+    {
+     "title": "Adriatic DC — Puglia Data Center Valley set to become biggest AI hub in Europe",
+     "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/puglia-data-center-valley-set-to-become-biggest-ai-hub-in-europe-1043280"
+    }
+   ],
+   "lastVerified": "2026-12-27",
+   "summary": "Adriatic DC plans a phased AI data centre campus of up to 1GW on a brownfield former tobacco-works site in Bari, southern Italy. It has secured a Terna grid connection, raised to 500MW for the first phase, plus access to a nearby gas plant for backup. Planning permission was still pending in December 2026, with construction targeted for Q3 2027.",
+   "originalTargetYM": null,
+   "currentTargetYM": null,
+   "delayMonths": null
+  },
+  {
+   "id": "de-telekom-schweinfurt-ai-gigafactory",
+   "name": "Deutsche Telekom Schweinfurt AI Gigafactory (Conn Barracks)",
+   "operator": "Deutsche Telekom",
+   "country": "Germany",
+   "location": "Former Conn Barracks US Army site near Schweinfurt, Bavaria",
+   "latitude": 50.06,
+   "longitude": 10.18,
+   "locationApproximate": true,
+   "status": "approved",
+   "statusNote": "Deutsche Telekom and the Free State of Bavaria (Blue Swan initiative, developer Investa) signed an MoU on 2026-12-21; a building permit for the campus has been obtained. Telekom planned to submit an EU AI Gigafactory bid by 2026-12-30. A first, smaller containerised phase is targeted for 2027; financing and final size remain open.",
+   "facilityType": "AI",
+   "itLoad": null,
+   "campusPower": {
+    "mw": 223,
+    "quality": "reported",
+    "note": "223MW for the first phase across six modules, from a Leibniz Supercomputing Centre presentation; not confirmed by Telekom; basis not stated"
+   },
+   "gridConnection": null,
+   "operationalNow": null,
+   "investment": null,
+   "powerSources": [
+    "Grid electricity (SuedLink HVDC connection via Bergrheinfeld converter planned from 2028)"
+   ],
+   "powerCategories": [
+    "grid"
+   ],
+   "originalTargetDate": "2027",
+   "currentTargetDate": "2027",
+   "sources": [
+    {
+     "title": "ingenieur.de — Die neue KI-Fabrik der Telekom könnte mehr Strom brauchen als ganz Schweinfurt",
+     "url": "https://www.ingenieur.de/die-neue-ki-fabrik-der-telekom-konnte-mehr-strom-brauchen-als-ganz-schweinfurt-d0d2daee-01cb-4f85-8e96-6d15da64a7a4/"
+    },
+    {
+     "title": "W.Media — Deutsche Telekom and Bavaria plan AI gigafactory in Germany",
+     "url": "https://w.media/deutsche-telekom-and-bavaria-plan-ai-gigafactory-in-germany/"
+    },
+    {
+     "title": "Computerwoche — Telekom baut KI-Gigafactory im bayrischen Schweinfurt",
+     "url": "https://www.computerwoche.de/article/4263875/telekom-baut-ki-gigafactory-im-bayrischen-schweinfurt.html"
+    }
+   ],
+   "lastVerified": "2026-12-27",
+   "summary": "Deutsche Telekom and the state of Bavaria plan an AI gigafactory on the former Conn Barracks US Army site near Schweinfurt, intended for an EU AI Gigafactory bid. A presentation by the Leibniz Supercomputing Centre put the first phase at about 223MW in six modules, though Telekom has not confirmed power figures. A smaller first stage is targeted for 2027.",
+   "originalTargetYM": "2027-12",
+   "currentTargetYM": "2027-12",
+   "delayMonths": 0
+  },
+  {
    "id": "epoch-openai-stargate-new-mexico",
    "name": "OpenAI Stargate New Mexico",
    "operator": "Oracle",
@@ -8428,7 +8681,7 @@
      "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [
@@ -8504,7 +8757,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5420 Tulane Rd, Memphis, TN 38109",
    "summary": "xAI's second Colossus campus in the Whitehaven area of Memphis, based on a large former warehouse bought in 2025 and later expanded with more buildings. Epoch AI estimates it is already partly operating and heading for about 2GW of facility power.",
@@ -8572,7 +8825,7 @@
      "url": "https://t.co/HsAO7oyKa2"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "55001 Larrison Blvd, New Carlisle, IN 46552",
    "summary": "Amazon's AI campus in New Carlisle, Indiana, used by Anthropic. Epoch AI estimates more than 1.2GW is already operating, with about 2.3GW at full build-out.",
@@ -8636,7 +8889,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024094"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "175 Private Road 1604, Abilene, TX 79601, Shackelford County",
    "powerCategories": [],
@@ -8701,7 +8954,7 @@
      "url": "https://drive.google.com/file/d/1OMbFbdNGPmfSkwVWqOAK-5pOufiKQBu1/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1 Community Cir, New Albany, OH 43054",
    "summary": "Meta's Prometheus AI cluster in New Albany, Ohio. Epoch AI estimates about 600MW is operating, growing to about 1.3GW.",
@@ -8776,7 +9029,7 @@
      "url": "https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "6200 76th Ave SW, Fairfax, IA 52228",
    "powerCategories": [
@@ -8841,7 +9094,7 @@
      "url": "https://www.bloomberg.com/news/articles/2025-10-09/us-approves-several-billion-dollars-of-nvidia-nvda-ai-chip-sales-to-uae"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Nexus L&T Project Office, Al Bihouth, Al Dhafrah, Abu Dhabi, United Arab Emirates",
    "powerCategories": [],
@@ -8907,7 +9160,7 @@
      "url": "https://www.thesalinebarn.com/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -8961,7 +9214,7 @@
      "url": "https://drive.google.com/file/d/1ft2ZzqAYZtsTqMwyML4eo_EFYuclVxE6/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9029,7 +9282,7 @@
      "url": "https://drive.google.com/file/d/1sI8t1MzjDTAEnn-yY4zv3SiiTCpruzSQ/view?usp=drive_link"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "10001 Lima Rd, Claude, TX 79019",
    "powerCategories": [
@@ -9089,7 +9342,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026017746"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9155,7 +9408,7 @@
      "url": "https://citycouncildocuments.acfw.net/documents/download/2023-12-19/R-23-12-02.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "6015 Adams Center Road, Fort Wayne, IN 46806",
    "powerCategories": [],
@@ -9224,7 +9477,7 @@
      "url": "https://www.nytimes.com/2025/06/24/technology/amazon-ai-data-centers.html"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1626 County Line Road Ridgeland, Mississippi",
    "powerCategories": [
@@ -9289,7 +9542,7 @@
      "url": "https://x.com/mustafasuleyman/status/2037547756320141587"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5502 Spinks Rd, Abilene, TX 79601",
    "powerCategories": [],
@@ -9358,7 +9611,7 @@
      "url": "https://www.bloomberg.com/news/features/2024-12-08/georgia-s-blackstone-backed-qts-data-center-hits-resistance-over-ai-power-needs"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1435 Hwy 54 W, Fayetteville, GA 30214",
    "summary": "Microsoft's Fairwater AI site in Fayetteville, Georgia, south of Atlanta. Epoch AI estimates it reached its full capacity of about 860MW in mid-2026.",
@@ -9428,7 +9681,7 @@
      "url": "https://newsletter.semianalysis.com/p/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Amazon Data Services Inc, Madison Mega Site Nissan Parkway and Highway 22 Canton, Mississippi Madison County",
    "powerCategories": [],
@@ -9494,7 +9747,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2025012175"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "984 County Road 112, Afton, TX 79220",
    "powerCategories": [],
@@ -9545,7 +9798,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Bayin, Ulanqab, China",
    "powerCategories": [],
@@ -9599,7 +9852,7 @@
      "url": "https://www.govonlinesaas.com/LCPH/EasyAir/Public/EnSuite/Shared/Pages/util/StreamDoc.ashx?id=260&type=attachment"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",
    "powerCategories": [],
@@ -9666,7 +9919,7 @@
      "url": "https://www.ft.com/content/96fe9898-a3a4-4a33-be1d-da06bdb6cb2b"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9716,7 +9969,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -9782,7 +10035,7 @@
      "url": "https://www.ft.com/content/96fe9898-a3a4-4a33-be1d-da06bdb6cb2b"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "HP79+MP, 81300 Johor Bahru, Johor, Malaysia",
    "powerCategories": [],
@@ -9832,7 +10085,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Wuhu, China",
    "powerCategories": [],
@@ -9896,7 +10149,7 @@
      "url": "https://drive.google.com/file/d/1L154XKyiHqRzeZj36zqMRkjdG7QIFL41/view?usp=drive_link"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "12356 Middleton Pike, Bowling Green, OH 43402",
    "powerCategories": [
@@ -9961,7 +10214,7 @@
      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/157/applied-digital-delivers-second-building-at-polaris-forge-1"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "9685 87th Ave SE, Ellendale, ND 58436",
    "powerCategories": [],
@@ -10024,7 +10277,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25966/638633868679100000"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "9590 Hornbaker Rd, Manassas, VA 20109",
    "powerCategories": [],
@@ -10083,7 +10336,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "11110 State St, Omaha, NE 68142",
    "powerCategories": [],
@@ -10146,7 +10399,7 @@
      "url": "https://www.henselphelps.com/meta-awards-hensel-phelps-montgomery-data-center/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Co Rd 42, Montgomery, AL 36105, USA",
    "powerCategories": [],
@@ -10205,7 +10458,7 @@
      "url": "https://www.aeptransmission.com/ohio/docs/Hartman%20Farms%20Extension%20No.%202%20138%20kV%20Transmission%20Line%20Project%20Construction%20Notice.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5076 S High St, Columbus, OH 43207",
    "powerCategories": [],
@@ -10268,7 +10521,7 @@
      "url": "https://techcrunch.com/2022/05/11/google-launches-a-9-exaflop-cluster-of-cloud-tpu-v4-pods-into-public-preview/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "4581 Webb St, Pryor, OK 74361",
    "summary": "Part of Google's large data centre campus at the MidAmerica Industrial Park near Pryor in Mayes County, Oklahoma.",
@@ -10339,7 +10592,7 @@
      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "7725 Lake Rd, Barker, NY 14012",
    "powerCategories": [],
@@ -10390,7 +10643,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Huawei, Horinger, China",
    "powerCategories": [],
@@ -10444,7 +10697,7 @@
      "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "652 E Hyperscale Way, Eagle Mountain, UT 84013",
    "powerCategories": [],
@@ -10511,7 +10764,7 @@
      "url": "https://www.wosu.org/politics-government/2023-09-20/new-albany-city-council-approves-tax-break-deal-for-3-5-billion-amazon-data-center-project"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "13360 Miller Rd NW",
    "powerCategories": [],
@@ -10570,7 +10823,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1101 Beech Rd SW, New Albany, OH 43054",
    "powerCategories": [],
@@ -10637,7 +10890,7 @@
      "url": "https://www.wsj.com/tech/ai/coreweave-stock-market-ai-bubble-a3c8c321"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "8171 Jim Christal Rd, Denton, TX 76207",
    "powerCategories": [],
@@ -10700,7 +10953,7 @@
      "url": "https://www.youtube.com/watch?v=HODHjDbFt10"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "YTL Green Data Centers, Kulai, Johor, Malaysia",
    "powerCategories": [],
@@ -10762,7 +11015,7 @@
      "url": "https://datacenters.google/locations/storey-county-nevada/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -10824,7 +11077,7 @@
      "url": "https://lnklan.granicus.com/DocumentViewer.php?file=lnklan_bfe1e3023d49404348f26355e113cb22.pdf&view=1"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5475 Cloud Ct, Lincoln, NE 68514",
    "powerCategories": [],
@@ -10885,7 +11138,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "3525–3543 Portugee Rd, Sandston, VA 23150",
    "powerCategories": [
@@ -10947,7 +11200,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "6000 Technology Blvd, Sandston, VA 23150",
    "powerCategories": [
@@ -11020,7 +11273,7 @@
      "url": "https://s205.q4cdn.com/384284279/files/doc_news/Jacobs-Appointed-Engineering-Procurement-and-Construction-Management-Lead-for-Hut-8-AI-Data-Center-2026.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "PM7P+P3, St. Francisville, LA 70775",
    "powerCategories": [],
@@ -11086,7 +11339,7 @@
      "url": "https://www.google.com/maps/@1.695402,103.4214409,3a,47.7y,213.04h,92.05t/data=!3m7!1e1!3m5!1sG4O28vWhkgGAlyz3dZ-fdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2.0537269881136098%26panoid%3DG4O28vWhkgGAlyz3dZ-fdg%26yaw%3D213.043859649809!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Bridge Data Centres, Sedenak Tech Park, Johor, Malaysia",
    "powerCategories": [],
@@ -11156,7 +11409,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/cipher-mining-secures-fluidstack-as-a-customer-and-google-as-an-investor/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -11214,7 +11467,7 @@
      "url": "https://drive.google.com/file/d/1xl4Ql2jdmKhcYFhn43ymM2TJ56Z8cInL/view?usp=drivesdk"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "2300 Hallock Young Rd, Warren, OH 44481",
    "powerCategories": [],
@@ -11269,7 +11522,7 @@
      "url": "https://sustainability.google/reports/google-2026-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "13001 Rollins Ford Road, Bristow, VA 20136",
    "powerCategories": [],
@@ -11328,7 +11581,7 @@
      "url": "https://programs.iowadnr.gov/easyair/Public/EnSuite/Shared/Pages/Util/ServerRptViewer.aspx?sr=/IDNR/Reports/EASY/RPT_Construction_Application_E_EU&SUBMISSION_RID=67330&SUB_FORM_RID=148297"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "10410 Bunge Ave, Council Bluffs, IA 51503",
    "powerCategories": [],
@@ -11387,7 +11640,7 @@
      "url": "https://sustainability.google/reports/google-2025-environmental-report/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA",
    "powerCategories": [],
@@ -11449,7 +11702,7 @@
      "url": "https://lp.startcampus.pt/start-campus-hosts-eus-first-nvidia-gb300-chips-with-nscale-for-microsoft"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Start Campus - Sustainable Data Center Services, Sines, Portugal",
    "powerCategories": [],
@@ -11511,7 +11764,7 @@
      "url": "https://fortisconstruction.com/project/meta-los-lunas-campus/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "4250 Messenger Lp, Los Lunas, NM 87031",
    "powerCategories": [],
@@ -11570,7 +11823,7 @@
      "url": "https://www.streamdatacenters.com/wp-content/uploads/2026/01/SDC-Goodyear-CaseStudy-251218.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "2950 S. Litchfield Road",
    "powerCategories": [],
@@ -11633,7 +11886,7 @@
      "url": "https://newsletter.semianalysis.com/p/microsofts-ai-strategy-deconstructed"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "14250 W Broadway Rd, Goodyear, AZ 85338",
    "powerCategories": [],
@@ -11694,7 +11947,7 @@
      "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "6030–6070 Technology Blvd, Sandston, VA 23150",
    "powerCategories": [
@@ -11758,7 +12011,7 @@
      "url": "https://cheyenneleads.org/meta-announces-new-data-center-a-major-investment-in-cheyenne-wyoming/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Cheyenne, WY 82007, USA",
    "powerCategories": [],
@@ -11819,7 +12072,7 @@
      "url": "https://q.com/news/avangrid-and-portland-general-electric-collaborate-with-qts-and-meta-to-build-120-mwac-solar-project-in-oregon/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "4755 NE Huffman St, Hillsboro, OR 97124",
    "powerCategories": [
@@ -11880,7 +12133,7 @@
      "url": "https://drive.google.com/file/d/1i2D0eMp9uc1CfRhymu69Bms5wz9q0Rkc/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1772-2396 145th St, Rosemount, MN 55068, USA",
    "powerCategories": [],
@@ -11943,7 +12196,7 @@
      "url": "https://drive.google.com/file/d/1RpOCS_z32qaWskhhAJL8_QjU9VSz5Eqh/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "500 8th St, Jeffersonville, IN 47130, USA",
    "powerCategories": [],
@@ -12014,7 +12267,7 @@
      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1414 Farm to Market Rd 54, Abernathy, TX 79311",
    "powerCategories": [],
@@ -12077,7 +12330,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "East Elliot Road & S Sossaman Rd, Arizona 85212",
    "powerCategories": [],
@@ -12140,7 +12393,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026008019"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "2310 Eberhardt Rd, Temple, TX 76504",
    "powerCategories": [],
@@ -12207,7 +12460,7 @@
      "url": "https://news.microsoft.com/source/features/ai/west-des-moines-iowa-ai-supercomputer/?msockid=23bbdd21a02166402e27c929a1a567ce"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5855 SW Kerry St, Cumming, IA 50061",
    "powerCategories": [],
@@ -12273,7 +12526,7 @@
      "url": "https://www.srbc.gov/about/news/docs/2025-159-final-public-comment-responses-20260128.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1125 Electron Ave, Berwick, PA 18603",
    "powerCategories": [],
@@ -12324,7 +12577,7 @@
      "url": "https://epoch.ai/data/ai-data-centers"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Alibaba Zhangbei Yun Calculation Data Center, Zhangbei County, Zhangjiakou, Hebei, China, 076471",
    "powerCategories": [],
@@ -12400,7 +12653,7 @@
      "url": "https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/IPC/IPCE2442/OrdNotc/20241210Notice_of_Application_Order_No_36419.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "601 Kuna Mora Rd,  Kuna ID 83634",
    "powerCategories": [
@@ -12465,7 +12718,7 @@
      "url": "https://www.prnewswire.com/news-releases/tva-announces-largest-valley-solar-installations--built-for-facebook-300743255.html"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "5400 Prosperity Dr NW, Toney, AL",
    "powerCategories": [
@@ -12530,7 +12783,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/chirisa-offers-former-capital-one-data-center-in-virginia-to-hyperscalers/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1401 Meadowville Technology Parkway, Chester, VA",
    "powerCategories": [],
@@ -12589,7 +12842,7 @@
      "url": "https://nebius.com/blog/posts/first-live-nvidia-gb300-nvl72-deployment-in-europe"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -12647,7 +12900,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "330 Austin Blvd, Red Oak, TX 75154",
    "powerCategories": [],
@@ -12706,7 +12959,7 @@
      "url": "https://datacenters.google/efficiency/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "3500 River Rd, The Dalles, OR",
    "summary": "Google's first company-built data centre, opened in 2006 on the Columbia River in The Dalles, Oregon. The campus has since grown with further buildings and is now one of Google's largest sites.",
@@ -12773,7 +13026,7 @@
      "url": "https://applications.deq.ok.gov/permitspublic/storedpermits/9138.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1525 W 43rd St S, Muskogee, OK 74401, USA",
    "powerCategories": [],
@@ -12833,7 +13086,7 @@
      "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.02.05_Eagle%20Mountain%20Power%20Plant_Application_32a5238b.pdf"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1275 N Community Cir, Eagle Mountain, UT 84005",
    "powerCategories": [
@@ -12897,7 +13150,7 @@
      "url": "https://drive.google.com/file/d/1rbF-RT5Sq-iZ26hK5cKzbM2K4Vq2vObY/view?usp=sharing"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "14720 Omicron Dr, San Antonio, TX 78245",
    "powerCategories": [],
@@ -12956,7 +13209,7 @@
      "url": "https://www.dpr.com/projects/meta-aiken-data-center-aiken-sc"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "7601 State Hwy 105, Trenton, SC 29847, USA",
    "powerCategories": [],
@@ -13010,7 +13263,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/google-to-build-two-more-data-centers-in-columbus-ohio/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "105 Whiley Rd, Lancaster, OH 43130",
    "powerCategories": [],
@@ -13069,7 +13322,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/google-files-project-plan-for-data-center-in-kansas-city-missouri/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -13138,7 +13391,7 @@
      "url": "https://www.cpreherts.org.uk/resources/land-at-maxwells-farm-west-great-cambridge-road-cheshunt-hertfordshire/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "Land at Maxwell's Farm West, Great Cambridge Road, Cheshunt, EN8 8XH",
    "powerCategories": [
@@ -13194,7 +13447,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/machine-investment-acquires-two-printing-press-sites-in-pennsylvania-plans-data-center-redevelopment/?utm_source=datacentermap.com"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "216 Greenfield Rd, Lancaster, PA \n",
    "powerCategories": [],
@@ -13253,7 +13506,7 @@
      "url": "https://time.com/article/2026/06/03/ai-norway-nscale-data-center/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": null,
    "powerCategories": [],
@@ -13311,7 +13564,7 @@
      "url": "https://archive-stream.granicus.com/OnDemand/_definst_/mp4:swagitVideo/midlothiantx/eefcd9e0-4c12-41ba-986a-165a20124c72.mp4/playlist.m3u8"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "3250 Railport Parkway, Midlothian, TX 76065",
    "powerCategories": [],
@@ -13370,7 +13623,7 @@
      "url": "https://www.gallatingetsit.com/newsroom/meta-approved-for-another-data-center-on-gallatin-campus"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "1 Meta Lp, Gallatin, TN 37066",
    "powerCategories": [],
@@ -13428,7 +13681,7 @@
      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/EABPRJB8824650"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "15000 Lambda Drive, San Antonio, TX 78245",
    "powerCategories": [],
@@ -13482,7 +13735,7 @@
      "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/"
     }
    ],
-   "lastVerified": "2026-12-24",
+   "lastVerified": "2026-12-27",
    "dataSource": "Epoch AI",
    "address": "14436-14998 Fairview Rd, Springfield, NE 68059, USA",
    "powerCategories": [],

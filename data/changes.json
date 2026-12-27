@@ -1,6 +1,46 @@
 {
  "changes": [
   {
+   "date": "2026-12-27",
+   "id": "se-ecodatacenter-borlange",
+   "name": "EcoDataCenter Borlänge Campus (Kvarnsveden)",
+   "country": "Sweden",
+   "type": "new",
+   "to": "construction"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "es-meta-talavera",
+   "name": "Meta Talavera de la Reina Data Centre Campus",
+   "country": "Spain",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "uk-teesworks-ai-data-centre",
+   "name": "Teesworks AI Data Centre (Redcar)",
+   "country": "United Kingdom",
+   "type": "new",
+   "to": "approved"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "it-adriatic-dc-bari",
+   "name": "Adriatic DC Bari AI Campus",
+   "country": "Italy",
+   "type": "new",
+   "to": "permitting"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "de-telekom-schweinfurt-ai-gigafactory",
+   "name": "Deutsche Telekom Schweinfurt AI Gigafactory (Conn Barracks)",
+   "country": "Germany",
+   "type": "new",
+   "to": "approved"
+  },
+  {
    "date": "2026-12-24",
    "id": "kr-nfd-dangjin",
    "name": "NFD Korea Dangjin Campus",
@@ -1406,5 +1446,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-24"
+ "updatedAt": "2026-12-27"
 }
