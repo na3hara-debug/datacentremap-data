@@ -2587,12 +2587,15 @@
   },
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "US$48.1bn budget (MEED estimate)",
+   "quality": "reported"
+  },
   "powerSources": [],
   "originalTargetDate": null,
   "currentTargetDate": null,
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-29",
   "id": "sa-humain-riyadh-alsaad",
   "name": "HUMAIN Riyadh Hyperscale AI Campus (Al-Saad)",
   "operator": "HUMAIN",
@@ -2601,12 +2604,16 @@
   "latitude": 24.7,
   "longitude": 46.95,
   "status": "announced",
-  "statusNote": "Infrastructure contract awarded to Al-Yamama Company on an early contractor involvement basis (MEED, 2026-09-24); delivered in two phases across six 1GW plots",
+  "statusNote": "Infrastructure contract awarded to Al-Yamama Company on an early contractor involvement basis (MEED, 2026-09-24); delivered in two phases across six 1GW plots. Main construction contract expected January 2027; a separate 100MW AI data centre in Al-Saad (est. US$1bn) is out to tender with Alfanar, Nesma & Partners and Larsen & Toubro prequalified (MEED, 2026-12-28).",
   "facilityType": "AI",
   "sources": [
    {
     "title": "MEED — Contractor wins 6GW data centre campus infrastructure",
     "url": "https://www.meed.com/contractor-wins-6gw-data-centre-campus-infrastructure"
+   },
+   {
+    "title": "MEED — Data centre contract awards surge in 2026",
+    "url": "https://guest.meed.com/data-centre-contract-awards-surge-in-2026/"
    }
   ]
  },
@@ -2624,7 +2631,7 @@
   "originalTargetDate": "Early 2026",
   "currentTargetDate": "Q2 2026",
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-29",
   "id": "sa-humain-riyadh-1",
   "name": "HUMAIN Riyadh AI Data Centre",
   "operator": "HUMAIN",
@@ -2633,7 +2640,7 @@
   "latitude": 24.71,
   "longitude": 46.68,
   "status": "construction",
-  "statusNote": "Under construction (reported 2025-08 and 2026-03); go-live was targeted for Q2 2026, completion not yet confirmed",
+  "statusNote": "Under construction (reported 2025-08 and 2026-03); Q2 2026 go-live not confirmed. HUMAIN said in 2026-12 its first (unnamed) campus is in testing and targeted to open in Q1 2027 (Arab News, 2026-12-17).",
   "facilityType": "AI",
   "originalTargetYM": "2026-03",
   "currentTargetYM": "2026-06",
@@ -2648,6 +2655,10 @@
    {
     "title": "MEA Tech Watch — Humain secures 211 land plots",
     "url": "https://meatechwatch.com/2026/03/13/humain-secures-211-land-plots-in-saudi-arabia-for-gigawatt-scale-ai-expansion/"
+   },
+   {
+    "title": "Arab News — Saudi Arabia's Humain targets early 2027 opening for AI campus",
+    "url": "https://www.arabnews.pk/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3010270"
    }
   ]
  },
@@ -2665,7 +2676,7 @@
   "originalTargetDate": "Early 2026",
   "currentTargetDate": "Q2 2026",
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-29",
   "id": "sa-humain-dammam-1",
   "name": "HUMAIN Dammam AI Data Centre",
   "operator": "HUMAIN",
@@ -2674,7 +2685,7 @@
   "latitude": 26.42,
   "longitude": 50.09,
   "status": "construction",
-  "statusNote": "Under construction (reported 2025-08 and 2026-03); go-live was targeted for Q2 2026, completion not yet confirmed",
+  "statusNote": "Under construction (reported 2025-08 and 2026-03); Q2 2026 go-live not confirmed. HUMAIN said in 2026-12 its first (unnamed) campus is in testing and targeted to open in Q1 2027 (Arab News, 2026-12-17).",
   "facilityType": "AI",
   "originalTargetYM": "2026-03",
   "currentTargetYM": "2026-06",
@@ -2689,6 +2700,10 @@
    {
     "title": "MEA Tech Watch — Humain secures 211 land plots",
     "url": "https://meatechwatch.com/2026/03/13/humain-secures-211-land-plots-in-saudi-arabia-for-gigawatt-scale-ai-expansion/"
+   },
+   {
+    "title": "Arab News — Saudi Arabia's Humain targets early 2027 opening for AI campus",
+    "url": "https://www.arabnews.pk/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3010270"
    }
   ]
  },
@@ -2701,14 +2716,17 @@
   "campusPower": null,
   "gridConnection": null,
   "operationalNow": null,
-  "investment": null,
+  "investment": {
+   "text": "Debt financing of up to AED 4.25bn (about US$1.16bn) for the Ajman facility; lenders not disclosed",
+   "quality": "reported"
+  },
   "powerSources": [
    "Grid (Etihad Water and Electricity)"
   ],
   "originalTargetDate": "December 2026 (initial phase)",
   "currentTargetDate": "December 2026 (initial phase)",
   "locationApproximate": true,
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-29",
   "id": "ae-khazna-qaj1-ajman",
   "name": "Khazna QAJ1 Ajman AI Data Centre",
   "operator": "Khazna Data Centers (G42)",
@@ -2734,6 +2752,10 @@
    {
     "title": "IT Magazine ME — Khazna Data Centers completes first 200MW build at AI campus and Ajman phase",
     "url": "https://itmagazineme.com/khazna-data-centers-completes-first-200mw-build-at-ai-campus-and-ajman-phase/"
+   },
+   {
+    "title": "Zawya — Khazna closes $1.33bln financing for two UAE data centre projects",
+    "url": "https://www.zawya.com/en/projects/industry/khazna-closes-1.33bln-financing-for-two-uae-data-centre-projects-3002492"
    }
   ]
  },
@@ -2867,7 +2889,7 @@
   ]
  },
  {
-  "tenant": "Crusoe (about 40MW)",
+  "tenant": "Crusoe (about 80MW)",
   "itLoad": null,
   "campusPower": {
    "mw": 100,
@@ -2884,7 +2906,7 @@
   "originalTargetDate": null,
   "currentTargetDate": null,
   "locationApproximate": true,
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-29",
   "id": "il-anan-afula",
   "name": "Anan Afula Data Centre",
   "operator": "Anan Group",
@@ -2893,12 +2915,16 @@
   "latitude": 32.61,
   "longitude": 35.29,
   "status": "construction",
-  "statusNote": "Under construction; Crusoe lease for about 40MW announced (Globes, 2026-04-28); capacity target raised to about 100MW",
+  "statusNote": "Under construction; Crusoe leased about 40MW (Globes, 2026-04-28) and a further ~40MW expansion (Globes, 2026-06-28); capacity target about 100MW",
   "facilityType": "AI",
   "sources": [
    {
     "title": "Globes — Huge Crusoe Afula deal boosts Israel's data centers sector",
     "url": "https://en.globes.co.il/en/article-1001541136"
+   },
+   {
+    "title": "Globes — Crusoe to invest $10b in data centers in Israel",
+    "url": "https://en.globes.co.il/en/article-1001547215"
    }
   ]
  },
@@ -6387,13 +6413,13 @@
   "longitude": 46.72,
   "locationApproximate": true,
   "status": "announced",
-  "statusNote": "Partnership and ~US$3bn initial campus announced 2025-10-28; contractor bids for the 250MW campus were due 2026-05-04 (MEED / Construction Review). No contract award or construction start confirmed as of 2026-12.",
+  "statusNote": "Partnership and ~US$3bn initial campus announced 2025-10-28; contractor bids for the 250MW initial campus were due 2026-05-04. MEED (2026-12-28) describes a 1GW, US$8bn AirTrunk–HUMAIN campus in Riyadh being built; no contract award or construction start confirmed by the companies as of 2026-12-29.",
   "facilityType": "AI",
   "itLoad": null,
   "campusPower": {
-   "mw": 250,
+   "mw": 1000,
    "quality": "reported",
-   "note": "250MW per MEED tender report; IT vs total not stated"
+   "note": "1GW campus with US$8bn budget per MEED (2026-12-28); initial campus tendered at 250MW (MEED, 2026-04); IT vs total not stated"
   },
   "gridConnection": null,
   "operationalNow": null,
@@ -6420,9 +6446,13 @@
    {
     "title": "Renewable Vision — AirTrunk-HUMAIN Riyadh data center",
     "url": "https://renewablevision.com.sa/en/data/projects/airtrunk-humain"
+   },
+   {
+    "title": "MEED — Data centre contract awards surge in 2026",
+    "url": "https://guest.meed.com/data-centre-contract-awards-surge-in-2026/"
    }
   ],
-  "lastVerified": "2026-12-15"
+  "lastVerified": "2026-12-29"
  },
  {
   "id": "za-equinix-king-air-cape-town",
@@ -7861,5 +7891,59 @@
    }
   ],
   "lastVerified": "2026-12-27"
+ },
+ {
+  "id": "il-serverfarm-ofek-ashdod",
+  "name": "Ofek Data Centre, Ashdod",
+  "operator": "Serverfarm / Israel Infrastructure Fund / Dalia Energy",
+  "country": "Israel",
+  "location": "Eshkol site, north of Ashdod Port",
+  "latitude": 31.85,
+  "longitude": 34.67,
+  "locationApproximate": true,
+  "status": "announced",
+  "statusNote": "Planned by a Serverfarm–Israel Infrastructure Fund company on land leased from Dalia Energy (Globes, 2026-02-23); Dalia raised its stake to 50% and total planned cost rose to US$4.5bn (Globes, 2026-08-25). Depends on direct supply from the planned 850MW Eshkol Avshal gas plant, which needs a regulatory change; commercial opening targeted H2 2029.",
+  "facilityType": "AI",
+  "itLoad": null,
+  "campusPower": {
+   "mw": 250,
+   "quality": "reported",
+   "note": "Up to 250MW electrical (Globes, 2026-08); earlier plan 130MW expandable to 200MW"
+  },
+  "gridConnection": null,
+  "operationalNow": null,
+  "investment": {
+   "text": "About US$4.5bn for building and substation (up from US$1.5bn); a further ~US$7bn of computing equipment expected to be funded by tenants",
+   "quality": "reported"
+  },
+  "powerSources": [
+   "Direct supply from planned 850MW Eshkol Avshal natural gas power station"
+  ],
+  "powerCategories": [
+   "gas"
+  ],
+  "originalTargetDate": "H2 2029",
+  "currentTargetDate": "H2 2029",
+  "originalTargetYM": "2029-12",
+  "currentTargetYM": "2029-12",
+  "investors": [
+   "Israel Infrastructure Fund",
+   "Dalia Energy"
+  ],
+  "sources": [
+   {
+    "title": "Globes — Israel's biggest data center to be built in Ashdod",
+    "url": "https://en.globes.co.il/en/article-1001535793"
+   },
+   {
+    "title": "Globes — Dalia Energy ups stake in Ashdod data center to 50%",
+    "url": "https://en.globes.co.il/en/article-1001553458"
+   },
+   {
+    "title": "Al Jazeera — How Israel is fast-tracking data centres in bid to become 'AI superpower'",
+    "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower"
+   }
+  ],
+  "lastVerified": "2026-12-29"
  }
 ]

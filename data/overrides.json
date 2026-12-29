@@ -218,5 +218,8 @@
  },
  "it-adriatic-dc-bari": {
   "summary": "Adriatic DC plans a phased AI data centre campus of up to 1GW on a brownfield former tobacco-works site in Bari, southern Italy. It has secured a Terna grid connection, raised to 500MW for the first phase, plus access to a nearby gas plant for backup. Planning permission was still pending in December 2026, with construction targeted for Q3 2027."
+ },
+ "il-serverfarm-ofek-ashdod": {
+  "summary": "Serverfarm and the Israel Infrastructure Fund, with landowner Dalia Energy, plan Israel's largest data centre to date at the Eshkol site north of Ashdod Port, sized at up to 250MW. It is designed to draw power directly from the adjacent 850MW Eshkol Avshal gas plant, which still requires a change to Israeli electricity rules. Commercial opening is targeted for the second half of 2029."
  }
 }
