@@ -1,6 +1,23 @@
 {
  "changes": [
   {
+   "date": "2026-12-29",
+   "id": "sa-airtrunk-humain-riyadh",
+   "name": "AirTrunk–HUMAIN Saudi Data Centre Campus",
+   "country": "Saudi Arabia",
+   "type": "capacity",
+   "from": 250,
+   "to": 1000
+  },
+  {
+   "date": "2026-12-29",
+   "id": "il-serverfarm-ofek-ashdod",
+   "name": "Ofek Data Centre, Ashdod",
+   "country": "Israel",
+   "type": "new",
+   "to": "announced"
+  },
+  {
    "date": "2026-12-27",
    "id": "se-ecodatacenter-borlange",
    "name": "EcoDataCenter Borlänge Campus (Kvarnsveden)",
@@ -1446,5 +1463,5 @@
    "to": "permitting"
   }
  ],
- "updatedAt": "2026-12-28"
+ "updatedAt": "2026-12-29"
 }
