@@ -1537,7 +1537,7 @@
   "powerSources": [],
   "originalTargetDate": "Late 2027–early 2028 (partial operation)",
   "currentTargetDate": "Late 2027–early 2028 (partial operation)",
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-31",
   "id": "cn-deepseek-ulanqab",
   "name": "DeepSeek Ulanqab AI Data Center",
   "operator": "DeepSeek",
@@ -2994,7 +2994,7 @@
   "longitude": 114.27,
   "locationApproximate": true,
   "status": "construction",
-  "statusNote": "Phase 1 (about 50MW) opened in 2024; Phase 2 construction started 2025-03 with completion scheduled for 2026/2027 (SHKP press release, 2025-03-27). Phase 3 timing not published",
+  "statusNote": "Phase 1 (about 50MW) opened in 2024; Phase 2 construction started 2025-03 with completion originally scheduled for 2026/2027 (SHKP, 2025-03-27). Update 2026-07-01 (SUNeVision EGM release): Phase 1 occupancy about 30%, expected to rise to about 70% with a large single-customer order moving in from end-2026; Phases Two and Three being fast-tracked with operations targeted to begin by 2028",
   "facilityType": "Colocation",
   "itLoad": null,
   "campusPower": {
@@ -3014,9 +3014,9 @@
   },
   "powerSources": [],
   "originalTargetDate": "2026/2027 (Phase 2)",
-  "currentTargetDate": "2026/2027 (Phase 2)",
+  "currentTargetDate": "By 2028 (Phases Two and Three)",
   "originalTargetYM": "2027-12",
-  "currentTargetYM": "2027-12",
+  "currentTargetYM": "2028-12",
   "sources": [
    {
     "title": "SHKP — SUNeVision initiates MEGA IDC Phase Two development",
@@ -3025,9 +3025,13 @@
    {
     "title": "DCD — SUNeVision begins Phase II of MEGA campus",
     "url": "https://datacenterdynamics.com/en/news/sunevision-begins-phase-ii-of-mega-campus-in-hong-kong"
+   },
+   {
+    "title": "Malay Mail (Media OutReach release) — SUNeVision shares strategic updates on MEGA IDC progress at EGM",
+    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/07/01/sunevision-passes-continuing-connected-transactions-resolutions-at-egm-shares-strategic-updates-on-mega-idc-progress-during-qa-session/473811"
    }
   ],
-  "lastVerified": "2026-11-19"
+  "lastVerified": "2026-12-31"
  },
  {
   "id": "hk-goodman-tsuen-wan-west",
